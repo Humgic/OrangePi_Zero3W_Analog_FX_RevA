@@ -56,7 +56,7 @@ for ref, s in expected_components.items():
     if lib is None or (lib.attrib.get('lib'),lib.attrib.get('part')) != (s['library'],s['symbol_name']):
         failures.append({'reference': ref, 'library_source': 'mismatch'})
 
-schematic = (ROOT / 'A7S_Analog_FX_RevA.kicad_sch').read_text()
+schematic = (ROOT / 'OrangePi_Zero3W_Analog_FX_RevA.kicad_sch').read_text()
 
 def parse_sexpr(text):
     stack = []
@@ -105,11 +105,11 @@ actual_dnp = []
 for s in placed:
     props = {p[1]:p[2] for p in children(s,'property')}
     lib_id = one(s,'lib_id')[1]
-    if lib_id.startswith('A7S_'):
+    if lib_id.startswith('Project_'):
         actual_units.append((props['Reference'],int(one(s,'unit')[1]),lib_id))
     if one(s,'dnp')[1] == 'yes':
         actual_dnp.append(props['Reference'])
-expected_units = [(s['reference'],s['unit'],s['library']+':'+s['symbol_name']) for s in spec['symbols'] if s['library'].startswith('A7S_')]
+expected_units = [(s['reference'],s['unit'],s['library']+':'+s['symbol_name']) for s in spec['symbols'] if s['library'].startswith('Project_')]
 if sorted(actual_units) != sorted(expected_units):
     failures.append({'placed_custom_units': 'mismatch'})
 if sorted(actual_dnp) != sorted(p['reference'] for p in spec['dnp']):
@@ -122,8 +122,8 @@ if 'PWR_FLAG' in schematic:
 if len(re.findall(r'\(no_connect\b',schematic)) != len(spec['no_connect']):
     failures.append({'schematic': 'no-connect marker count mismatch'})
 expected_hashes = {
-    'A7S_Analog_FX_RevA.kicad_pcb': '9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4',
-    'CS4282P_IMPLEMENTATION_PLAN.md': 'dd6e182e9309e132113bca9351b123bab08a6ce944e88bf7c6d0447aaf9f1d48',
+    'OrangePi_Zero3W_Analog_FX_RevA.kicad_pcb': '9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4',
+    'CS4282P_IMPLEMENTATION_PLAN.md': 'cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6',
 }
 hashes = {name: hashlib.sha256((ROOT/name).read_bytes()).hexdigest() for name in expected_hashes}
 for name, digest in hashes.items():

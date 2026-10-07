@@ -2,7 +2,7 @@
   "scope": "CS4282P schematic core, implementation plan sections 3-9 only",
   "symbols": [
     {
-      "library": "A7S_CS4282P",
+      "library": "Project_CS4282P",
       "symbol_name": "CS4282P",
       "reference": "U1",
       "value": "CS4282P",
@@ -18,7 +18,7 @@
       }
     },
     {
-      "library": "A7S_CS4282P",
+      "library": "Project_CS4282P",
       "symbol_name": "CS4282P",
       "reference": "U1",
       "value": "CS4282P",
@@ -34,7 +34,7 @@
       }
     },
     {
-      "library": "A7S_CS4282P",
+      "library": "Project_CS4282P",
       "symbol_name": "CS4282P",
       "reference": "U1",
       "value": "CS4282P",
@@ -50,7 +50,7 @@
       }
     },
     {
-      "library": "A7S_CS4282P",
+      "library": "Project_CS4282P",
       "symbol_name": "CS4282P",
       "reference": "U1",
       "value": "CS4282P",
@@ -66,7 +66,7 @@
       }
     },
     {
-      "library": "A7S_CS4282P",
+      "library": "Project_CS4282P",
       "symbol_name": "CS4282P",
       "reference": "U1",
       "value": "CS4282P",
@@ -417,7 +417,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U4",
       "value": "OPA1654",
@@ -495,7 +495,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U2",
       "value": "OPA1654",
@@ -606,7 +606,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U2",
       "value": "OPA1654",
@@ -749,7 +749,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U2",
       "value": "OPA1654",
@@ -860,7 +860,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U2",
       "value": "OPA1654",
@@ -972,7 +972,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U3",
       "value": "OPA1654",
@@ -1035,7 +1035,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U3",
       "value": "OPA1654",
@@ -1132,7 +1132,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U3",
       "value": "OPA1654",
@@ -1195,7 +1195,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U3",
       "value": "OPA1654",
@@ -1525,7 +1525,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U2",
       "value": "OPA1654",
@@ -1572,7 +1572,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U3",
       "value": "OPA1654",
@@ -1619,7 +1619,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U4",
       "value": "OPA1654",
@@ -1698,7 +1698,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U4",
       "value": "OPA1654",
@@ -1715,7 +1715,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U4",
       "value": "OPA1654",
@@ -1732,7 +1732,7 @@
       }
     },
     {
-      "library": "A7S_OPA1654",
+      "library": "Project_OPA1654",
       "symbol_name": "OPA1654",
       "reference": "U4",
       "value": "OPA1654",

@@ -1,6 +1,6 @@
 {
   "file": "OPA1654",
-  "library_id": "A7S_OPA1654:OPA1654",
+  "library_id": "Project_OPA1654:OPA1654",
   "source": "reference/datasheets/OPA1654_SBOS477B.pdf p.4 package diagram",
   "notes": [
     "SBOS477B pin-functions table has +IN D at pin 10; diagram and channel-C description identify +IN C. Diagram controls this mapping.",

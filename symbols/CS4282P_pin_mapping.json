@@ -1,6 +1,6 @@
 {
   "file": "CS4282P",
-  "library_id": "A7S_CS4282P:CS4282P",
+  "library_id": "Project_CS4282P:CS4282P",
   "source": "reference/datasheets/CS4282P_DS1318F1.pdf Tables 1-1/1-2 pp.4-6",
   "notes": [
     "Paddle uses datasheet pin identifier PAD; footprint mapping is deferred."

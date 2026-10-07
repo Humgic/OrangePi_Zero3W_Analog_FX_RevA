@@ -1,5 +1,5 @@
 (sym_lib_table
   (version 7)
-  (lib (name "A7S_CS4282P")(type "KiCad")(uri "${KIPRJMOD}/symbols/CS4282P.kicad_sym")(options "")(descr "Project CS4282P; DS1318F1; footprint deferred"))
-  (lib (name "A7S_OPA1654")(type "KiCad")(uri "${KIPRJMOD}/symbols/OPA1654.kicad_sym")(options "")(descr "Project OPA1654; SBOS477B; footprint deferred"))
+  (lib (name "Project_CS4282P")(type "KiCad")(uri "${KIPRJMOD}/symbols/CS4282P.kicad_sym")(options "")(descr "Project CS4282P; DS1318F1; footprint deferred"))
+  (lib (name "Project_OPA1654")(type "KiCad")(uri "${KIPRJMOD}/symbols/OPA1654.kicad_sym")(options "")(descr "Project OPA1654; SBOS477B; footprint deferred"))
 )

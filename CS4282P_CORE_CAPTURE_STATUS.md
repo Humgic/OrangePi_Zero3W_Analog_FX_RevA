@@ -6,7 +6,7 @@ Date: 2026-10-07. This report supersedes the earlier pin-display-name stop. Cosm
 
 Captured the implementation plan’s sections 3–9 through KiCad MCP: codec power/reference decoupling, independent ADC_BIAS_EXT, both complete differential ADC driver/filter networks, both DAC I/V/filter networks, software-mode configuration/reset/I2C, and named abstract clock/audio/host ports. There are **94 physical components**, **110 placed symbol units**, **43 resistors**, **47 capacitors**, and **70 connected named nets**.
 
-The implementation plan and PCB are unchanged. Footprint fields are empty throughout the schematic and both project-local custom libraries. No Radxa pins, Lane A/B circuitry, MCP4728, LM27762, or TPS7A2033 were implemented. Sections 10–11 measurement/loopback/isolation implementation remains deferred. Analog filter/buffer output resistors specified in the core circuitry are retained.
+The codec-core electrical plan content and PCB are unchanged by this host migration; only host naming and project paths were updated. Footprint fields are empty throughout the schematic and both project-local custom libraries. No Orange Pi Zero 3W header pins, Lane A/B circuitry, MCP4728, LM27762, or TPS7A2033 were implemented. Sections 10–11 measurement/loopback/isolation implementation remains deferred. Analog filter/buffer output resistors specified in the core circuitry are retained.
 
 ## Allocation and population
 
@@ -42,7 +42,7 @@ The earlier primary-source review and 14-file SHA-256 manifest check remain reco
 
 ## Final ERC — 21 errors, 9 warnings
 
-Native KiCad 10.0.6 ERC was run with `--severity-all`; the KiCad MCP schematic gate independently reports the same 30 violations. No exclusions or new severity/rule changes were added, and no electrical changes were made to clear findings. The project-settings SHA-256 is unchanged.
+Native KiCad 10.0.6 ERC was run with `--severity-all`; the KiCad MCP schematic gate independently reports the same 30 violations. No exclusions or new severity/rule changes were added, and no electrical changes were made to clear findings. At the time of capture, project settings were unchanged; the project filename metadata is updated only for this migration.
 
 | Severity | ERC type | Count |
 |---|---|---:|
@@ -98,7 +98,7 @@ The existing project settings disable these four ERC checks; they were left unch
 ## Remaining review holds and tool limitations
 
 - Select CODEC_IO and the BUF_VP/BUF_VN voltages/sources; verify headroom and power budget. These remain named abstract rails.
-- Resolve host synchronous-clock source, host IO compatibility and actual effect return/send levels/formats. All A7S-facing connections remain named abstract nets.
+- Resolve host synchronous-clock source, host IO compatibility and actual effect return/send levels/formats. All host-facing clock, data and control connections remain named abstract nets; Orange Pi Zero 3W header pins are unassigned.
 - Select exactly one CONFIG5 address population and validate I2C pull-ups against total bus loading.
 - Integrate or define termination for U4B–D in the later Lane A/B pass.
 - Footprints, capacitor MPN/effective values, package/paddle verification, measurements, loopback and PCB work remain deferred.
@@ -113,7 +113,7 @@ The bounded MCP project validation loop used `fix_tier="suggest"` and one iterat
 
 ## Review artifacts
 
-- [Native schematic](A7S_Analog_FX_RevA.kicad_sch)
+- [Native schematic](OrangePi_Zero3W_Analog_FX_RevA.kicad_sch)
 - [PDF review](output/CS4282P_CORE_REVIEW.pdf)
 - [All ERC findings](output/CS4282P_CORE_ERC.json)
 - [Connectivity / value / pin-mapping audit](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json)
@@ -127,6 +127,6 @@ Protected-file hashes:
 
 | File | SHA-256 |
 |---|---|
-| A7S_Analog_FX_RevA.kicad_pcb | 9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4 |
-| CS4282P_IMPLEMENTATION_PLAN.md | dd6e182e9309e132113bca9351b123bab08a6ce944e88bf7c6d0447aaf9f1d48 |
-| A7S_Analog_FX_RevA.kicad_pro | 5337831debf2574dd3251d19b08f8b023e53e7c9d694532eff210c82d88191bd |
+| OrangePi_Zero3W_Analog_FX_RevA.kicad_pcb | 9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4 |
+| CS4282P_IMPLEMENTATION_PLAN.md | cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6 |
+| OrangePi_Zero3W_Analog_FX_RevA.kicad_pro | 8aed086327c0edf3c7a455603357d9a6b048822cae255d5ad4fdf7543696708e |

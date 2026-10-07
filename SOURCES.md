@@ -20,7 +20,9 @@
 | S12 | Texas Instruments LM27762EVM User Guide SNVU534, 2016-08 | [PDF](https://www.ti.com/lit/ug/snvu534/snvu534.pdf) | `reference/eval_boards/LM27762EVM_SNVU534.pdf` | 官方资料已定位；PDF 未保存 |
 | S13 | Texas Instruments TPS7A20 Datasheet SBVS338H, Rev H, revised 2024-07 | [PDF](https://www.ti.com/lit/ds/symlink/tps7a20.pdf) | `reference/datasheets/TPS7A20_SBVS338H.pdf` | 家族数据手册和关键规格已在线核对；PDF 未保存 |
 
-## A7S / A733 平台资料
+## 历史 Radxa 主机资料与 Allwinner A733 SoC 资料
+
+S14–S17 记录的是前一候选 Radxa Cubie A7S，仅保留作历史来源，不适用于当前 Orange Pi Zero 3W 的板级接口或针脚映射。S18–S19 的 A733 内容仍可作为 SoC 级参考，但不代替 Orange Pi Zero 3W 板级证据；当前主机 header 映射未分配。
 
 | ID | 来源 | 官方链接 | 计划本地文件 | 状态 |
 |---|---|---|---|---|
@@ -28,7 +30,7 @@
 | S15 | Radxa Cubie A7S Hardware Interfaces | [逐针接口表](https://docs.radxa.com/en/cubie/a7s/hardware-interfaces) | `reference/platform/` | 逐针表已查阅；表中未列 I2S 引脚，与概述不一致 |
 | S16 | Radxa Cubie A7S schematic V1.10 | [PDF](https://dl.radxa.com/cubie/a7s/hw/radxa_cubie_a7s_schematic_v1.10.pdf) | `reference/platform/radxa_cubie_a7s_schematic_v1.10.pdf` | 官方下载页列出；本轮打开请求超时，未取到原件或核对引脚 |
 | S17 | Radxa A7S 官方下载页 / 产品简表 | [下载页](https://docs.radxa.com/en/cubie/a7s/download) | `reference/platform/` | 页面指向产品简表和 A733 技术资料 |
-| S18 | Allwinner A733 官方产品页 | [A733](https://www.allwinnertech.com/index.php?c=product&a=index&id=119) | `reference/platform/` | 产品页列出接口族信息；不足以确认 A7S 板级引脚复用 |
+| S18 | Allwinner A733 官方产品页 | [A733](https://www.allwinnertech.com/index.php?c=product&a=index&id=119) | `reference/platform/` | 产品页列出 A733 SoC 接口族信息；不足以确认 Orange Pi Zero 3W 板级 header 引脚复用 |
 | S19 | Allwinner Tina 5.0 AIoT A733 硬件文档库 | [A733 manuals](https://gitlab.com/tina5.0_aiot/product/docs/-/tree/product-aiot-stable/A733/Hardware%E7%A1%AC%E4%BB%B6%E7%B1%BB%E6%96%87%E6%A1%A3/%E8%8A%AF%E7%89%87%E6%89%8B%E5%86%8C) | `reference/platform/` | 官方文档索引含 A733 Datasheet V0.92、User Manual V0.92、PINOUT V0.91；本轮未取回原件 |
 
 ## 制板与 SMT 组装

@@ -10,11 +10,11 @@
 		(rev "A — CORE REVIEW")
 		(comment 1 "Footprints deferred. Host ports, CODEC_IO and BUF_VP/VN remain TBD.")
 		(comment 2 "U2A-D: ADC; U3A-D: DAC I/V; U4A: ADC bias; U4B-D: RESERVED/TBD.")
-		(comment 3 "CONFIG5: fit exactly one address option; both DNP pending choice. No Radxa pin mapping.")
+		(comment 3 "CONFIG5: fit exactly one address option; both DNP pending choice. No Orange Pi Zero 3W header pin mapping.")
 		(comment 4 "Measurement / loopback / source-isolation networks deferred. See core capture status and symbol pin mappings.")
 	)
 	(lib_symbols
-		(symbol "A7S_CS4282P:CS4282P"
+		(symbol "Project_CS4282P:CS4282P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1025,7 +1025,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "A7S_OPA1654:OPA1654"
+		(symbol "Project_OPA1654:OPA1654"
 			(pin_names
 				(offset 1.016)
 			)
@@ -5493,7 +5493,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_CS4282P:CS4282P")
+		(lib_id "Project_CS4282P:CS4282P")
 		(at 422.91 490.22 0)
 		(unit 5)
 		(body_style 1)
@@ -6378,7 +6378,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_CS4282P:CS4282P")
+		(lib_id "Project_CS4282P:CS4282P")
 		(at 110.49 62.23 0)
 		(unit 1)
 		(body_style 1)
@@ -6952,7 +6952,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 580.39 90.17 0)
 		(unit 1)
 		(body_style 1)
@@ -7332,7 +7332,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 619.76 449.58 0)
 		(unit 5)
 		(body_style 1)
@@ -7490,7 +7490,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 609.6 330.2 0)
 		(unit 3)
 		(body_style 1)
@@ -7748,7 +7748,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 549.91 549.91 0)
 		(unit 2)
 		(body_style 1)
@@ -7906,7 +7906,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 209.55 369.57 0)
 		(unit 2)
 		(body_style 1)
@@ -8908,7 +8908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_CS4282P:CS4282P")
+		(lib_id "Project_CS4282P:CS4282P")
 		(at 420.37 349.25 0)
 		(unit 4)
 		(body_style 1)
@@ -9160,7 +9160,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 539.75 449.58 0)
 		(unit 5)
 		(body_style 1)
@@ -10683,7 +10683,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 209.55 219.71 0)
 		(unit 2)
 		(body_style 1)
@@ -11482,7 +11482,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 609.6 219.71 0)
 		(unit 4)
 		(body_style 1)
@@ -12617,7 +12617,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 209.55 330.2 0)
 		(unit 1)
 		(body_style 1)
@@ -13441,7 +13441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_CS4282P:CS4282P")
+		(lib_id "Project_CS4282P:CS4282P")
 		(at 99.06 496.57 0)
 		(unit 2)
 		(body_style 1)
@@ -13893,7 +13893,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_CS4282P:CS4282P")
+		(lib_id "Project_CS4282P:CS4282P")
 		(at 420.37 207.01 0)
 		(unit 3)
 		(body_style 1)
@@ -14345,7 +14345,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 609.6 180.34 0)
 		(unit 3)
 		(body_style 1)
@@ -14980,7 +14980,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 699.77 449.58 0)
 		(unit 5)
 		(body_style 1)
@@ -15138,7 +15138,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 609.6 369.57 0)
 		(unit 4)
 		(body_style 1)
@@ -15296,7 +15296,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 750.57 549.91 0)
 		(unit 4)
 		(body_style 1)
@@ -16824,7 +16824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 650.24 549.91 0)
 		(unit 3)
 		(body_style 1)
@@ -17182,7 +17182,7 @@
 		)
 	)
 	(symbol
-		(lib_id "A7S_OPA1654:OPA1654")
+		(lib_id "Project_OPA1654:OPA1654")
 		(at 209.55 180.34 0)
 		(unit 1)
 		(body_style 1)

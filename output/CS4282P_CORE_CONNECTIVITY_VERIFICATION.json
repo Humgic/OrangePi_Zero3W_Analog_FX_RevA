@@ -10,8 +10,8 @@
   "no_connect_markers": 9,
   "dnp_flags": 3,
   "protected_file_hashes": {
-    "A7S_Analog_FX_RevA.kicad_pcb": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4",
-    "CS4282P_IMPLEMENTATION_PLAN.md": "dd6e182e9309e132113bca9351b123bab08a6ce944e88bf7c6d0447aaf9f1d48"
+    "OrangePi_Zero3W_Analog_FX_RevA.kicad_pcb": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4",
+    "CS4282P_IMPLEMENTATION_PLAN.md": "cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6"
   },
   "failures": []
 }

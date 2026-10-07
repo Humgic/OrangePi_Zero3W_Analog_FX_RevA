@@ -1,20 +1,20 @@
 **CS4282P block — schematic implementation plan**
 
-Review date: 2026-10-07, Asia/Shanghai. Scope: one codec block per mono PCB, including its references, local power connections, ADC drivers, DAC I/V filters, control and audio interfaces, and measurement provisions. This is a plan for subsequent capture; no KiCad files were edited.
+Review date: 2026-10-07, Asia/Shanghai. Scope: one codec block per mono PCB, including its references, local power connections, ADC drivers, DAC I/V filters, control and audio interfaces, and measurement provisions. This plan was later captured for the codec core; see CS4282P_CORE_CAPTURE_STATUS.md. This migration changes host naming only; the captured codec-local electrical content is preserved.
 
 **1. Proposed implementation and boundaries**
 
 Use one CS4282P, with channel 1 assigned to insert A and channel 2 assigned to insert B. A and B remain independent mono paths. Provide two ADC driver networks and two matching DAC I/V networks. Connect DAC1's conditioned output toward insert A; expose DAC2's conditioned output as a reserved interface until the source feeding insert B is resolved. Do not silently equate the two codec channels with the system's L/R boards. These assignments follow [PROJECT_BRIEF.md][BRIEF], “System division”; reserving DAC2 is a project proposal.
 
-The proposed baseline is software control over I2C, ADC mid-impedance mode with an independently generated and buffered ADC bias, and the datasheet's approximately 2 Vrms differential DAC output circuit. Provision the ASP for A7S-primary/codec-secondary operation, with clock source and host connector assignments still conditional on A7S evidence. Hardware resistor values below are **proposed starting populations adopted from the cited circuits**, not claims that the system signal levels, power source, or OPA1654 performance have already been validated.
+The proposed baseline is software control over I2C, ADC mid-impedance mode with an independently generated and buffered ADC bias, and the datasheet's approximately 2 Vrms differential DAC output circuit. The prior A7S-primary assumption does not transfer automatically. Codec ASP clock master/slave mode remains TBD until Orange Pi Zero 3W / Allwinner A733 clock availability and interface are verified; keep named host ports abstract and assign no header pins. Hardware resistor values below are **proposed starting populations adopted from the cited circuits**, not claims that the system signal levels, power source, or OPA1654 performance have already been validated.
 
 | Boundary | Concrete provision | Decision still required |
 |---|---|---|
 | Analog returns | `FX_A_RETURN_P/N`, `FX_B_RETURN_P/N` enter the differential ADC drivers described below | Actual effect output format, maximum signal, DC offset and source impedance; single-ended adaptation if required |
 | Analog sends | `DAC_A_SEND_P/N`, `DAC_B_SEND_P/N` leave the I/V reconstruction filters | Differential-to-single-ended conversion, target effect drive level, load and DC coupling |
 | Power | `CODEC_3V3`, `CODEC_IO`, `BUF_VP`, `BUF_VN`, common `GND` | Regulator/input current and headroom budget; buffer rail values |
-| Digital audio | Named MCLK/BCLK/FSYNC/DIN1/DOUT1 ports, with optional second data-line access | A7S pins, voltage, format, rates, number of data lanes and two-board bus topology |
-| Control | I2C SCL/SDA and active-low RESET ports; configurable device address | A7S/E902 controller ownership, voltage compatibility and bus capacitance |
+| Digital audio | Named MCLK/BCLK/FSYNC/DIN1/DOUT1 ports, with optional second data-line access | Orange Pi Zero 3W header pins, voltage, format, rates, number of data lanes and two-board bus topology |
+| Control | I2C SCL/SDA and active-low RESET ports; configurable device address | Orange Pi Zero 3W controller ownership (including whether A733 E902 is used), voltage compatibility and bus capacitance |
 
 These unresolved system interfaces are already identified in [PROJECT_BRIEF.md][BRIEF] and [DESIGN_RULES.md][RULES]. They do not prevent specifying the codec-local connections below.
 
@@ -183,7 +183,7 @@ Digital filter/HPF choices remain firmware parameters, not substitutes for the a
 
 Pin/direction/data-lane basis: [S01, Table 1-1, p.4; §§4.8.1–4.8.3, pp.35–40][S01]. Start with 33 Ω series-resistor positions following the layout guide/EVB; choose final values and placement from the actual driving end and interconnect. Place codec DOUT resistors at the codec; the host must provide source termination for signals it drives if needed. EVB receiver-side 33 Ω positions are examples, not evidence that both ends need 33 Ω. [S03-G, §§3.1–3.2, p.9][S03G]; [S03-S, R130/R133/R352/R358/R359, p.9][S03S]
 
-The following is a **48 kHz bench configuration**, conditional on a source that supplies it; it does not resolve the A7S connector:
+The following is a **48 kHz bench configuration**, conditional on a source that supplies it; it does not resolve the Orange Pi Zero 3W header or select the host clock interface:
 
 - I2S, 32-bit slots, channel order A then B, codec secondary; FSYNC = 48 kHz and BCLK = 64fs = 3.072 MHz. [S01, Table 4-13 and Fig.4-13, pp.38–39][S01]
 - Preferred MCLK-reference test: MCLK = 24.576 MHz, PLL enabled; SYSCLK_SRC = 1, PLL_REFCLK_SRC = 1, PLL_REFCLK_FREQ = 11b, SAMPLE_RATE = 001b. MCLK, BCLK and FSYNC **must derive from the same source**; arbitrary phase offset is acceptable. [S01, §4.4.2/Tables 4-8/4-9, pp.25–26; §7.2, p.56][S01]
@@ -192,7 +192,7 @@ The following is a **48 kHz bench configuration**, conditional on a source that 
 
 Do not connect the two boards' DOUT pins together in ordinary I2S mode. Use separate receive lanes, or a verified shared TDM arrangement. In the codec's TDM maximum-slot mode, the documented frames are **16 slots at 48 kHz, 8 at 96 kHz, 4 at 192 kHz**, all at 24.576 MHz BCLK for those rates; allocate nonoverlapping channel pairs, for example slots 0–1 and 2–3. Do not assume a generic four-slot 48 kHz mode from the fact that the system has four analog paths. Check host support and the shared-bus timing before choosing that option. [S01, Table 4-13, p.38; §4.8.3, pp.39–40; Table 3-14, pp.16–18][S01]
 
-No oscillator part is selected. If A7S cannot provide a supported synchronous clock set, revisit the complete clock-master arrangement. An unrelated local MCLK plus A7S-driven asynchronous BCLK/FSYNC would violate the common-source requirement. The EVB's 22.5792/24.576 MHz oscillator options are examples, not mandatory codec parts. [S01, §4.4.2, p.26][S01]; [S02, §1.5, p.8][S02]; [BRIEF, “Known design direction”][BRIEF]
+No oscillator part is selected. If the Orange Pi Zero 3W interface cannot provide a supported synchronous clock set, revisit the complete clock-master arrangement. An unrelated local MCLK plus host-driven asynchronous BCLK/FSYNC would violate the common-source requirement. The EVB's 22.5792/24.576 MHz oscillator options are examples, not mandatory codec parts. [S01, §4.4.2, p.26][S01]; [S02, §1.5, p.8][S02]; [BRIEF, “Known design direction”][BRIEF]
 
 **10. Test points and characterization access**
 
@@ -252,27 +252,27 @@ Use the production **48-pin, 6 × 6 mm QFN, 0.4 mm pitch, nominal 4.3 × 4.3 mm 
 2. Capture the independently generated ADC bias and two complete differential input filters, with the feedback nodes named explicitly.
 3. Capture two matching 300 Ω/2.4 nF DAC I/V filters and downstream measurement/isolation access; reserve DAC2's functional routing.
 4. Capture I2C address options, software-mode strap, reset policy and mutually exclusive unused-pin/source straps.
-5. Capture named host audio ports and clock/test positions; assign no A7S connector numbers until verified.
-6. Close the system-dependent items: buffer rails/power budget; actual return/send format and amplitude; OPA1654 section count and stability; A7S clock/data/IO mapping; exact capacitor MPNs/effective values and production package mapping.
+5. Capture named host audio ports and clock/test positions; assign no Orange Pi Zero 3W header pins until verified.
+6. Close the system-dependent items: buffer rails/power budget; actual return/send format and amplitude; OPA1654 section count and stability; Orange Pi Zero 3W clock/data/IO mapping; exact capacitor MPNs/effective values and production package mapping.
 7. Validate the complete analog network and tolerances, then perform ERC and a manual pin-to-source review after capture. At layout review, check every net class/placement note in §11 and explicitly resolve the continuous-plane versus EVB-cutout choice.
 
-**Ready to carry into capture:** codec pin map; 3.3 V supply topology; internal-LDO connection; all reference/decoupling networks and derating limits; ADC/DAC reference circuit populations; control/reset provisions; clock alternatives; test-point list and layout annotations. **Not released as final system values:** A7S connector mapping, buffer rails, effect level/format adaptation, final gain/loading, exact MPNs and measured performance. This is the intended distinction between a concrete block plan and a completed board design.
+**Ready to carry into capture:** codec pin map; 3.3 V supply topology; internal-LDO connection; all reference/decoupling networks and derating limits; ADC/DAC reference circuit populations; control/reset provisions; clock alternatives; test-point list and layout annotations. **Not released as final system values:** Orange Pi Zero 3W header mapping, buffer rails, effect level/format adaptation, final gain/loading, exact MPNs and measured performance. This is the intended distinction between a concrete block plan and a completed board design.
 
-[BRIEF]: /Users/humgic/Documents/A7S_Analog_FX_RevA/PROJECT_BRIEF.md
-[RULES]: /Users/humgic/Documents/A7S_Analog_FX_RevA/DESIGN_RULES.md
-[MANIFEST]: /Users/humgic/Documents/A7S_Analog_FX_RevA/reference/CS4282P_SOURCE_MANIFEST_2026-10-07.json
+[BRIEF]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/PROJECT_BRIEF.md
+[RULES]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/DESIGN_RULES.md
+[MANIFEST]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/CS4282P_SOURCE_MANIFEST_2026-10-07.json
 [INDEX]: https://master-nq.webp2.cirrus.com/products/cs4282p
 [S01]: https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf
 [S02]: https://statics.cirrus.com/pubs/manual/CDB-DC4282P-CODEC_User_Guide.pdf
 [S03]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
-[S03G]: </Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/CS4282P Schematic Layout Guidelines.pdf>
-[S03S]: /Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-SCH-REV-C0.pdf
-[S03B]: /Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-BOM-REV-C0.pdf
-[S03L]: /Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-PCB-REV-C0.pdf
-[S03H]: </Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC Schematic & Layout Header File.pdf>
+[S03G]: </Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/CS4282P Schematic Layout Guidelines.pdf>
+[S03S]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-SCH-REV-C0.pdf
+[S03B]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-BOM-REV-C0.pdf
+[S03L]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-PCB-REV-C0.pdf
+[S03H]: </Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC Schematic & Layout Header File.pdf>
 [S04]: https://statics.cirrus.com/pubs/appNote/CS430xx_Output_Buffer_Filter_Circuits.pdf
 [AIN]: https://statics.cirrus.com/pubs/appNote/CS530x_Input_Buffer_Filter_Circuits.pdf
 [HGC]: https://statics.cirrus.com/pubs/appNote/AN0596R2.pdf
-[EBASE]: /Users/humgic/Documents/A7S_Analog_FX_RevA/reference/eval_boards/CDB-PROAUDIO_User_Guide_DS1352R4.pdf
+[EBASE]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/CDB-PROAUDIO_User_Guide_DS1352R4.pdf
 [PBUL]: https://statics.cirrus.com/pubs/proBulletin/CS4282P_Product_Bulletin.pdf
 [S10]: https://www.ti.com/lit/ds/symlink/opa1654.pdf

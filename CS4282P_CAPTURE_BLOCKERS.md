@@ -2,9 +2,11 @@
 
 Review date: 2026-10-07, Asia/Shanghai.
 
+> Historical stop report for an earlier capture attempt. It is superseded by [CS4282P_CORE_CAPTURE_STATUS.md](CS4282P_CORE_CAPTURE_STATUS.md), which records the later completed codec-core capture. Its former A7S host references are historical and do not describe the current Orange Pi Zero 3W / Allwinner A733 host; host header mapping remains TBD.
+
 Capture stopped under the user's instruction to report ambiguous or unsupported required symbols, footprints, values, or connections. No codec circuitry was placed. The existing schematic has no placed symbols. The `.kicad_sch`, `.kicad_pro`, and `.kicad_pcb` files were not edited.
 
-The requested scope was the codec block in [CS4282P_IMPLEMENTATION_PLAN.md](/Users/humgic/Documents/A7S_Analog_FX_RevA/CS4282P_IMPLEMENTATION_PLAN.md), sections 3-11. Lane A, Lane B, MCP4728, LM27762, TPS7A2033, and A7S connector mapping were not implemented.
+The requested scope was the codec block in [CS4282P_IMPLEMENTATION_PLAN.md](/Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/CS4282P_IMPLEMENTATION_PLAN.md), sections 3-11. Lane A, Lane B, MCP4728, LM27762, TPS7A2033, and A7S connector mapping were not implemented.
 
 ## Findings requiring resolution
 
@@ -12,7 +14,7 @@ The requested scope was the codec block in [CS4282P_IMPLEMENTATION_PLAN.md](/Use
 |---|---|---|
 | Codec symbol | KiCad MCP `lib_search_symbols(query="CS4282P")` returned no matches. The project contains no custom symbol library. S01 Tables 1-1/1-2 provide the production pin definitions; S03-S p.9 identifies the EVB exposed pad as 49. | A verified KiCad library symbol and library ID, or an explicit plan for creating and validating one from those sources, including the exposed-pad mapping. No substitute or custom symbol was created. |
 | OPA1654 symbol | KiCad MCP `lib_search_symbols(query="OPA1654")` returned no matches. A control search in Device found resistor symbols, and MCP reported 223 symbol libraries. S10 p.4 supplies the quad pinout. | A verified OPA1654 symbol and library ID, or an explicit plan for creating and validating one from S10. The EVB's OPA1656 symbol cannot be copied as the locked device. |
-| OPA1654 footprint | S10 p.4 describes both D/SOIC-14 and PW/TSSOP-14 packages. [PARTS_STATUS.md](/Users/humgic/Documents/A7S_Analog_FX_RevA/PARTS_STATUS.md:11) leaves the project package/MPN TBD. Plan section 7 selects neither. | The package and corresponding KiCad footprint. Choosing either package would resolve an outstanding project decision. |
+| OPA1654 footprint | S10 p.4 describes both D/SOIC-14 and PW/TSSOP-14 packages. [PARTS_STATUS.md](/Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/PARTS_STATUS.md:11) leaves the project package/MPN TBD. Plan section 7 selects neither. | The package and corresponding KiCad footprint. Choosing either package would resolve an outstanding project decision. |
 | Codec and other footprints | Plan section 11 specifies the production QFN mechanical dimensions but explicitly defers the land pattern, paste, and via treatment. MCP finds both `Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.3x4.3mm` and its `_ThermalVias` variant. Passive, link, and test-pad footprint assignments are also unspecified. | An approved footprint mapping, or explicit permission to leave these fields unresolved at schematic capture. Nominal package dimensions do not select a finished land pattern. Neither QFN candidate was assigned. |
 | Spare amplifier connections | Plan section 7 counts nine active amplifier sections and three quad packages if dedicated to this block, leaving three sections. It defers their sharing/allocation. | Treatment of the remaining sections within the captured packages. No unused-input termination or additional circuit was invented. |
 | Measurement and isolation provisions | Sections 8-10 request RESET isolation, MCLK source selection, downstream effect-route links, and an initially open buffered DAC-to-ADC loopback. Their exact implementation is not provided. | Symbol/component type, value where applicable, exact net endpoints and channel pairing, and population state for each provision. The explicit 0-ohm upstream supply link does not specify these other links. |
@@ -21,7 +23,7 @@ The missing installed symbols are an asset-availability finding; the primary sou
 
 ## Source checks
 
-The local source files are present. All 14 files in [the source manifest](/Users/humgic/Documents/A7S_Analog_FX_RevA/reference/CS4282P_SOURCE_MANIFEST_2026-10-07.json), including the archive, matched their recorded SHA-256 hashes. Relevant primary-source sections were read, and circuit/package drawings were visually inspected.
+The local source files are present. All 14 files in [the source manifest](/Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/CS4282P_SOURCE_MANIFEST_2026-10-07.json), including the archive, matched their recorded SHA-256 hashes. Relevant primary-source sections were read, and circuit/package drawings were visually inspected.
 
 | Source | Material checked |
 |---|---|

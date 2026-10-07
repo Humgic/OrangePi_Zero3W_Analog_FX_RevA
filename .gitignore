@@ -6,3 +6,4 @@ reference/
 *.bak
 *.kicad_prl
 .DS_Store
+output/
