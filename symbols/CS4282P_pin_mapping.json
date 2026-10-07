@@ -1,0 +1,402 @@
+{
+  "file": "CS4282P",
+  "library_id": "A7S_CS4282P:CS4282P",
+  "source": "reference/datasheets/CS4282P_DS1318F1.pdf Tables 1-1/1-2 pp.4-6",
+  "notes": [
+    "Paddle uses datasheet pin identifier PAD; footprint mapping is deferred."
+  ],
+  "pins": [
+    {
+      "datasheet_pin_number": "2",
+      "datasheet_pin_label": "VDD_A1",
+      "datasheet_function": "Analog supply 1",
+      "kicad_pin_name": "VDD_A1",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "38",
+      "datasheet_pin_label": "VDD_A2",
+      "datasheet_function": "Analog supply 2",
+      "kicad_pin_name": "VDD_A2",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "11",
+      "datasheet_pin_label": "VDD_IO",
+      "datasheet_function": "Digital I/O supply",
+      "kicad_pin_name": "VDD_IO",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "7",
+      "datasheet_pin_label": "VDD_D",
+      "datasheet_function": "Digital supply powered by internal LDO",
+      "kicad_pin_name": "VDD_D",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "4",
+      "datasheet_pin_label": "LDO_A_FILT",
+      "datasheet_function": "Analog LDO capacitor connection",
+      "kicad_pin_name": "LDO_A_FILT",
+      "kicad_unit": 1,
+      "electrical_type": "power_out"
+    },
+    {
+      "datasheet_pin_number": "6",
+      "datasheet_pin_label": "LDO_D_FILT",
+      "datasheet_function": "Digital LDO capacitor connection",
+      "kicad_pin_name": "LDO_D_FILT",
+      "kicad_unit": 1,
+      "electrical_type": "power_out"
+    },
+    {
+      "datasheet_pin_number": "42",
+      "datasheet_pin_label": "ADC_FILTP",
+      "datasheet_function": "ADC external reference capacitor positive",
+      "kicad_pin_name": "ADC_FILTP",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "41",
+      "datasheet_pin_label": "ADC_FILTN",
+      "datasheet_function": "ADC external reference capacitor negative / ground",
+      "kicad_pin_name": "ADC_FILTN",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "47",
+      "datasheet_pin_label": "ADC_VMID",
+      "datasheet_function": "ADC mid-rail reference output",
+      "kicad_pin_name": "ADC_VMID",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "39",
+      "datasheet_pin_label": "DAC_FILTP",
+      "datasheet_function": "DAC external capacitor connection; capacitor return VDD_A2",
+      "kicad_pin_name": "DAC_FILTP",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "40",
+      "datasheet_pin_label": "DAC_FILTN",
+      "datasheet_function": "DAC external capacitor connection; capacitor return GND",
+      "kicad_pin_name": "DAC_FILTN",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "32",
+      "datasheet_pin_label": "DAC_VMID",
+      "datasheet_function": "DAC mid-rail reference output",
+      "kicad_pin_name": "DAC_VMID",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "3",
+      "datasheet_pin_label": "GND_A",
+      "datasheet_function": "Analog ground",
+      "kicad_pin_name": "GND_A",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "37",
+      "datasheet_pin_label": "GND_A",
+      "datasheet_function": "Analog ground",
+      "kicad_pin_name": "GND_A",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "12",
+      "datasheet_pin_label": "GND_D",
+      "datasheet_function": "Digital ground",
+      "kicad_pin_name": "GND_D",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "PAD",
+      "datasheet_pin_label": "GND_A",
+      "datasheet_function": "Analog ground",
+      "kicad_pin_name": "GND_A",
+      "kicad_unit": 1,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "5",
+      "datasheet_pin_label": "RESET",
+      "datasheet_function": "Active-low reset input",
+      "kicad_pin_name": "RESET",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "8",
+      "datasheet_pin_label": "MCLK",
+      "datasheet_function": "Master clock input",
+      "kicad_pin_name": "MCLK",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "9",
+      "datasheet_pin_label": "ASP_BCLK",
+      "datasheet_function": "ASP bit clock input/output",
+      "kicad_pin_name": "ASP_BCLK",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "10",
+      "datasheet_pin_label": "ASP_FSYNC",
+      "datasheet_function": "ASP frame sync input/output",
+      "kicad_pin_name": "ASP_FSYNC",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "16",
+      "datasheet_pin_label": "ASP_DIN1",
+      "datasheet_function": "ASP data input 1",
+      "kicad_pin_name": "ASP_DIN1",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "15",
+      "datasheet_pin_label": "ASP_DIN2",
+      "datasheet_function": "ASP data input 2",
+      "kicad_pin_name": "ASP_DIN2",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "14",
+      "datasheet_pin_label": "ASP_DOUT1",
+      "datasheet_function": "ASP data output 1",
+      "kicad_pin_name": "ASP_DOUT1",
+      "kicad_unit": 2,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "13",
+      "datasheet_pin_label": "ASP_DOUT2",
+      "datasheet_function": "ASP data output 2",
+      "kicad_pin_name": "ASP_DOUT2",
+      "kicad_unit": 2,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "18",
+      "datasheet_pin_label": "SPI_SDO/I2C_SCL",
+      "datasheet_function": "SPI data output / I2C clock",
+      "kicad_pin_name": "SPI_SDO/I2C_SCL",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "19",
+      "datasheet_pin_label": "SPI_SDI/I2C_SDA",
+      "datasheet_function": "SPI data input / I2C data input/output",
+      "kicad_pin_name": "SPI_SDI/I2C_SDA",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "17",
+      "datasheet_pin_label": "SPI_SCK",
+      "datasheet_function": "SPI clock input",
+      "kicad_pin_name": "SPI_SCK",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "20",
+      "datasheet_pin_label": "SPI_CS",
+      "datasheet_function": "SPI chip-select input",
+      "kicad_pin_name": "SPI_CS",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "48",
+      "datasheet_pin_label": "CONFIG1",
+      "datasheet_function": "Hardware control / software mode selection",
+      "kicad_pin_name": "CONFIG1",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "1",
+      "datasheet_pin_label": "CONFIG5",
+      "datasheet_function": "Hardware control / software-mode I2C address selection",
+      "kicad_pin_name": "CONFIG5",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "22",
+      "datasheet_pin_label": "CONFIG2/HGC_SCK",
+      "datasheet_function": "Hardware control / HGC SPI clock",
+      "kicad_pin_name": "CONFIG2/HGC_SCK",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "21",
+      "datasheet_pin_label": "CONFIG3/HGC_SDO",
+      "datasheet_function": "Hardware control / HGC SPI data output",
+      "kicad_pin_name": "CONFIG3/HGC_SDO",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "23",
+      "datasheet_pin_label": "CONFIG4/HGC_CS",
+      "datasheet_function": "Hardware control / HGC SPI chip select",
+      "kicad_pin_name": "CONFIG4/HGC_CS",
+      "kicad_unit": 2,
+      "electrical_type": "bidirectional"
+    },
+    {
+      "datasheet_pin_number": "44",
+      "datasheet_pin_label": "IN1P",
+      "datasheet_function": "ADC 1 positive input",
+      "kicad_pin_name": "IN1P",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "43",
+      "datasheet_pin_label": "IN1N",
+      "datasheet_function": "ADC 1 negative input",
+      "kicad_pin_name": "IN1N",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "46",
+      "datasheet_pin_label": "IN2P",
+      "datasheet_function": "ADC 2 positive input",
+      "kicad_pin_name": "IN2P",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "45",
+      "datasheet_pin_label": "IN2N",
+      "datasheet_function": "ADC 2 negative input",
+      "kicad_pin_name": "IN2N",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "34",
+      "datasheet_pin_label": "OUT1P",
+      "datasheet_function": "DAC 1 positive current output",
+      "kicad_pin_name": "OUT1P",
+      "kicad_unit": 4,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "33",
+      "datasheet_pin_label": "OUT1N",
+      "datasheet_function": "DAC 1 negative current output",
+      "kicad_pin_name": "OUT1N",
+      "kicad_unit": 4,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "29",
+      "datasheet_pin_label": "OUT2P",
+      "datasheet_function": "DAC 2 positive current output",
+      "kicad_pin_name": "OUT2P",
+      "kicad_unit": 4,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "28",
+      "datasheet_pin_label": "OUT2N",
+      "datasheet_function": "DAC 2 negative current output",
+      "kicad_pin_name": "OUT2N",
+      "kicad_unit": 4,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "24",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "25",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "26",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "27",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "30",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "31",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "35",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    },
+    {
+      "datasheet_pin_number": "36",
+      "datasheet_pin_label": "NC",
+      "datasheet_function": "No connection",
+      "kicad_pin_name": "NC",
+      "kicad_unit": 5,
+      "electrical_type": "no_connect"
+    }
+  ]
+}

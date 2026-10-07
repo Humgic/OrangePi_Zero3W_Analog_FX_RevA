@@ -1,0 +1,124 @@
+{
+  "file": "OPA1654",
+  "library_id": "A7S_OPA1654:OPA1654",
+  "source": "reference/datasheets/OPA1654_SBOS477B.pdf p.4 package diagram",
+  "notes": [
+    "SBOS477B pin-functions table has +IN D at pin 10; diagram and channel-C description identify +IN C. Diagram controls this mapping.",
+    "Cosmetic KiCad normalization authorized by user; electrical mappings and pin numbers unchanged.",
+    "OPA1654AIDR is intended MPN only; no footprint assigned."
+  ],
+  "pins": [
+    {
+      "datasheet_pin_number": "3",
+      "datasheet_pin_label": "+IN A",
+      "datasheet_function": "Noninverting input, channel A",
+      "kicad_pin_name": "+IN_A",
+      "kicad_unit": 1,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "2",
+      "datasheet_pin_label": "–IN A",
+      "datasheet_function": "Inverting input, channel A",
+      "kicad_pin_name": "–IN_A",
+      "kicad_unit": 1,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "1",
+      "datasheet_pin_label": "OUT A",
+      "datasheet_function": "Output, channel A",
+      "kicad_pin_name": "OUT_A",
+      "kicad_unit": 1,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "5",
+      "datasheet_pin_label": "+IN B",
+      "datasheet_function": "Noninverting input, channel B",
+      "kicad_pin_name": "+IN_B",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "6",
+      "datasheet_pin_label": "–IN B",
+      "datasheet_function": "Inverting input, channel B",
+      "kicad_pin_name": "–IN_B",
+      "kicad_unit": 2,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "7",
+      "datasheet_pin_label": "OUT B",
+      "datasheet_function": "Output, channel B",
+      "kicad_pin_name": "OUT_B",
+      "kicad_unit": 2,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "10",
+      "datasheet_pin_label": "+IN C",
+      "datasheet_function": "Noninverting input, channel C",
+      "kicad_pin_name": "+IN_C",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "9",
+      "datasheet_pin_label": "–IN C",
+      "datasheet_function": "Inverting input, channel C",
+      "kicad_pin_name": "–IN_C",
+      "kicad_unit": 3,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "8",
+      "datasheet_pin_label": "OUT C",
+      "datasheet_function": "Output, channel C",
+      "kicad_pin_name": "OUT_C",
+      "kicad_unit": 3,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "12",
+      "datasheet_pin_label": "+IN D",
+      "datasheet_function": "Noninverting input, channel D",
+      "kicad_pin_name": "+IN_D",
+      "kicad_unit": 4,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "13",
+      "datasheet_pin_label": "–IN D",
+      "datasheet_function": "Inverting input, channel D",
+      "kicad_pin_name": "–IN_D",
+      "kicad_unit": 4,
+      "electrical_type": "input"
+    },
+    {
+      "datasheet_pin_number": "14",
+      "datasheet_pin_label": "OUT D",
+      "datasheet_function": "Output, channel D",
+      "kicad_pin_name": "OUT_D",
+      "kicad_unit": 4,
+      "electrical_type": "output"
+    },
+    {
+      "datasheet_pin_number": "4",
+      "datasheet_pin_label": "V+",
+      "datasheet_function": "Positive power supply",
+      "kicad_pin_name": "V+",
+      "kicad_unit": 5,
+      "electrical_type": "power_in"
+    },
+    {
+      "datasheet_pin_number": "11",
+      "datasheet_pin_label": "V–",
+      "datasheet_function": "Negative power supply",
+      "kicad_pin_name": "V–",
+      "kicad_unit": 5,
+      "electrical_type": "power_in"
+    }
+  ]
+}

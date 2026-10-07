@@ -1,0 +1,3582 @@
+{
+  "scope": "CS4282P schematic core, implementation plan sections 3-9 only",
+  "symbols": [
+    {
+      "library": "A7S_CS4282P",
+      "symbol_name": "CS4282P",
+      "reference": "U1",
+      "value": "CS4282P",
+      "x_mm": 110.49,
+      "y_mm": 62.230000000000004,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Source": "S01 DS1318F1 Tables 1-1/1-2 pp.4-6",
+        "Role": "power and references",
+        "PinMapping": "symbols/CS4282P_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_CS4282P",
+      "symbol_name": "CS4282P",
+      "reference": "U1",
+      "value": "CS4282P",
+      "x_mm": 99.06,
+      "y_mm": 496.57,
+      "unit": 2,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Source": "S01 DS1318F1 Tables 1-1/1-2 pp.4-6",
+        "Role": "configuration and abstract host ports",
+        "PinMapping": "symbols/CS4282P_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_CS4282P",
+      "symbol_name": "CS4282P",
+      "reference": "U1",
+      "value": "CS4282P",
+      "x_mm": 420.37,
+      "y_mm": 207.01,
+      "unit": 3,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Source": "S01 DS1318F1 Tables 1-1/1-2 pp.4-6",
+        "Role": "ADC inputs A/B",
+        "PinMapping": "symbols/CS4282P_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_CS4282P",
+      "symbol_name": "CS4282P",
+      "reference": "U1",
+      "value": "CS4282P",
+      "x_mm": 420.37,
+      "y_mm": 349.25,
+      "unit": 4,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Source": "S01 DS1318F1 Tables 1-1/1-2 pp.4-6",
+        "Role": "DAC current outputs A/B",
+        "PinMapping": "symbols/CS4282P_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_CS4282P",
+      "symbol_name": "CS4282P",
+      "reference": "U1",
+      "value": "CS4282P",
+      "x_mm": 422.91,
+      "y_mm": 490.22,
+      "unit": 5,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Source": "S01 DS1318F1 Tables 1-1/1-2 pp.4-6",
+        "Role": "NC pins",
+        "PinMapping": "symbols/CS4282P_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C1",
+      "value": "4.7u",
+      "x_mm": 219.71,
+      "y_mm": 39.37,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "A1 local bulk",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C2",
+      "value": "10n",
+      "x_mm": 279.4,
+      "y_mm": 39.37,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "A1 local HF",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C3",
+      "value": "4.7u",
+      "x_mm": 340.36,
+      "y_mm": 39.37,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "A2 local bulk",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C4",
+      "value": "10n",
+      "x_mm": 400.05,
+      "y_mm": 39.37,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "A2 local HF",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C5",
+      "value": "100n",
+      "x_mm": 219.71,
+      "y_mm": 69.85,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "IO local decoupling",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C6",
+      "value": "1u",
+      "x_mm": 279.4,
+      "y_mm": 69.85,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "IO optional parallel position",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8",
+        "Population": "DNP; optional position reserved"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C7",
+      "value": "1u",
+      "x_mm": 340.36,
+      "y_mm": 69.85,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Analog LDO capacitor",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8",
+        "EffectiveMinimum": "0.8u at 1.8V; S03-G Table 2 p.3"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C8",
+      "value": "1u",
+      "x_mm": 400.05,
+      "y_mm": 69.85,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Digital LDO capacitor",
+        "Source": "Plan section 3; S01 Fig.2-2 p.8",
+        "EffectiveMinimum": "0.8u at 1.2V; S03-G Table 3 p.3"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R1",
+      "value": "1",
+      "x_mm": 165.1,
+      "y_mm": 101.6,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC reference feed",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8",
+        "Check": "Charging pulse rating TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C_Polarized",
+      "reference": "C9",
+      "value": "220u",
+      "x_mm": 219.71,
+      "y_mm": 101.6,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC reference polarized bulk",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8",
+        "Polarity": "Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND",
+        "Technology": "electrolytic"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C10",
+      "value": "4.7u",
+      "x_mm": 279.4,
+      "y_mm": 101.6,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC reference MLCC",
+        "Source": "Plan section 4; S03-G Table 7 p.4",
+        "EffectiveMinimum": "2.2u at 3.3V"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C11",
+      "value": "470n",
+      "x_mm": 340.36,
+      "y_mm": 101.6,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC reference HF",
+        "Source": "Plan section 4; S03-G Table 7 p.4",
+        "EffectiveMinimum": "220n at 3.3V"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C12",
+      "value": "2.2u",
+      "x_mm": 100.33,
+      "y_mm": 134.62,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC raw VMID bulk",
+        "Source": "Plan section 4; S03-G Table 6 p.4",
+        "EffectiveMinimum": "1u at 1.65V"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C13",
+      "value": "220n",
+      "x_mm": 160.02,
+      "y_mm": 134.62,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC raw VMID HF",
+        "Source": "Plan section 4; S03-G Table 6 p.4",
+        "EffectiveMinimum": "100n at 1.65V"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C14",
+      "value": "22u",
+      "x_mm": 219.71,
+      "y_mm": 134.62,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC negative reference cap",
+        "Source": "Plan section 4; S03-G Table 5 p.4",
+        "EffectiveMinimum": "6.8u at guide 3.3V derating condition"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C15",
+      "value": "22u",
+      "x_mm": 279.4,
+      "y_mm": 134.62,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC positive reference cap",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8; S03-G Table 5 p.4",
+        "Technology": "nonpolar MLCC",
+        "EffectiveMinimum": "6.8u at guide 3.3V derating condition",
+        "Return": "VDD_A2 / CODEC_3V3"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C16",
+      "value": "10u",
+      "x_mm": 340.36,
+      "y_mm": 134.62,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC raw VMID capacitor",
+        "Source": "Plan section 4; S03-G Table 4 p.3",
+        "EffectiveMinimum": "5u at 1.65V",
+        "Load": "Only four DAC I/V noninverting inputs; total leakage+bias below 10uA"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R2",
+      "value": "10k",
+      "x_mm": 500.38,
+      "y_mm": 44.45,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Bias upper divider",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8",
+        "Tolerance": "0.1%",
+        "Matching": "Matched divider pair; check bias tolerance/temperature"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R3",
+      "value": "10k",
+      "x_mm": 580.39,
+      "y_mm": 44.45,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Bias lower divider",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8",
+        "Tolerance": "0.1%",
+        "Matching": "Matched divider pair; check bias tolerance/temperature"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C17",
+      "value": "2.2u",
+      "x_mm": 660.4,
+      "y_mm": 44.45,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Bias divider bulk",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C18",
+      "value": "220n",
+      "x_mm": 740.41,
+      "y_mm": 44.45,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Bias divider HF",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U4",
+      "value": "OPA1654",
+      "x_mm": 580.39,
+      "y_mm": 90.17,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "Independent ADC bias follower",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R4",
+      "value": "100",
+      "x_mm": 670.5600000000001,
+      "y_mm": 90.17,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Bias output isolation",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C19",
+      "value": "4.7u",
+      "x_mm": 750.57,
+      "y_mm": 90.17,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC external bias bulk",
+        "Source": "Plan section 4; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C20",
+      "value": "68u",
+      "x_mm": 59.69,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P input coupling",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Technology": "Coupling capacitor; MPN TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R5",
+      "value": "1.2k",
+      "x_mm": 129.54,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P input resistor",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U2",
+      "value": "OPA1654",
+      "x_mm": 209.55,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "ADC A P driver",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R6",
+      "value": "10",
+      "x_mm": 289.56,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P output series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R7",
+      "value": "1",
+      "x_mm": 355.6,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P final pin series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R8",
+      "value": "300",
+      "x_mm": 129.54,
+      "y_mm": 153.67000000000002,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P resistive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Takeoff": "After 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C21",
+      "value": "680p",
+      "x_mm": 209.55,
+      "y_mm": 153.67000000000002,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A P capacitive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G",
+        "Takeoff": "Before 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C22",
+      "value": "68u",
+      "x_mm": 59.69,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N input coupling",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Technology": "Coupling capacitor; MPN TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R9",
+      "value": "1.2k",
+      "x_mm": 129.54,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N input resistor",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U2",
+      "value": "OPA1654",
+      "x_mm": 209.55,
+      "y_mm": 219.71,
+      "unit": 2,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "ADC A N driver",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R10",
+      "value": "10",
+      "x_mm": 289.56,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N output series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R11",
+      "value": "1",
+      "x_mm": 355.6,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N final pin series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R12",
+      "value": "300",
+      "x_mm": 129.54,
+      "y_mm": 246.38,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N resistive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Takeoff": "After 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C23",
+      "value": "680p",
+      "x_mm": 209.55,
+      "y_mm": 246.38,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A N capacitive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G",
+        "Takeoff": "Before 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C24",
+      "value": "15n",
+      "x_mm": 289.56,
+      "y_mm": 199.39000000000001,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A driver differential cap",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C25",
+      "value": "15n",
+      "x_mm": 355.6,
+      "y_mm": 199.39000000000001,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC A pin differential cap",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C26",
+      "value": "68u",
+      "x_mm": 459.74,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P input coupling",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Technology": "Coupling capacitor; MPN TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R13",
+      "value": "1.2k",
+      "x_mm": 529.59,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P input resistor",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U2",
+      "value": "OPA1654",
+      "x_mm": 609.6,
+      "y_mm": 180.34,
+      "unit": 3,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "ADC B P driver",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R14",
+      "value": "10",
+      "x_mm": 689.61,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P output series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R15",
+      "value": "1",
+      "x_mm": 754.38,
+      "y_mm": 180.34,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P final pin series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R16",
+      "value": "300",
+      "x_mm": 529.59,
+      "y_mm": 153.67000000000002,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P resistive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Takeoff": "After 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C27",
+      "value": "680p",
+      "x_mm": 609.6,
+      "y_mm": 153.67000000000002,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B P capacitive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G",
+        "Takeoff": "Before 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C28",
+      "value": "68u",
+      "x_mm": 459.74,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N input coupling",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Technology": "Coupling capacitor; MPN TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R17",
+      "value": "1.2k",
+      "x_mm": 529.59,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N input resistor",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U2",
+      "value": "OPA1654",
+      "x_mm": 609.6,
+      "y_mm": 219.71,
+      "unit": 4,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "ADC B N driver",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R18",
+      "value": "10",
+      "x_mm": 689.61,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N output series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R19",
+      "value": "1",
+      "x_mm": 754.38,
+      "y_mm": 219.71,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N final pin series",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R20",
+      "value": "300",
+      "x_mm": 529.59,
+      "y_mm": 246.38,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N resistive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Takeoff": "After 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C29",
+      "value": "680p",
+      "x_mm": 609.6,
+      "y_mm": 246.38,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B N capacitive feedback",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G",
+        "Takeoff": "Before 10-ohm resistor"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C30",
+      "value": "15n",
+      "x_mm": 689.61,
+      "y_mm": 199.39000000000001,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B driver differential cap",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C31",
+      "value": "15n",
+      "x_mm": 754.38,
+      "y_mm": 199.39000000000001,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ADC B pin differential cap",
+        "Source": "Plan section 5; S01 Fig.2-2 p.8",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U3",
+      "value": "OPA1654",
+      "x_mm": 209.55,
+      "y_mm": 330.2,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "DAC A P I/V",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R21",
+      "value": "300",
+      "x_mm": 129.54,
+      "y_mm": 289.56,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A P feedback resistor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C32",
+      "value": "2.4n",
+      "x_mm": 209.55,
+      "y_mm": 289.56,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A P feedback capacitor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R22",
+      "value": "100",
+      "x_mm": 299.72,
+      "y_mm": 330.2,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A P output series",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U3",
+      "value": "OPA1654",
+      "x_mm": 209.55,
+      "y_mm": 369.57,
+      "unit": 2,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "DAC A N I/V",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R23",
+      "value": "300",
+      "x_mm": 129.54,
+      "y_mm": 402.59000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A N feedback resistor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C33",
+      "value": "2.4n",
+      "x_mm": 209.55,
+      "y_mm": 402.59000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A N feedback capacitor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R24",
+      "value": "100",
+      "x_mm": 299.72,
+      "y_mm": 369.57,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A N output series",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C34",
+      "value": "100p",
+      "x_mm": 129.54,
+      "y_mm": 350.52,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A raw differential cap",
+        "Source": "Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47",
+        "Dielectric": "C0G",
+        "Check": "No connection to DAC_VMID_RAW"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C35",
+      "value": "1n",
+      "x_mm": 299.72,
+      "y_mm": 350.52,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC A send differential cap",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G",
+        "Routing": "Insert A abstract send"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U3",
+      "value": "OPA1654",
+      "x_mm": 609.6,
+      "y_mm": 330.2,
+      "unit": 3,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "DAC B P I/V",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R25",
+      "value": "300",
+      "x_mm": 529.59,
+      "y_mm": 289.56,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B P feedback resistor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C36",
+      "value": "2.4n",
+      "x_mm": 609.6,
+      "y_mm": 289.56,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B P feedback capacitor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R26",
+      "value": "100",
+      "x_mm": 699.77,
+      "y_mm": 330.2,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B P output series",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U3",
+      "value": "OPA1654",
+      "x_mm": 609.6,
+      "y_mm": 369.57,
+      "unit": 4,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "DAC B N I/V",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R27",
+      "value": "300",
+      "x_mm": 529.59,
+      "y_mm": 402.59000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B N feedback resistor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C37",
+      "value": "2.4n",
+      "x_mm": 609.6,
+      "y_mm": 402.59000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B N feedback capacitor",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R28",
+      "value": "100",
+      "x_mm": 699.77,
+      "y_mm": 369.57,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B N output series",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C38",
+      "value": "100p",
+      "x_mm": 529.59,
+      "y_mm": 350.52,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B raw differential cap",
+        "Source": "Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47",
+        "Dielectric": "C0G",
+        "Check": "No connection to DAC_VMID_RAW"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C39",
+      "value": "1n",
+      "x_mm": 699.77,
+      "y_mm": 350.52,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "DAC B send differential cap",
+        "Source": "Plan section 6; S01 Fig.5-2 p.47",
+        "Dielectric": "C0G",
+        "Routing": "Reserved conditioned DAC2 interface"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R29",
+      "value": "0",
+      "x_mm": 299.72,
+      "y_mm": 448.31,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Software control strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R30",
+      "value": "0",
+      "x_mm": 374.65,
+      "y_mm": 448.31,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "CONFIG2 disabled HGC strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R31",
+      "value": "0",
+      "x_mm": 299.72,
+      "y_mm": 469.90000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "CONFIG3 disabled HGC strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R32",
+      "value": "0",
+      "x_mm": 374.65,
+      "y_mm": 469.90000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "CONFIG4 disabled HGC strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R33",
+      "value": "0",
+      "x_mm": 299.72,
+      "y_mm": 491.49,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Unused SPI CS strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R34",
+      "value": "0",
+      "x_mm": 374.65,
+      "y_mm": 491.49,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Unused SPI SCK strap",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R35",
+      "value": "4.7k",
+      "x_mm": 299.72,
+      "y_mm": 514.35,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Address 0x31 option",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14",
+        "Population": "TBD; fit exactly one CONFIG5 option"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R36",
+      "value": "0",
+      "x_mm": 374.65,
+      "y_mm": 514.35,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Address 0x30 option",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14",
+        "Population": "TBD; fit exactly one CONFIG5 option"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R37",
+      "value": "4.7k",
+      "x_mm": 299.72,
+      "y_mm": 535.94,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "I2C SCL pullup",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14",
+        "Population": "4.7k starting population; removable; final bus loading TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R38",
+      "value": "4.7k",
+      "x_mm": 374.65,
+      "y_mm": 535.94,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "I2C SDA pullup",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14",
+        "Population": "4.7k starting population; removable; final bus loading TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R39",
+      "value": "10k",
+      "x_mm": 299.72,
+      "y_mm": 557.53,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Reset pulldown",
+        "Source": "Plan section 8; S01 Tables 1-2/4-1/4-14"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R40",
+      "value": "33",
+      "x_mm": 199.39000000000001,
+      "y_mm": 439.42,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ASP bit-clock series",
+        "Source": "Plan section 9; S03-G pp.9 / S03-S p.9",
+        "Population": "Starting position; final value/source-end placement TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R41",
+      "value": "33",
+      "x_mm": 199.39000000000001,
+      "y_mm": 469.90000000000003,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ASP frame-clock series",
+        "Source": "Plan section 9; S03-G pp.9 / S03-S p.9",
+        "Population": "Starting position; final value/source-end placement TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R42",
+      "value": "33",
+      "x_mm": 199.39000000000001,
+      "y_mm": 500.38,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ASP input-data series",
+        "Source": "Plan section 9; S03-G pp.9 / S03-S p.9",
+        "Population": "Starting position; final value/source-end placement TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "R",
+      "reference": "R43",
+      "value": "33",
+      "x_mm": 199.39000000000001,
+      "y_mm": 529.59,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "ASP output-data series",
+        "Source": "Plan section 9; S03-G pp.9 / S03-S p.9",
+        "Population": "Starting position; final value/source-end placement TBD"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U2",
+      "value": "OPA1654",
+      "x_mm": 539.75,
+      "y_mm": 449.58,
+      "unit": 5,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "Plan section 7; S10 SBOS477B p.4",
+        "Role": "Shared package supply pins; rail voltages TBD",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C40",
+      "value": "100n",
+      "x_mm": 539.75,
+      "y_mm": 480.06,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U2 positive supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C41",
+      "value": "100n",
+      "x_mm": 539.75,
+      "y_mm": 510.54,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U2 negative supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U3",
+      "value": "OPA1654",
+      "x_mm": 619.76,
+      "y_mm": 449.58,
+      "unit": 5,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "Plan section 7; S10 SBOS477B p.4",
+        "Role": "Shared package supply pins; rail voltages TBD",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C42",
+      "value": "100n",
+      "x_mm": 619.76,
+      "y_mm": 480.06,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U3 positive supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C43",
+      "value": "100n",
+      "x_mm": 619.76,
+      "y_mm": 510.54,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U3 negative supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U4",
+      "value": "OPA1654",
+      "x_mm": 699.77,
+      "y_mm": 449.58,
+      "unit": 5,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "Plan section 7; S10 SBOS477B p.4",
+        "Role": "Shared package supply pins; rail voltages TBD",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C44",
+      "value": "100n",
+      "x_mm": 699.77,
+      "y_mm": 480.06,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U4 positive supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C45",
+      "value": "100n",
+      "x_mm": 699.77,
+      "y_mm": 510.54,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "U4 negative supply bypass",
+        "Source": "Plan section 7; S10 pp.20/24"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C46",
+      "value": "10u",
+      "x_mm": 779.78,
+      "y_mm": 480.06,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Buffer positive shared bulk",
+        "Source": "Plan section 7; project starting provision",
+        "Population": "Starting provision; rail stability TBD"
+      }
+    },
+    {
+      "library": "Device",
+      "symbol_name": "C",
+      "reference": "C47",
+      "value": "10u",
+      "x_mm": 779.78,
+      "y_mm": 510.54,
+      "unit": 1,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "Role": "Buffer negative shared bulk",
+        "Source": "Plan section 7; project starting provision",
+        "Population": "Starting provision; rail stability TBD"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U4",
+      "value": "OPA1654",
+      "x_mm": 549.91,
+      "y_mm": 549.91,
+      "unit": 2,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "RESERVED/TBD for later Lane A / Lane B integration",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U4",
+      "value": "OPA1654",
+      "x_mm": 650.24,
+      "y_mm": 549.91,
+      "unit": 3,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "RESERVED/TBD for later Lane A / Lane B integration",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    },
+    {
+      "library": "A7S_OPA1654",
+      "symbol_name": "OPA1654",
+      "reference": "U4",
+      "value": "OPA1654",
+      "x_mm": 750.57,
+      "y_mm": 549.91,
+      "unit": 4,
+      "rotation": 0,
+      "footprint": "",
+      "properties": {
+        "MPN": "OPA1654AIDR",
+        "Source": "S10 SBOS477B p.4 package pinout",
+        "Role": "RESERVED/TBD for later Lane A / Lane B integration",
+        "PinMapping": "symbols/OPA1654_pin_mapping.json"
+      }
+    }
+  ],
+  "nets": [
+    {
+      "name": "CODEC_CONFIG5",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "1"
+        },
+        {
+          "reference": "R35",
+          "pin": "1"
+        },
+        {
+          "reference": "R36",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_3V3",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "2"
+        },
+        {
+          "reference": "U1",
+          "pin": "38"
+        },
+        {
+          "reference": "C1",
+          "pin": "1"
+        },
+        {
+          "reference": "C2",
+          "pin": "1"
+        },
+        {
+          "reference": "C3",
+          "pin": "1"
+        },
+        {
+          "reference": "C4",
+          "pin": "1"
+        },
+        {
+          "reference": "R1",
+          "pin": "1"
+        },
+        {
+          "reference": "C15",
+          "pin": "2"
+        },
+        {
+          "reference": "R2",
+          "pin": "1"
+        },
+        {
+          "reference": "R29",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "GND",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "3"
+        },
+        {
+          "reference": "U1",
+          "pin": "12"
+        },
+        {
+          "reference": "U1",
+          "pin": "15"
+        },
+        {
+          "reference": "U1",
+          "pin": "37"
+        },
+        {
+          "reference": "U1",
+          "pin": "41"
+        },
+        {
+          "reference": "U1",
+          "pin": "PAD"
+        },
+        {
+          "reference": "C1",
+          "pin": "2"
+        },
+        {
+          "reference": "C2",
+          "pin": "2"
+        },
+        {
+          "reference": "C3",
+          "pin": "2"
+        },
+        {
+          "reference": "C4",
+          "pin": "2"
+        },
+        {
+          "reference": "C5",
+          "pin": "2"
+        },
+        {
+          "reference": "C6",
+          "pin": "2"
+        },
+        {
+          "reference": "C7",
+          "pin": "2"
+        },
+        {
+          "reference": "C8",
+          "pin": "2"
+        },
+        {
+          "reference": "C9",
+          "pin": "2"
+        },
+        {
+          "reference": "C10",
+          "pin": "2"
+        },
+        {
+          "reference": "C11",
+          "pin": "2"
+        },
+        {
+          "reference": "C12",
+          "pin": "2"
+        },
+        {
+          "reference": "C13",
+          "pin": "2"
+        },
+        {
+          "reference": "C14",
+          "pin": "2"
+        },
+        {
+          "reference": "C16",
+          "pin": "2"
+        },
+        {
+          "reference": "R3",
+          "pin": "2"
+        },
+        {
+          "reference": "C17",
+          "pin": "2"
+        },
+        {
+          "reference": "C18",
+          "pin": "2"
+        },
+        {
+          "reference": "C19",
+          "pin": "2"
+        },
+        {
+          "reference": "R30",
+          "pin": "2"
+        },
+        {
+          "reference": "R31",
+          "pin": "2"
+        },
+        {
+          "reference": "R32",
+          "pin": "2"
+        },
+        {
+          "reference": "R34",
+          "pin": "2"
+        },
+        {
+          "reference": "R35",
+          "pin": "2"
+        },
+        {
+          "reference": "R36",
+          "pin": "2"
+        },
+        {
+          "reference": "R39",
+          "pin": "2"
+        },
+        {
+          "reference": "C40",
+          "pin": "2"
+        },
+        {
+          "reference": "C41",
+          "pin": "2"
+        },
+        {
+          "reference": "C42",
+          "pin": "2"
+        },
+        {
+          "reference": "C43",
+          "pin": "2"
+        },
+        {
+          "reference": "C44",
+          "pin": "2"
+        },
+        {
+          "reference": "C45",
+          "pin": "2"
+        },
+        {
+          "reference": "C46",
+          "pin": "2"
+        },
+        {
+          "reference": "C47",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "LDO_A_FILT",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "4"
+        },
+        {
+          "reference": "C7",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_RESET_N",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "5"
+        },
+        {
+          "reference": "R39",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CORE_1V2",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "6"
+        },
+        {
+          "reference": "U1",
+          "pin": "7"
+        },
+        {
+          "reference": "C8",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_MCLK",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "8"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_BCLK",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "9"
+        },
+        {
+          "reference": "R40",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_FSYNC",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "10"
+        },
+        {
+          "reference": "R41",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_IO",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "11"
+        },
+        {
+          "reference": "C5",
+          "pin": "1"
+        },
+        {
+          "reference": "C6",
+          "pin": "1"
+        },
+        {
+          "reference": "R33",
+          "pin": "2"
+        },
+        {
+          "reference": "R37",
+          "pin": "2"
+        },
+        {
+          "reference": "R38",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_DOUT1",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "14"
+        },
+        {
+          "reference": "R43",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_DIN1",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "16"
+        },
+        {
+          "reference": "R42",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_SPI_SCK",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "17"
+        },
+        {
+          "reference": "R34",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_I2C_SCL",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "18"
+        },
+        {
+          "reference": "R37",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_I2C_SDA",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "19"
+        },
+        {
+          "reference": "R38",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_SPI_CS",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "20"
+        },
+        {
+          "reference": "R33",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_CONFIG3",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "21"
+        },
+        {
+          "reference": "R31",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_CONFIG2",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "22"
+        },
+        {
+          "reference": "R30",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_CONFIG4",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "23"
+        },
+        {
+          "reference": "R32",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_RAW_N",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "28"
+        },
+        {
+          "reference": "U3",
+          "pin": "9"
+        },
+        {
+          "reference": "R25",
+          "pin": "2"
+        },
+        {
+          "reference": "C36",
+          "pin": "2"
+        },
+        {
+          "reference": "C38",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_RAW_P",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "29"
+        },
+        {
+          "reference": "U3",
+          "pin": "13"
+        },
+        {
+          "reference": "R27",
+          "pin": "2"
+        },
+        {
+          "reference": "C37",
+          "pin": "2"
+        },
+        {
+          "reference": "C38",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_VMID_RAW",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "32"
+        },
+        {
+          "reference": "C16",
+          "pin": "1"
+        },
+        {
+          "reference": "U3",
+          "pin": "3"
+        },
+        {
+          "reference": "U3",
+          "pin": "5"
+        },
+        {
+          "reference": "U3",
+          "pin": "10"
+        },
+        {
+          "reference": "U3",
+          "pin": "12"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_RAW_N",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "33"
+        },
+        {
+          "reference": "U3",
+          "pin": "2"
+        },
+        {
+          "reference": "R21",
+          "pin": "2"
+        },
+        {
+          "reference": "C32",
+          "pin": "2"
+        },
+        {
+          "reference": "C34",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_RAW_P",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "34"
+        },
+        {
+          "reference": "U3",
+          "pin": "6"
+        },
+        {
+          "reference": "R23",
+          "pin": "2"
+        },
+        {
+          "reference": "C33",
+          "pin": "2"
+        },
+        {
+          "reference": "C34",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_FILTP",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "39"
+        },
+        {
+          "reference": "C15",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_FILTN",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "40"
+        },
+        {
+          "reference": "C14",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_FILTP",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "42"
+        },
+        {
+          "reference": "R1",
+          "pin": "2"
+        },
+        {
+          "reference": "C9",
+          "pin": "1"
+        },
+        {
+          "reference": "C10",
+          "pin": "1"
+        },
+        {
+          "reference": "C11",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_N",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "43"
+        },
+        {
+          "reference": "R11",
+          "pin": "2"
+        },
+        {
+          "reference": "C25",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_P",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "44"
+        },
+        {
+          "reference": "R7",
+          "pin": "2"
+        },
+        {
+          "reference": "C25",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_N",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "45"
+        },
+        {
+          "reference": "R19",
+          "pin": "2"
+        },
+        {
+          "reference": "C31",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_P",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "46"
+        },
+        {
+          "reference": "R15",
+          "pin": "2"
+        },
+        {
+          "reference": "C31",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_VMID_RAW",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "47"
+        },
+        {
+          "reference": "C12",
+          "pin": "1"
+        },
+        {
+          "reference": "C13",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "CODEC_CONFIG1",
+      "endpoints": [
+        {
+          "reference": "U1",
+          "pin": "48"
+        },
+        {
+          "reference": "R29",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_BIAS_DIV",
+      "endpoints": [
+        {
+          "reference": "R2",
+          "pin": "2"
+        },
+        {
+          "reference": "R3",
+          "pin": "1"
+        },
+        {
+          "reference": "C17",
+          "pin": "1"
+        },
+        {
+          "reference": "C18",
+          "pin": "1"
+        },
+        {
+          "reference": "U4",
+          "pin": "3"
+        }
+      ]
+    },
+    {
+      "name": "ADC_BIAS_BUF",
+      "endpoints": [
+        {
+          "reference": "U4",
+          "pin": "2"
+        },
+        {
+          "reference": "U4",
+          "pin": "1"
+        },
+        {
+          "reference": "R4",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_BIAS_EXT",
+      "endpoints": [
+        {
+          "reference": "R4",
+          "pin": "2"
+        },
+        {
+          "reference": "C19",
+          "pin": "1"
+        },
+        {
+          "reference": "U2",
+          "pin": "3"
+        },
+        {
+          "reference": "U2",
+          "pin": "5"
+        },
+        {
+          "reference": "U2",
+          "pin": "10"
+        },
+        {
+          "reference": "U2",
+          "pin": "12"
+        }
+      ]
+    },
+    {
+      "name": "FX_A_RETURN_N",
+      "endpoints": [
+        {
+          "reference": "C20",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_AC_P",
+      "endpoints": [
+        {
+          "reference": "C20",
+          "pin": "2"
+        },
+        {
+          "reference": "R5",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_SUM_P",
+      "endpoints": [
+        {
+          "reference": "R5",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "2"
+        },
+        {
+          "reference": "R8",
+          "pin": "2"
+        },
+        {
+          "reference": "C21",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_DRV_P",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "1"
+        },
+        {
+          "reference": "R6",
+          "pin": "1"
+        },
+        {
+          "reference": "C21",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_FILT_P",
+      "endpoints": [
+        {
+          "reference": "R6",
+          "pin": "2"
+        },
+        {
+          "reference": "R7",
+          "pin": "1"
+        },
+        {
+          "reference": "R8",
+          "pin": "1"
+        },
+        {
+          "reference": "C24",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "FX_A_RETURN_P",
+      "endpoints": [
+        {
+          "reference": "C22",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_AC_N",
+      "endpoints": [
+        {
+          "reference": "C22",
+          "pin": "2"
+        },
+        {
+          "reference": "R9",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_SUM_N",
+      "endpoints": [
+        {
+          "reference": "R9",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "6"
+        },
+        {
+          "reference": "R12",
+          "pin": "2"
+        },
+        {
+          "reference": "C23",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_DRV_N",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "7"
+        },
+        {
+          "reference": "R10",
+          "pin": "1"
+        },
+        {
+          "reference": "C23",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_A_FILT_N",
+      "endpoints": [
+        {
+          "reference": "R10",
+          "pin": "2"
+        },
+        {
+          "reference": "R11",
+          "pin": "1"
+        },
+        {
+          "reference": "R12",
+          "pin": "1"
+        },
+        {
+          "reference": "C24",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "FX_B_RETURN_N",
+      "endpoints": [
+        {
+          "reference": "C26",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_AC_P",
+      "endpoints": [
+        {
+          "reference": "C26",
+          "pin": "2"
+        },
+        {
+          "reference": "R13",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_SUM_P",
+      "endpoints": [
+        {
+          "reference": "R13",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "9"
+        },
+        {
+          "reference": "R16",
+          "pin": "2"
+        },
+        {
+          "reference": "C27",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_DRV_P",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "8"
+        },
+        {
+          "reference": "R14",
+          "pin": "1"
+        },
+        {
+          "reference": "C27",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_FILT_P",
+      "endpoints": [
+        {
+          "reference": "R14",
+          "pin": "2"
+        },
+        {
+          "reference": "R15",
+          "pin": "1"
+        },
+        {
+          "reference": "R16",
+          "pin": "1"
+        },
+        {
+          "reference": "C30",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "FX_B_RETURN_P",
+      "endpoints": [
+        {
+          "reference": "C28",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_AC_N",
+      "endpoints": [
+        {
+          "reference": "C28",
+          "pin": "2"
+        },
+        {
+          "reference": "R17",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_SUM_N",
+      "endpoints": [
+        {
+          "reference": "R17",
+          "pin": "2"
+        },
+        {
+          "reference": "U2",
+          "pin": "13"
+        },
+        {
+          "reference": "R20",
+          "pin": "2"
+        },
+        {
+          "reference": "C29",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_DRV_N",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "14"
+        },
+        {
+          "reference": "R18",
+          "pin": "1"
+        },
+        {
+          "reference": "C29",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "ADC_B_FILT_N",
+      "endpoints": [
+        {
+          "reference": "R18",
+          "pin": "2"
+        },
+        {
+          "reference": "R19",
+          "pin": "1"
+        },
+        {
+          "reference": "R20",
+          "pin": "1"
+        },
+        {
+          "reference": "C30",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_IV_P",
+      "endpoints": [
+        {
+          "reference": "U3",
+          "pin": "1"
+        },
+        {
+          "reference": "R21",
+          "pin": "1"
+        },
+        {
+          "reference": "C32",
+          "pin": "1"
+        },
+        {
+          "reference": "R22",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_SEND_P",
+      "endpoints": [
+        {
+          "reference": "R22",
+          "pin": "2"
+        },
+        {
+          "reference": "C35",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_IV_N",
+      "endpoints": [
+        {
+          "reference": "U3",
+          "pin": "7"
+        },
+        {
+          "reference": "R23",
+          "pin": "1"
+        },
+        {
+          "reference": "C33",
+          "pin": "1"
+        },
+        {
+          "reference": "R24",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_A_SEND_N",
+      "endpoints": [
+        {
+          "reference": "R24",
+          "pin": "2"
+        },
+        {
+          "reference": "C35",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_IV_P",
+      "endpoints": [
+        {
+          "reference": "U3",
+          "pin": "8"
+        },
+        {
+          "reference": "R25",
+          "pin": "1"
+        },
+        {
+          "reference": "C36",
+          "pin": "1"
+        },
+        {
+          "reference": "R26",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_SEND_P",
+      "endpoints": [
+        {
+          "reference": "R26",
+          "pin": "2"
+        },
+        {
+          "reference": "C39",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_IV_N",
+      "endpoints": [
+        {
+          "reference": "U3",
+          "pin": "14"
+        },
+        {
+          "reference": "R27",
+          "pin": "1"
+        },
+        {
+          "reference": "C37",
+          "pin": "1"
+        },
+        {
+          "reference": "R28",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "DAC_B_SEND_N",
+      "endpoints": [
+        {
+          "reference": "R28",
+          "pin": "2"
+        },
+        {
+          "reference": "C39",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "HOST_BCLK",
+      "endpoints": [
+        {
+          "reference": "R40",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_FSYNC",
+      "endpoints": [
+        {
+          "reference": "R41",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_AUDIO_TX",
+      "endpoints": [
+        {
+          "reference": "R42",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "HOST_AUDIO_RX",
+      "endpoints": [
+        {
+          "reference": "R43",
+          "pin": "2"
+        }
+      ]
+    },
+    {
+      "name": "BUF_VP",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "4"
+        },
+        {
+          "reference": "C40",
+          "pin": "1"
+        },
+        {
+          "reference": "U3",
+          "pin": "4"
+        },
+        {
+          "reference": "C42",
+          "pin": "1"
+        },
+        {
+          "reference": "U4",
+          "pin": "4"
+        },
+        {
+          "reference": "C44",
+          "pin": "1"
+        },
+        {
+          "reference": "C46",
+          "pin": "1"
+        }
+      ]
+    },
+    {
+      "name": "BUF_VN",
+      "endpoints": [
+        {
+          "reference": "U2",
+          "pin": "11"
+        },
+        {
+          "reference": "C41",
+          "pin": "1"
+        },
+        {
+          "reference": "U3",
+          "pin": "11"
+        },
+        {
+          "reference": "C43",
+          "pin": "1"
+        },
+        {
+          "reference": "U4",
+          "pin": "11"
+        },
+        {
+          "reference": "C45",
+          "pin": "1"
+        },
+        {
+          "reference": "C47",
+          "pin": "1"
+        }
+      ]
+    }
+  ],
+  "roles": {
+    "A1 local bulk": "C1",
+    "A1 local HF": "C2",
+    "A2 local bulk": "C3",
+    "A2 local HF": "C4",
+    "IO local decoupling": "C5",
+    "IO optional parallel position": "C6",
+    "Analog LDO capacitor": "C7",
+    "Digital LDO capacitor": "C8",
+    "ADC reference feed": "R1",
+    "ADC reference polarized bulk": "C9",
+    "ADC reference MLCC": "C10",
+    "ADC reference HF": "C11",
+    "ADC raw VMID bulk": "C12",
+    "ADC raw VMID HF": "C13",
+    "DAC negative reference cap": "C14",
+    "DAC positive reference cap": "C15",
+    "DAC raw VMID capacitor": "C16",
+    "Bias upper divider": "R2",
+    "Bias lower divider": "R3",
+    "Bias divider bulk": "C17",
+    "Bias divider HF": "C18",
+    "Bias output isolation": "R4",
+    "ADC external bias bulk": "C19",
+    "ADC A P input coupling": "C20",
+    "ADC A P input resistor": "R5",
+    "ADC A P output series": "R6",
+    "ADC A P final pin series": "R7",
+    "ADC A P resistive feedback": "R8",
+    "ADC A P capacitive feedback": "C21",
+    "ADC A N input coupling": "C22",
+    "ADC A N input resistor": "R9",
+    "ADC A N output series": "R10",
+    "ADC A N final pin series": "R11",
+    "ADC A N resistive feedback": "R12",
+    "ADC A N capacitive feedback": "C23",
+    "ADC A driver differential cap": "C24",
+    "ADC A pin differential cap": "C25",
+    "ADC B P input coupling": "C26",
+    "ADC B P input resistor": "R13",
+    "ADC B P output series": "R14",
+    "ADC B P final pin series": "R15",
+    "ADC B P resistive feedback": "R16",
+    "ADC B P capacitive feedback": "C27",
+    "ADC B N input coupling": "C28",
+    "ADC B N input resistor": "R17",
+    "ADC B N output series": "R18",
+    "ADC B N final pin series": "R19",
+    "ADC B N resistive feedback": "R20",
+    "ADC B N capacitive feedback": "C29",
+    "ADC B driver differential cap": "C30",
+    "ADC B pin differential cap": "C31",
+    "DAC A P feedback resistor": "R21",
+    "DAC A P feedback capacitor": "C32",
+    "DAC A P output series": "R22",
+    "DAC A N feedback resistor": "R23",
+    "DAC A N feedback capacitor": "C33",
+    "DAC A N output series": "R24",
+    "DAC A raw differential cap": "C34",
+    "DAC A send differential cap": "C35",
+    "DAC B P feedback resistor": "R25",
+    "DAC B P feedback capacitor": "C36",
+    "DAC B P output series": "R26",
+    "DAC B N feedback resistor": "R27",
+    "DAC B N feedback capacitor": "C37",
+    "DAC B N output series": "R28",
+    "DAC B raw differential cap": "C38",
+    "DAC B send differential cap": "C39",
+    "Software control strap": "R29",
+    "CONFIG2 disabled HGC strap": "R30",
+    "CONFIG3 disabled HGC strap": "R31",
+    "CONFIG4 disabled HGC strap": "R32",
+    "Unused SPI CS strap": "R33",
+    "Unused SPI SCK strap": "R34",
+    "Address 0x31 option": "R35",
+    "Address 0x30 option": "R36",
+    "I2C SCL pullup": "R37",
+    "I2C SDA pullup": "R38",
+    "Reset pulldown": "R39",
+    "ASP bit-clock series": "R40",
+    "ASP frame-clock series": "R41",
+    "ASP input-data series": "R42",
+    "ASP output-data series": "R43",
+    "U2 positive supply bypass": "C40",
+    "U2 negative supply bypass": "C41",
+    "U3 positive supply bypass": "C42",
+    "U3 negative supply bypass": "C43",
+    "U4 positive supply bypass": "C44",
+    "U4 negative supply bypass": "C45",
+    "Buffer positive shared bulk": "C46",
+    "Buffer negative shared bulk": "C47"
+  },
+  "dnp": [
+    {
+      "reference": "C6",
+      "reason": "Plan section 3 optional CODEC_IO parallel 1u position; baseline 100n fitted"
+    },
+    {
+      "reference": "R35",
+      "reason": "CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation"
+    },
+    {
+      "reference": "R36",
+      "reason": "CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation"
+    }
+  ],
+  "endpointNet": {
+    "U1.1": "CODEC_CONFIG5",
+    "R35.1": "CODEC_CONFIG5",
+    "R36.1": "CODEC_CONFIG5",
+    "U1.2": "CODEC_3V3",
+    "U1.38": "CODEC_3V3",
+    "C1.1": "CODEC_3V3",
+    "C2.1": "CODEC_3V3",
+    "C3.1": "CODEC_3V3",
+    "C4.1": "CODEC_3V3",
+    "R1.1": "CODEC_3V3",
+    "C15.2": "CODEC_3V3",
+    "R2.1": "CODEC_3V3",
+    "R29.2": "CODEC_3V3",
+    "U1.3": "GND",
+    "U1.12": "GND",
+    "U1.15": "GND",
+    "U1.37": "GND",
+    "U1.41": "GND",
+    "U1.PAD": "GND",
+    "C1.2": "GND",
+    "C2.2": "GND",
+    "C3.2": "GND",
+    "C4.2": "GND",
+    "C5.2": "GND",
+    "C6.2": "GND",
+    "C7.2": "GND",
+    "C8.2": "GND",
+    "C9.2": "GND",
+    "C10.2": "GND",
+    "C11.2": "GND",
+    "C12.2": "GND",
+    "C13.2": "GND",
+    "C14.2": "GND",
+    "C16.2": "GND",
+    "R3.2": "GND",
+    "C17.2": "GND",
+    "C18.2": "GND",
+    "C19.2": "GND",
+    "R30.2": "GND",
+    "R31.2": "GND",
+    "R32.2": "GND",
+    "R34.2": "GND",
+    "R35.2": "GND",
+    "R36.2": "GND",
+    "R39.2": "GND",
+    "C40.2": "GND",
+    "C41.2": "GND",
+    "C42.2": "GND",
+    "C43.2": "GND",
+    "C44.2": "GND",
+    "C45.2": "GND",
+    "C46.2": "GND",
+    "C47.2": "GND",
+    "U1.4": "LDO_A_FILT",
+    "C7.1": "LDO_A_FILT",
+    "U1.5": "CODEC_RESET_N",
+    "R39.1": "CODEC_RESET_N",
+    "U1.6": "CORE_1V2",
+    "U1.7": "CORE_1V2",
+    "C8.1": "CORE_1V2",
+    "U1.8": "HOST_MCLK",
+    "U1.9": "CODEC_BCLK",
+    "R40.2": "CODEC_BCLK",
+    "U1.10": "CODEC_FSYNC",
+    "R41.2": "CODEC_FSYNC",
+    "U1.11": "CODEC_IO",
+    "C5.1": "CODEC_IO",
+    "C6.1": "CODEC_IO",
+    "R33.2": "CODEC_IO",
+    "R37.2": "CODEC_IO",
+    "R38.2": "CODEC_IO",
+    "U1.14": "CODEC_DOUT1",
+    "R43.1": "CODEC_DOUT1",
+    "U1.16": "CODEC_DIN1",
+    "R42.2": "CODEC_DIN1",
+    "U1.17": "CODEC_SPI_SCK",
+    "R34.1": "CODEC_SPI_SCK",
+    "U1.18": "HOST_I2C_SCL",
+    "R37.1": "HOST_I2C_SCL",
+    "U1.19": "HOST_I2C_SDA",
+    "R38.1": "HOST_I2C_SDA",
+    "U1.20": "CODEC_SPI_CS",
+    "R33.1": "CODEC_SPI_CS",
+    "U1.21": "CODEC_CONFIG3",
+    "R31.1": "CODEC_CONFIG3",
+    "U1.22": "CODEC_CONFIG2",
+    "R30.1": "CODEC_CONFIG2",
+    "U1.23": "CODEC_CONFIG4",
+    "R32.1": "CODEC_CONFIG4",
+    "U1.28": "DAC_B_RAW_N",
+    "U3.9": "DAC_B_RAW_N",
+    "R25.2": "DAC_B_RAW_N",
+    "C36.2": "DAC_B_RAW_N",
+    "C38.2": "DAC_B_RAW_N",
+    "U1.29": "DAC_B_RAW_P",
+    "U3.13": "DAC_B_RAW_P",
+    "R27.2": "DAC_B_RAW_P",
+    "C37.2": "DAC_B_RAW_P",
+    "C38.1": "DAC_B_RAW_P",
+    "U1.32": "DAC_VMID_RAW",
+    "C16.1": "DAC_VMID_RAW",
+    "U3.3": "DAC_VMID_RAW",
+    "U3.5": "DAC_VMID_RAW",
+    "U3.10": "DAC_VMID_RAW",
+    "U3.12": "DAC_VMID_RAW",
+    "U1.33": "DAC_A_RAW_N",
+    "U3.2": "DAC_A_RAW_N",
+    "R21.2": "DAC_A_RAW_N",
+    "C32.2": "DAC_A_RAW_N",
+    "C34.2": "DAC_A_RAW_N",
+    "U1.34": "DAC_A_RAW_P",
+    "U3.6": "DAC_A_RAW_P",
+    "R23.2": "DAC_A_RAW_P",
+    "C33.2": "DAC_A_RAW_P",
+    "C34.1": "DAC_A_RAW_P",
+    "U1.39": "DAC_FILTP",
+    "C15.1": "DAC_FILTP",
+    "U1.40": "DAC_FILTN",
+    "C14.1": "DAC_FILTN",
+    "U1.42": "ADC_FILTP",
+    "R1.2": "ADC_FILTP",
+    "C9.1": "ADC_FILTP",
+    "C10.1": "ADC_FILTP",
+    "C11.1": "ADC_FILTP",
+    "U1.43": "ADC_A_N",
+    "R11.2": "ADC_A_N",
+    "C25.2": "ADC_A_N",
+    "U1.44": "ADC_A_P",
+    "R7.2": "ADC_A_P",
+    "C25.1": "ADC_A_P",
+    "U1.45": "ADC_B_N",
+    "R19.2": "ADC_B_N",
+    "C31.2": "ADC_B_N",
+    "U1.46": "ADC_B_P",
+    "R15.2": "ADC_B_P",
+    "C31.1": "ADC_B_P",
+    "U1.47": "ADC_VMID_RAW",
+    "C12.1": "ADC_VMID_RAW",
+    "C13.1": "ADC_VMID_RAW",
+    "U1.48": "CODEC_CONFIG1",
+    "R29.1": "CODEC_CONFIG1",
+    "R2.2": "ADC_BIAS_DIV",
+    "R3.1": "ADC_BIAS_DIV",
+    "C17.1": "ADC_BIAS_DIV",
+    "C18.1": "ADC_BIAS_DIV",
+    "U4.3": "ADC_BIAS_DIV",
+    "U4.2": "ADC_BIAS_BUF",
+    "U4.1": "ADC_BIAS_BUF",
+    "R4.1": "ADC_BIAS_BUF",
+    "R4.2": "ADC_BIAS_EXT",
+    "C19.1": "ADC_BIAS_EXT",
+    "U2.3": "ADC_BIAS_EXT",
+    "U2.5": "ADC_BIAS_EXT",
+    "U2.10": "ADC_BIAS_EXT",
+    "U2.12": "ADC_BIAS_EXT",
+    "C20.1": "FX_A_RETURN_N",
+    "C20.2": "ADC_A_AC_P",
+    "R5.1": "ADC_A_AC_P",
+    "R5.2": "ADC_A_SUM_P",
+    "U2.2": "ADC_A_SUM_P",
+    "R8.2": "ADC_A_SUM_P",
+    "C21.2": "ADC_A_SUM_P",
+    "U2.1": "ADC_A_DRV_P",
+    "R6.1": "ADC_A_DRV_P",
+    "C21.1": "ADC_A_DRV_P",
+    "R6.2": "ADC_A_FILT_P",
+    "R7.1": "ADC_A_FILT_P",
+    "R8.1": "ADC_A_FILT_P",
+    "C24.1": "ADC_A_FILT_P",
+    "C22.1": "FX_A_RETURN_P",
+    "C22.2": "ADC_A_AC_N",
+    "R9.1": "ADC_A_AC_N",
+    "R9.2": "ADC_A_SUM_N",
+    "U2.6": "ADC_A_SUM_N",
+    "R12.2": "ADC_A_SUM_N",
+    "C23.2": "ADC_A_SUM_N",
+    "U2.7": "ADC_A_DRV_N",
+    "R10.1": "ADC_A_DRV_N",
+    "C23.1": "ADC_A_DRV_N",
+    "R10.2": "ADC_A_FILT_N",
+    "R11.1": "ADC_A_FILT_N",
+    "R12.1": "ADC_A_FILT_N",
+    "C24.2": "ADC_A_FILT_N",
+    "C26.1": "FX_B_RETURN_N",
+    "C26.2": "ADC_B_AC_P",
+    "R13.1": "ADC_B_AC_P",
+    "R13.2": "ADC_B_SUM_P",
+    "U2.9": "ADC_B_SUM_P",
+    "R16.2": "ADC_B_SUM_P",
+    "C27.2": "ADC_B_SUM_P",
+    "U2.8": "ADC_B_DRV_P",
+    "R14.1": "ADC_B_DRV_P",
+    "C27.1": "ADC_B_DRV_P",
+    "R14.2": "ADC_B_FILT_P",
+    "R15.1": "ADC_B_FILT_P",
+    "R16.1": "ADC_B_FILT_P",
+    "C30.1": "ADC_B_FILT_P",
+    "C28.1": "FX_B_RETURN_P",
+    "C28.2": "ADC_B_AC_N",
+    "R17.1": "ADC_B_AC_N",
+    "R17.2": "ADC_B_SUM_N",
+    "U2.13": "ADC_B_SUM_N",
+    "R20.2": "ADC_B_SUM_N",
+    "C29.2": "ADC_B_SUM_N",
+    "U2.14": "ADC_B_DRV_N",
+    "R18.1": "ADC_B_DRV_N",
+    "C29.1": "ADC_B_DRV_N",
+    "R18.2": "ADC_B_FILT_N",
+    "R19.1": "ADC_B_FILT_N",
+    "R20.1": "ADC_B_FILT_N",
+    "C30.2": "ADC_B_FILT_N",
+    "U3.1": "DAC_A_IV_P",
+    "R21.1": "DAC_A_IV_P",
+    "C32.1": "DAC_A_IV_P",
+    "R22.1": "DAC_A_IV_P",
+    "R22.2": "DAC_A_SEND_P",
+    "C35.1": "DAC_A_SEND_P",
+    "U3.7": "DAC_A_IV_N",
+    "R23.1": "DAC_A_IV_N",
+    "C33.1": "DAC_A_IV_N",
+    "R24.1": "DAC_A_IV_N",
+    "R24.2": "DAC_A_SEND_N",
+    "C35.2": "DAC_A_SEND_N",
+    "U3.8": "DAC_B_IV_P",
+    "R25.1": "DAC_B_IV_P",
+    "C36.1": "DAC_B_IV_P",
+    "R26.1": "DAC_B_IV_P",
+    "R26.2": "DAC_B_SEND_P",
+    "C39.1": "DAC_B_SEND_P",
+    "U3.14": "DAC_B_IV_N",
+    "R27.1": "DAC_B_IV_N",
+    "C37.1": "DAC_B_IV_N",
+    "R28.1": "DAC_B_IV_N",
+    "R28.2": "DAC_B_SEND_N",
+    "C39.2": "DAC_B_SEND_N",
+    "R40.1": "HOST_BCLK",
+    "R41.1": "HOST_FSYNC",
+    "R42.1": "HOST_AUDIO_TX",
+    "R43.2": "HOST_AUDIO_RX",
+    "U2.4": "BUF_VP",
+    "C40.1": "BUF_VP",
+    "U3.4": "BUF_VP",
+    "C42.1": "BUF_VP",
+    "U4.4": "BUF_VP",
+    "C44.1": "BUF_VP",
+    "C46.1": "BUF_VP",
+    "U2.11": "BUF_VN",
+    "C41.1": "BUF_VN",
+    "U3.11": "BUF_VN",
+    "C43.1": "BUF_VN",
+    "U4.11": "BUF_VN",
+    "C45.1": "BUF_VN",
+    "C47.1": "BUF_VN"
+  },
+  "no_connect": [
+    {
+      "reference": "U1",
+      "pin": "13"
+    },
+    {
+      "reference": "U1",
+      "pin": "24"
+    },
+    {
+      "reference": "U1",
+      "pin": "25"
+    },
+    {
+      "reference": "U1",
+      "pin": "26"
+    },
+    {
+      "reference": "U1",
+      "pin": "27"
+    },
+    {
+      "reference": "U1",
+      "pin": "30"
+    },
+    {
+      "reference": "U1",
+      "pin": "31"
+    },
+    {
+      "reference": "U1",
+      "pin": "35"
+    },
+    {
+      "reference": "U1",
+      "pin": "36"
+    }
+  ],
+  "reserved": [
+    {
+      "reference": "U4",
+      "pin": "5"
+    },
+    {
+      "reference": "U4",
+      "pin": "6"
+    },
+    {
+      "reference": "U4",
+      "pin": "7"
+    },
+    {
+      "reference": "U4",
+      "pin": "8"
+    },
+    {
+      "reference": "U4",
+      "pin": "9"
+    },
+    {
+      "reference": "U4",
+      "pin": "10"
+    },
+    {
+      "reference": "U4",
+      "pin": "12"
+    },
+    {
+      "reference": "U4",
+      "pin": "13"
+    },
+    {
+      "reference": "U4",
+      "pin": "14"
+    }
+  ],
+  "abstract_nets": [
+    "CODEC_3V3",
+    "CODEC_IO",
+    "BUF_VP",
+    "BUF_VN",
+    "FX_A_RETURN_P",
+    "FX_A_RETURN_N",
+    "FX_B_RETURN_P",
+    "FX_B_RETURN_N",
+    "DAC_A_SEND_P",
+    "DAC_A_SEND_N",
+    "DAC_B_SEND_P",
+    "DAC_B_SEND_N",
+    "HOST_MCLK",
+    "HOST_BCLK",
+    "HOST_FSYNC",
+    "HOST_AUDIO_TX",
+    "HOST_AUDIO_RX",
+    "HOST_I2C_SCL",
+    "HOST_I2C_SDA",
+    "CODEC_RESET_N"
+  ],
+  "notes": [
+    "ADC_FILTN pin41 is directly GND; no characterization link.",
+    "MCLK remains HOST_MCLK directly; source-selection/ground alternative and test/isolation implementation deferred by narrowed scope.",
+    "No measurement/loopback or isolation routing links; analog output isolation/filter resistors remain as specified core circuitry.",
+    "Both address options DNP pending assembly selection; fit exactly one before operation.",
+    "U4B-D explicitly RESERVED/TBD without termination."
+  ]
+}

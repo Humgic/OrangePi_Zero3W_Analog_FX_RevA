@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "error": 21,
+    "warning": 9
+  },
+  "types": {
+    "pin_not_driven": 7,
+    "power_pin_not_driven": 5,
+    "pin_not_connected": 9,
+    "isolated_pin_label": 9
+  },
+  "total": 30,
+  "ignored_checks": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "snapshot_sha256": "9ce6e4c09a0b2ec9f20e94e4bfd254e0ba98d99cd59222efad3bf6667dbda906",
+  "schematic_unchanged_during_native_checks": true
+}

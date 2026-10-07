@@ -1,0 +1,81 @@
+{
+  "text": "project_full_validation_loop: 1/1 iteration(s) used.\nSuggested fixes:\n  [SUGGEST] Schematic: call sch_get_bounding_boxes() - Check for overlapping symbols: get current bounding boxes, then use sch_find_free_placement + sch_auto_place_symbols to fix.\n  [SUGGEST] Schematic connectivity: call sch_check_power_flags() - Add missing PWR_FLAG symbols to power nets.\n  [SUGGEST] Pre-sync: call sch_add_missing_junctions() - Repair missing schematic junctions before PCB sync.\n  [SUGGEST] Schematic cosmetics: call sch_cosmetic_score() - Re-score cosmetics and read worst_category to pick the right fixer.\n  [SUGGEST] PCB: call run_drc() - Run DRC to identify remaining rule violations.\n  [SUGGEST] Placement: call pcb_place_decoupling_caps() - Place decoupling capacitors near their IC partners.\n  [SUGGEST] PCB transfer: call pcb_sync_from_schematic() - Synchronise PCB footprints from the schematic netlist.\n  [SUGGEST] Manufacturing: call dfm_run_manufacturer_check() - Run detailed DFM check to see specific manufacturing violations.",
+  "gate_status": "BLOCKED",
+  "iterations_used": 1,
+  "actions": [
+    {
+      "gate": "Schematic",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "Annotate un-annotated schematic symbols.",
+      "agent_tool": "sch_get_bounding_boxes",
+      "agent_description": "Check for overlapping symbols: get current bounding boxes, then use sch_find_free_placement + sch_auto_place_symbols to fix.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "Schematic connectivity",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "Insert missing junctions at wire T-intersections.",
+      "agent_tool": "sch_check_power_flags",
+      "agent_description": "Add missing PWR_FLAG symbols to power nets.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "Pre-sync",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "Repair missing schematic junctions before PCB sync.",
+      "agent_tool": "sch_add_missing_junctions",
+      "agent_description": "Repair missing schematic junctions before PCB sync.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "Schematic cosmetics",
+      "status": "WARN",
+      "auto_fixed": false,
+      "auto_fix_description": "",
+      "agent_tool": "sch_cosmetic_score",
+      "agent_description": "Re-score cosmetics and read worst_category to pick the right fixer.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "PCB",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "Refill copper zones to resolve unconnected-net violations.",
+      "agent_tool": "run_drc",
+      "agent_description": "Run DRC to identify remaining rule violations.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "Placement",
+      "status": "BLOCKED",
+      "auto_fixed": false,
+      "auto_fix_description": "",
+      "agent_tool": "pcb_place_decoupling_caps",
+      "agent_description": "Place decoupling capacitors near their IC partners.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "PCB transfer",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "",
+      "agent_tool": "pcb_sync_from_schematic",
+      "agent_description": "Synchronise PCB footprints from the schematic netlist.",
+      "sampling_guidance": ""
+    },
+    {
+      "gate": "Manufacturing",
+      "status": "FAIL",
+      "auto_fixed": false,
+      "auto_fix_description": "Refill zones — common cause of DFM copper-coverage failures.",
+      "agent_tool": "dfm_run_manufacturer_check",
+      "agent_description": "Run detailed DFM check to see specific manufacturing violations.",
+      "sampling_guidance": ""
+    }
+  ],
+  "remaining_issues": 8,
+  "ready_for_release": false
+}

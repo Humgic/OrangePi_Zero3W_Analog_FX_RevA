@@ -1,0 +1,89 @@
+Connectivity groups (88 total):
+- Group 1: ADC_A_AC_N | pins=C22:2, R9:1 | points=4
+- Group 2: ADC_A_AC_P | pins=C20:2, R5:1 | points=4
+- Group 3: ADC_A_DRV_N | pins=C23:1, R10:1, U2:7 | points=6
+- Group 4: ADC_A_DRV_P | pins=C21:1, R6:1, U2:1 | points=6
+- Group 5: ADC_A_FILT_N | pins=C24:2, R10:2, R11:1, R12:1 | points=8
+- Group 6: ADC_A_FILT_P | pins=C24:1, R6:2, R7:1, R8:1 | points=8
+- Group 7: ADC_A_N | pins=C25:2, R11:2, U1:43 | points=6
+- Group 8: ADC_A_P | pins=C25:1, R7:2, U1:44 | points=6
+- Group 9: ADC_A_SUM_N | pins=C23:2, R12:2, R9:2, U2:6 | points=8
+- Group 10: ADC_A_SUM_P | pins=C21:2, R5:2, R8:2, U2:2 | points=8
+- Group 11: ADC_BIAS_BUF | pins=R4:1, U4:1, U4:2 | points=6
+- Group 12: ADC_BIAS_DIV | pins=C17:1, C18:1, R2:2, R3:1, U4:3 | points=10
+- Group 13: ADC_BIAS_EXT | pins=C19:1, R4:2, U2:10, U2:12, U2:3, U2:5 | points=12
+- Group 14: ADC_B_AC_N | pins=C28:2, R17:1 | points=4
+- Group 15: ADC_B_AC_P | pins=C26:2, R13:1 | points=4
+- Group 16: ADC_B_DRV_N | pins=C29:1, R18:1, U2:14 | points=6
+- Group 17: ADC_B_DRV_P | pins=C27:1, R14:1, U2:8 | points=6
+- Group 18: ADC_B_FILT_N | pins=C30:2, R18:2, R19:1, R20:1 | points=8
+- Group 19: ADC_B_FILT_P | pins=C30:1, R14:2, R15:1, R16:1 | points=8
+- Group 20: ADC_B_N | pins=C31:2, R19:2, U1:45 | points=6
+- Group 21: ADC_B_P | pins=C31:1, R15:2, U1:46 | points=6
+- Group 22: ADC_B_SUM_N | pins=C29:2, R17:2, R20:2, U2:13 | points=8
+- Group 23: ADC_B_SUM_P | pins=C27:2, R13:2, R16:2, U2:9 | points=8
+- Group 24: ADC_FILTP | pins=C10:1, C11:1, C9:1, R1:2, U1:42 | points=10
+- Group 25: ADC_VMID_RAW | pins=C12:1, C13:1, U1:47 | points=6
+- Group 26: BUF_VN | pins=C41:1, C43:1, C45:1, C47:1, U2:11, U3:11, U4:11 | points=14
+- Group 27: BUF_VP | pins=C40:1, C42:1, C44:1, C46:1, U2:4, U3:4, U4:4 | points=14
+- Group 28: CODEC_3V3 | pins=C1:1, C15:2, C2:1, C3:1, C4:1, R1:1, R2:1, R29:2, U1:2, U1:38 | points=20
+- Group 29: CODEC_BCLK | pins=R40:2, U1:9 | points=4
+- Group 30: CODEC_CONFIG1 | pins=R29:1, U1:48 | points=4
+- Group 31: CODEC_CONFIG2 | pins=R30:1, U1:22 | points=4
+- Group 32: CODEC_CONFIG3 | pins=R31:1, U1:21 | points=4
+- Group 33: CODEC_CONFIG4 | pins=R32:1, U1:23 | points=4
+- Group 34: CODEC_CONFIG5 | pins=R35:1, R36:1, U1:1 | points=6
+- Group 35: CODEC_DIN1 | pins=R42:2, U1:16 | points=4
+- Group 36: CODEC_DOUT1 | pins=R43:1, U1:14 | points=4
+- Group 37: CODEC_FSYNC | pins=R41:2, U1:10 | points=4
+- Group 38: CODEC_IO | pins=C5:1, C6:1, R33:2, R37:2, R38:2, U1:11 | points=12
+- Group 39: CODEC_RESET_N | pins=R39:1, U1:5 | points=4
+- Group 40: CODEC_SPI_CS | pins=R33:1, U1:20 | points=4
+- Group 41: CODEC_SPI_SCK | pins=R34:1, U1:17 | points=4
+- Group 42: CORE_1V2 | pins=C8:1, U1:6, U1:7 | points=6
+- Group 43: DAC_A_IV_N | pins=C33:1, R23:1, R24:1, U3:7 | points=8
+- Group 44: DAC_A_IV_P | pins=C32:1, R21:1, R22:1, U3:1 | points=8
+- Group 45: DAC_A_RAW_N | pins=C32:2, C34:2, R21:2, U1:33, U3:2 | points=10
+- Group 46: DAC_A_RAW_P | pins=C33:2, C34:1, R23:2, U1:34, U3:6 | points=10
+- Group 47: DAC_A_SEND_N | pins=C35:2, R24:2 | points=4
+- Group 48: DAC_A_SEND_P | pins=C35:1, R22:2 | points=4
+- Group 49: DAC_B_IV_N | pins=C37:1, R27:1, R28:1, U3:14 | points=8
+- Group 50: DAC_B_IV_P | pins=C36:1, R25:1, R26:1, U3:8 | points=8
+- Group 51: DAC_B_RAW_N | pins=C36:2, C38:2, R25:2, U1:28, U3:9 | points=10
+- Group 52: DAC_B_RAW_P | pins=C37:2, C38:1, R27:2, U1:29, U3:13 | points=10
+- Group 53: DAC_B_SEND_N | pins=C39:2, R28:2 | points=4
+- Group 54: DAC_B_SEND_P | pins=C39:1, R26:2 | points=4
+- Group 55: DAC_FILTN | pins=C14:1, U1:40 | points=4
+- Group 56: DAC_FILTP | pins=C15:1, U1:39 | points=4
+- Group 57: DAC_VMID_RAW | pins=C16:1, U1:32, U3:10, U3:12, U3:3, U3:5 | points=12
+- Group 58: FX_A_RETURN_N | pins=C20:1 | points=2
+- Group 59: FX_A_RETURN_P | pins=C22:1 | points=2
+- Group 60: FX_B_RETURN_N | pins=C26:1 | points=2
+- Group 61: FX_B_RETURN_P | pins=C28:1 | points=2
+- Group 62: GND | pins=C1:2, C10:2, C11:2, C12:2, C13:2, C14:2, C16:2, C17:2, C18:2, C19:2, C2:2, C3:2, C4:2, C40:2, C41:2, C42:2, C43:2, C44:2, C45:2, C46:2, C47:2, C5:2, C6:2, C7:2, C8:2, C9:2, R3:2, R30:2, R31:2, R32:2, R34:2, R35:2, R36:2, R39:2, U1:12, U1:15, U1:3, U1:37, U1:41, U1:PAD | points=80
+- Group 63: HOST_AUDIO_RX | pins=R43:2 | points=2
+- Group 64: HOST_AUDIO_TX | pins=R42:1 | points=2
+- Group 65: HOST_BCLK | pins=R40:1 | points=2
+- Group 66: HOST_FSYNC | pins=R41:1 | points=2
+- Group 67: HOST_I2C_SCL | pins=R37:1, U1:18 | points=4
+- Group 68: HOST_I2C_SDA | pins=R38:1, U1:19 | points=4
+- Group 69: HOST_MCLK | pins=U1:8 | points=2
+- Group 70: LDO_A_FILT | pins=C7:1, U1:4 | points=4
+- Group 71: ~no-connect | pins=U1:31 | points=1
+- Group 72: ~no-connect | pins=U1:35 | points=1
+- Group 73: ~no-connect | pins=U1:36 | points=1
+- Group 74: ~no-connect | pins=U1:26 | points=1
+- Group 75: ~no-connect | pins=U1:25 | points=1
+- Group 76: ~no-connect | pins=U1:30 | points=1
+- Group 77: ~no-connect | pins=U1:13 | points=1
+- Group 78: ~no-connect | pins=U1:27 | points=1
+- Group 79: ~no-connect | pins=U1:24 | points=1
+- Group 80: ~unnamed | pins=U4:5 | points=1
+- Group 81: ~unnamed | pins=U4:6 | points=1
+- Group 82: ~unnamed | pins=U4:7 | points=1
+- Group 83: ~unnamed | pins=U4:12 | points=1
+- Group 84: ~unnamed | pins=U4:13 | points=1
+- Group 85: ~unnamed | pins=U4:14 | points=1
+- Group 86: ~unnamed | pins=U4:8 | points=1
+- Group 87: ~unnamed | pins=U4:9 | points=1
+- Group 88: ~unnamed | pins=U4:10 | points=1

@@ -1,0 +1,3454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/Users/humgic/Documents/A7S_Analog_FX_RevA/A7S_Analog_FX_RevA.kicad_sch</source>
+    <date>2026-10-07T17:16:06</date>
+    <tool>Eeschema 10.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>CS4282P schematic core — plan sections 3–9</title>
+        <company/>
+        <rev>A — CORE REVIEW</rev>
+        <date>2026-10-07</date>
+        <source>A7S_Analog_FX_RevA.kicad_sch</source>
+        <comment number="1" value="Footprints deferred. Host ports, CODEC_IO and BUF_VP/VN remain TBD."/>
+        <comment number="2" value="U2A-D: ADC; U3A-D: DAC I/V; U4A: ADC bias; U4B-D: RESERVED/TBD."/>
+        <comment number="3" value="CONFIG5: fit exactly one address option; both DNP pending choice. No Radxa pin mapping."/>
+        <comment number="4" value="Measurement / loopback / source-isolation networks deferred. See core capture status and symbol pin mappings."/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>4.7u</value>
+      <fields>
+        <field name="Role">A1 local bulk</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="A1 local bulk"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aac4fbe2-d4db-4f6e-bb91-80792821733d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10n</value>
+      <fields>
+        <field name="Role">A1 local HF</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="A1 local HF"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd020d2b-df19-456a-8bfa-cbfae8f0ba1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>4.7u</value>
+      <fields>
+        <field name="Role">A2 local bulk</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="A2 local bulk"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>155794b5-be09-4062-bb9f-d37527fcba2d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10n</value>
+      <fields>
+        <field name="Role">A2 local HF</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="A2 local HF"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03aedda3-935e-4a86-b11d-cef324c060c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <fields>
+        <field name="Role">IO local decoupling</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="IO local decoupling"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1120fc14-ad91-408c-b380-0d87d057aa51</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>1u</value>
+      <fields>
+        <field name="Role">IO optional parallel position</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="Population">DNP; optional position reserved</field>
+        <field name="DNP Reason">Plan section 3 optional CODEC_IO parallel 1u position; baseline 100n fitted</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="IO optional parallel position"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="Population" value="DNP; optional position reserved"/>
+      <property name="DNP Reason" value="Plan section 3 optional CODEC_IO parallel 1u position; baseline 100n fitted"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d098d373-d1b2-4dad-867d-41cbce2c9757</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>1u</value>
+      <fields>
+        <field name="Role">Analog LDO capacitor</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="EffectiveMinimum">0.8u at 1.8V; S03-G Table 2 p.3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Analog LDO capacitor"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="EffectiveMinimum" value="0.8u at 1.8V; S03-G Table 2 p.3"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42cbcdff-2099-4d65-bd98-db348122319b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>1u</value>
+      <fields>
+        <field name="Role">Digital LDO capacitor</field>
+        <field name="Source">Plan section 3; S01 Fig.2-2 p.8</field>
+        <field name="EffectiveMinimum">0.8u at 1.2V; S03-G Table 3 p.3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Digital LDO capacitor"/>
+      <property name="Source" value="Plan section 3; S01 Fig.2-2 p.8"/>
+      <property name="EffectiveMinimum" value="0.8u at 1.2V; S03-G Table 3 p.3"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f4dac153-aa39-46be-bcef-c951cf65e9a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>220u</value>
+      <fields>
+        <field name="Role">ADC reference polarized bulk</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Polarity">Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND</field>
+        <field name="Technology">electrolytic</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Role" value="ADC reference polarized bulk"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Polarity" value="Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND"/>
+      <property name="Technology" value="electrolytic"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94333c69-4dbd-4312-86c2-27e6f47b954c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>4.7u</value>
+      <fields>
+        <field name="Role">ADC reference MLCC</field>
+        <field name="Source">Plan section 4; S03-G Table 7 p.4</field>
+        <field name="EffectiveMinimum">2.2u at 3.3V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC reference MLCC"/>
+      <property name="Source" value="Plan section 4; S03-G Table 7 p.4"/>
+      <property name="EffectiveMinimum" value="2.2u at 3.3V"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6849376-f742-4ce5-a6b4-2f32ac9af7f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>470n</value>
+      <fields>
+        <field name="Role">ADC reference HF</field>
+        <field name="Source">Plan section 4; S03-G Table 7 p.4</field>
+        <field name="EffectiveMinimum">220n at 3.3V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC reference HF"/>
+      <property name="Source" value="Plan section 4; S03-G Table 7 p.4"/>
+      <property name="EffectiveMinimum" value="220n at 3.3V"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>560a7c30-f3c5-4a0a-8e75-ac91b9f374b6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>2.2u</value>
+      <fields>
+        <field name="Role">ADC raw VMID bulk</field>
+        <field name="Source">Plan section 4; S03-G Table 6 p.4</field>
+        <field name="EffectiveMinimum">1u at 1.65V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC raw VMID bulk"/>
+      <property name="Source" value="Plan section 4; S03-G Table 6 p.4"/>
+      <property name="EffectiveMinimum" value="1u at 1.65V"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d75b0c6-ed3f-483d-bd69-e8ff0438516c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>220n</value>
+      <fields>
+        <field name="Role">ADC raw VMID HF</field>
+        <field name="Source">Plan section 4; S03-G Table 6 p.4</field>
+        <field name="EffectiveMinimum">100n at 1.65V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC raw VMID HF"/>
+      <property name="Source" value="Plan section 4; S03-G Table 6 p.4"/>
+      <property name="EffectiveMinimum" value="100n at 1.65V"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7463ffa-20b8-434a-918f-8856ea23926f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>22u</value>
+      <fields>
+        <field name="Role">DAC negative reference cap</field>
+        <field name="Source">Plan section 4; S03-G Table 5 p.4</field>
+        <field name="EffectiveMinimum">6.8u at guide 3.3V derating condition</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC negative reference cap"/>
+      <property name="Source" value="Plan section 4; S03-G Table 5 p.4"/>
+      <property name="EffectiveMinimum" value="6.8u at guide 3.3V derating condition"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f992b42b-9c88-4306-992a-09d24b987006</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>22u</value>
+      <fields>
+        <field name="Role">DAC positive reference cap</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8; S03-G Table 5 p.4</field>
+        <field name="Technology">nonpolar MLCC</field>
+        <field name="EffectiveMinimum">6.8u at guide 3.3V derating condition</field>
+        <field name="Return">VDD_A2 / CODEC_3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC positive reference cap"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8; S03-G Table 5 p.4"/>
+      <property name="Technology" value="nonpolar MLCC"/>
+      <property name="EffectiveMinimum" value="6.8u at guide 3.3V derating condition"/>
+      <property name="Return" value="VDD_A2 / CODEC_3V3"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bae5714a-234c-4d5d-a0df-a5b3f9b450c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>10u</value>
+      <fields>
+        <field name="Role">DAC raw VMID capacitor</field>
+        <field name="Source">Plan section 4; S03-G Table 4 p.3</field>
+        <field name="EffectiveMinimum">5u at 1.65V</field>
+        <field name="Load">Only four DAC I/V noninverting inputs; total leakage+bias below 10uA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC raw VMID capacitor"/>
+      <property name="Source" value="Plan section 4; S03-G Table 4 p.3"/>
+      <property name="EffectiveMinimum" value="5u at 1.65V"/>
+      <property name="Load" value="Only four DAC I/V noninverting inputs; total leakage+bias below 10uA"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b736e0b3-4aaf-44a1-a6a0-89c6aca4f47b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>2.2u</value>
+      <fields>
+        <field name="Role">Bias divider bulk</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Bias divider bulk"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f95f286-70c6-420e-8180-850ef06d3828</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>220n</value>
+      <fields>
+        <field name="Role">Bias divider HF</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Bias divider HF"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69e75152-d352-4a27-8f73-4160e1377d34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>4.7u</value>
+      <fields>
+        <field name="Role">ADC external bias bulk</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC external bias bulk"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>471b5dd8-93ba-473e-ab54-3689543fb576</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>68u</value>
+      <fields>
+        <field name="Role">ADC A P input coupling</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Technology">Coupling capacitor; MPN TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A P input coupling"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Technology" value="Coupling capacitor; MPN TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1a6f7e37-da90-4d14-8899-fea30df4354d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>680p</value>
+      <fields>
+        <field name="Role">ADC A P capacitive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Takeoff">Before 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A P capacitive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Takeoff" value="Before 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>607ff986-fc08-47cf-acde-cc11855ae502</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>68u</value>
+      <fields>
+        <field name="Role">ADC A N input coupling</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Technology">Coupling capacitor; MPN TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A N input coupling"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Technology" value="Coupling capacitor; MPN TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df2c2cdf-7d01-42cc-a6d5-00ecadfe2ce7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>680p</value>
+      <fields>
+        <field name="Role">ADC A N capacitive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Takeoff">Before 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A N capacitive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Takeoff" value="Before 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83c149b4-6562-44d4-90aa-70e667679185</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>15n</value>
+      <fields>
+        <field name="Role">ADC A driver differential cap</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A driver differential cap"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b9ac5e1e-2575-4d65-bf73-fadd5766ee13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>15n</value>
+      <fields>
+        <field name="Role">ADC A pin differential cap</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC A pin differential cap"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3084290-db45-48fa-85e1-22664309c97a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>68u</value>
+      <fields>
+        <field name="Role">ADC B P input coupling</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Technology">Coupling capacitor; MPN TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B P input coupling"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Technology" value="Coupling capacitor; MPN TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f3907d92-1ba0-4065-ba66-c49322b32bc3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>680p</value>
+      <fields>
+        <field name="Role">ADC B P capacitive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Takeoff">Before 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B P capacitive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Takeoff" value="Before 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58e0726e-c6ff-4643-83e0-28036eec81c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>68u</value>
+      <fields>
+        <field name="Role">ADC B N input coupling</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Technology">Coupling capacitor; MPN TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B N input coupling"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Technology" value="Coupling capacitor; MPN TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6ff2dcdc-6698-499a-95bc-7462dcaf6544</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>680p</value>
+      <fields>
+        <field name="Role">ADC B N capacitive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Takeoff">Before 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B N capacitive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Takeoff" value="Before 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a081151e-9aff-4832-8e36-75c7a0656ea7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>15n</value>
+      <fields>
+        <field name="Role">ADC B driver differential cap</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B driver differential cap"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>43ad1d1b-f37d-4120-8a96-ad36d544d8ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>15n</value>
+      <fields>
+        <field name="Role">ADC B pin differential cap</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="ADC B pin differential cap"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93e2cfc4-c0e8-4ce8-b838-c70c9a1c6040</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>2.4n</value>
+      <fields>
+        <field name="Role">DAC A P feedback capacitor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC A P feedback capacitor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>128bc32c-ff77-467a-a0d6-06ecdef57089</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>2.4n</value>
+      <fields>
+        <field name="Role">DAC A N feedback capacitor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC A N feedback capacitor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f0c759f-eb7b-46fe-840b-2216eba97f46</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>100p</value>
+      <fields>
+        <field name="Role">DAC A raw differential cap</field>
+        <field name="Source">Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Check">No connection to DAC_VMID_RAW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC A raw differential cap"/>
+      <property name="Source" value="Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Check" value="No connection to DAC_VMID_RAW"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69a2d6df-bb0b-42d2-bc8e-0d39370e65f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>1n</value>
+      <fields>
+        <field name="Role">DAC A send differential cap</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Routing">Insert A abstract send</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC A send differential cap"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Routing" value="Insert A abstract send"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cdf3a54-b898-4473-864b-0fad4ce0c575</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>2.4n</value>
+      <fields>
+        <field name="Role">DAC B P feedback capacitor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC B P feedback capacitor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0838e3d7-fe77-410e-8775-d60a29c9de4f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>2.4n</value>
+      <fields>
+        <field name="Role">DAC B N feedback capacitor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC B N feedback capacitor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>187319ad-ad3b-42f4-8c80-825345c5fd0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>100p</value>
+      <fields>
+        <field name="Role">DAC B raw differential cap</field>
+        <field name="Source">Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Check">No connection to DAC_VMID_RAW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC B raw differential cap"/>
+      <property name="Source" value="Plan section 6; S01 Fig.2-2 p.8 / Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Check" value="No connection to DAC_VMID_RAW"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21133050-cbdb-4f13-bd7b-dabb948aa656</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C39">
+      <value>1n</value>
+      <fields>
+        <field name="Role">DAC B send differential cap</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Dielectric">C0G</field>
+        <field name="Routing">Reserved conditioned DAC2 interface</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="DAC B send differential cap"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Dielectric" value="C0G"/>
+      <property name="Routing" value="Reserved conditioned DAC2 interface"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62b0a4f3-5c59-412d-9cab-e3586cbf1ecb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U2 positive supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U2 positive supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3194efc1-48d1-40ec-be4d-01b845cf6e11</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U2 negative supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U2 negative supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f701f43c-2937-46aa-9bfb-05a2d38db057</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U3 positive supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U3 positive supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d98766de-d35c-4604-ab87-cfa039dc9dce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U3 negative supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U3 negative supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b3a11444-836c-495e-a22a-08a5c5b537f1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U4 positive supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U4 positive supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3dfd41fa-e0fb-4de4-91c3-c195bd2fccbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C45">
+      <value>100n</value>
+      <fields>
+        <field name="Role">U4 negative supply bypass</field>
+        <field name="Source">Plan section 7; S10 pp.20/24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="U4 negative supply bypass"/>
+      <property name="Source" value="Plan section 7; S10 pp.20/24"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94263534-eb76-4eb9-a60b-1fc0aedd9574</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C46">
+      <value>10u</value>
+      <fields>
+        <field name="Role">Buffer positive shared bulk</field>
+        <field name="Source">Plan section 7; project starting provision</field>
+        <field name="Population">Starting provision; rail stability TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Buffer positive shared bulk"/>
+      <property name="Source" value="Plan section 7; project starting provision"/>
+      <property name="Population" value="Starting provision; rail stability TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94ed6c84-762d-441a-bbd9-523784d79d8c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C47">
+      <value>10u</value>
+      <fields>
+        <field name="Role">Buffer negative shared bulk</field>
+        <field name="Source">Plan section 7; project starting provision</field>
+        <field name="Population">Starting provision; rail stability TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Role" value="Buffer negative shared bulk"/>
+      <property name="Source" value="Plan section 7; project starting provision"/>
+      <property name="Population" value="Starting provision; rail stability TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ac385ae-c3f6-409e-90dd-e3bd5b218e9e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>1</value>
+      <fields>
+        <field name="Role">ADC reference feed</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Check">Charging pulse rating TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC reference feed"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Check" value="Charging pulse rating TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>90999835-5b00-4922-a238-2ad46c95175c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <fields>
+        <field name="Role">Bias upper divider</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Tolerance">0.1%</field>
+        <field name="Matching">Matched divider pair; check bias tolerance/temperature</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Bias upper divider"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Tolerance" value="0.1%"/>
+      <property name="Matching" value="Matched divider pair; check bias tolerance/temperature"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3ecfcf8-b6e8-45fa-b4fd-639ea11b6a60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <fields>
+        <field name="Role">Bias lower divider</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Tolerance">0.1%</field>
+        <field name="Matching">Matched divider pair; check bias tolerance/temperature</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Bias lower divider"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Tolerance" value="0.1%"/>
+      <property name="Matching" value="Matched divider pair; check bias tolerance/temperature"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f6b25e53-96ac-482d-93b1-0cc77af1d129</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>100</value>
+      <fields>
+        <field name="Role">Bias output isolation</field>
+        <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Bias output isolation"/>
+      <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cdd4eeb1-b7de-4a89-a4a8-6a76df688fad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>1.2k</value>
+      <fields>
+        <field name="Role">ADC A P input resistor</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A P input resistor"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d41c58a9-f58a-42e4-af34-cdb178bf9d20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10</value>
+      <fields>
+        <field name="Role">ADC A P output series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A P output series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70b00076-a971-43d0-ab58-831502e93c1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>1</value>
+      <fields>
+        <field name="Role">ADC A P final pin series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A P final pin series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a9fe813-12a2-4f19-a2c3-3221ef63ef50</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>300</value>
+      <fields>
+        <field name="Role">ADC A P resistive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Takeoff">After 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A P resistive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Takeoff" value="After 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fdd365e1-79e9-486c-8586-114a20855f98</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>1.2k</value>
+      <fields>
+        <field name="Role">ADC A N input resistor</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A N input resistor"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0105dce0-d293-4e88-a0e8-64231f9e1d5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10</value>
+      <fields>
+        <field name="Role">ADC A N output series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A N output series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>419cd11e-6459-4995-b04a-627932a4b885</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>1</value>
+      <fields>
+        <field name="Role">ADC A N final pin series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A N final pin series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0639d230-f6b8-498e-8f36-de6bb50d8f02</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>300</value>
+      <fields>
+        <field name="Role">ADC A N resistive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Takeoff">After 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC A N resistive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Takeoff" value="After 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dba20c37-dbf9-47ea-a5ab-1e499ab7e101</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>1.2k</value>
+      <fields>
+        <field name="Role">ADC B P input resistor</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B P input resistor"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fbc7f75c-f0c3-493d-be8c-28e476937918</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10</value>
+      <fields>
+        <field name="Role">ADC B P output series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B P output series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2065206f-c54c-4b80-8a9f-78762fd20c9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>1</value>
+      <fields>
+        <field name="Role">ADC B P final pin series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B P final pin series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94d0eb23-1b0d-432f-b4e8-2f6beca915c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>300</value>
+      <fields>
+        <field name="Role">ADC B P resistive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Takeoff">After 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B P resistive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Takeoff" value="After 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40e20c02-d087-43d0-9432-d539a16d49a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>1.2k</value>
+      <fields>
+        <field name="Role">ADC B N input resistor</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B N input resistor"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e4dee20-0353-4e8b-b7d4-db742bac8af1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>10</value>
+      <fields>
+        <field name="Role">ADC B N output series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B N output series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>adbdef4f-094a-47fd-a660-f1c0962b0e6f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R19">
+      <value>1</value>
+      <fields>
+        <field name="Role">ADC B N final pin series</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B N final pin series"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6afc280-eb6e-4313-b2b0-c58093eb68ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>300</value>
+      <fields>
+        <field name="Role">ADC B N resistive feedback</field>
+        <field name="Source">Plan section 5; S01 Fig.2-2 p.8</field>
+        <field name="Takeoff">After 10-ohm resistor</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC B N resistive feedback"/>
+      <property name="Source" value="Plan section 5; S01 Fig.2-2 p.8"/>
+      <property name="Takeoff" value="After 10-ohm resistor"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f83af0b-8c44-4519-be00-e4b910b071c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>300</value>
+      <fields>
+        <field name="Role">DAC A P feedback resistor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC A P feedback resistor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>91013abf-7647-49eb-a571-53d21bf1dc8b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>100</value>
+      <fields>
+        <field name="Role">DAC A P output series</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC A P output series"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ea9c12a6-6d4d-47d6-80d2-ff6ad7955134</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>300</value>
+      <fields>
+        <field name="Role">DAC A N feedback resistor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC A N feedback resistor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11cdaea4-92f1-43dd-b98d-842e90122f5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>100</value>
+      <fields>
+        <field name="Role">DAC A N output series</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC A N output series"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa05d25e-74b4-4002-b001-f6754091b4d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>300</value>
+      <fields>
+        <field name="Role">DAC B P feedback resistor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC B P feedback resistor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8934f892-1d37-4f82-8190-c9d334f2cea5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R26">
+      <value>100</value>
+      <fields>
+        <field name="Role">DAC B P output series</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC B P output series"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c84f81c5-f41e-48af-a638-da0bd7d12d6b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R27">
+      <value>300</value>
+      <fields>
+        <field name="Role">DAC B N feedback resistor</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC B N feedback resistor"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df07de99-79ed-4e24-a424-b3ef2c955ed5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R28">
+      <value>100</value>
+      <fields>
+        <field name="Role">DAC B N output series</field>
+        <field name="Source">Plan section 6; S01 Fig.5-2 p.47</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="DAC B N output series"/>
+      <property name="Source" value="Plan section 6; S01 Fig.5-2 p.47"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b240a7b-9731-4aa7-bebe-fd24ae00c61c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R29">
+      <value>0</value>
+      <fields>
+        <field name="Role">Software control strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Software control strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05076309-785b-4452-8e8b-41898d466a57</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R30">
+      <value>0</value>
+      <fields>
+        <field name="Role">CONFIG2 disabled HGC strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="CONFIG2 disabled HGC strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b0f759ec-9fd6-4567-b53c-b8764ba11cd0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R31">
+      <value>0</value>
+      <fields>
+        <field name="Role">CONFIG3 disabled HGC strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="CONFIG3 disabled HGC strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>798c790d-365b-441f-890a-870f128c3034</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R32">
+      <value>0</value>
+      <fields>
+        <field name="Role">CONFIG4 disabled HGC strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="CONFIG4 disabled HGC strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8912ee08-51b5-460a-aef7-11c9fab69903</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R33">
+      <value>0</value>
+      <fields>
+        <field name="Role">Unused SPI CS strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Unused SPI CS strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb4bec20-4c09-45a3-bb8b-8391d3deb3ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R34">
+      <value>0</value>
+      <fields>
+        <field name="Role">Unused SPI SCK strap</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Unused SPI SCK strap"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1953e8c6-7015-4960-bffd-1312e14bc4dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R35">
+      <value>4.7k</value>
+      <fields>
+        <field name="Role">Address 0x31 option</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Population">TBD; fit exactly one CONFIG5 option</field>
+        <field name="DNP Reason">CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Address 0x31 option"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Population" value="TBD; fit exactly one CONFIG5 option"/>
+      <property name="DNP Reason" value="CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7c426299-8e23-4abc-bb8f-e7cea18b4b7d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R36">
+      <value>0</value>
+      <fields>
+        <field name="Role">Address 0x30 option</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Population">TBD; fit exactly one CONFIG5 option</field>
+        <field name="DNP Reason">CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Address 0x30 option"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Population" value="TBD; fit exactly one CONFIG5 option"/>
+      <property name="DNP Reason" value="CONFIG5 address choice TBD: fit exactly one of the 0-ohm/0x30 or 4.7k/0x31 positions before operation"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77676eff-50d0-4b66-9281-f048848bea16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R37">
+      <value>4.7k</value>
+      <fields>
+        <field name="Role">I2C SCL pullup</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Population">4.7k starting population; removable; final bus loading TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="I2C SCL pullup"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Population" value="4.7k starting population; removable; final bus loading TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>df616d80-8b7b-4b64-8a29-2fbca5e86884</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R38">
+      <value>4.7k</value>
+      <fields>
+        <field name="Role">I2C SDA pullup</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Population">4.7k starting population; removable; final bus loading TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="I2C SDA pullup"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Population" value="4.7k starting population; removable; final bus loading TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54a967c9-57a9-4877-8347-bbe6389e8e31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R39">
+      <value>10k</value>
+      <fields>
+        <field name="Role">Reset pulldown</field>
+        <field name="Source">Plan section 8; S01 Tables 1-2/4-1/4-14</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="Reset pulldown"/>
+      <property name="Source" value="Plan section 8; S01 Tables 1-2/4-1/4-14"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc7c9384-bc5a-4bd6-8cda-cc75b23339b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>33</value>
+      <fields>
+        <field name="Role">ASP bit-clock series</field>
+        <field name="Source">Plan section 9; S03-G pp.9 / S03-S p.9</field>
+        <field name="Population">Starting position; final value/source-end placement TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ASP bit-clock series"/>
+      <property name="Source" value="Plan section 9; S03-G pp.9 / S03-S p.9"/>
+      <property name="Population" value="Starting position; final value/source-end placement TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc2aac82-cc96-4c1c-848c-cc49bd511f05</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>33</value>
+      <fields>
+        <field name="Role">ASP frame-clock series</field>
+        <field name="Source">Plan section 9; S03-G pp.9 / S03-S p.9</field>
+        <field name="Population">Starting position; final value/source-end placement TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ASP frame-clock series"/>
+      <property name="Source" value="Plan section 9; S03-G pp.9 / S03-S p.9"/>
+      <property name="Population" value="Starting position; final value/source-end placement TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65bcc3fb-6bfc-434f-819c-da0e6fe43415</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>33</value>
+      <fields>
+        <field name="Role">ASP input-data series</field>
+        <field name="Source">Plan section 9; S03-G pp.9 / S03-S p.9</field>
+        <field name="Population">Starting position; final value/source-end placement TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ASP input-data series"/>
+      <property name="Source" value="Plan section 9; S03-G pp.9 / S03-S p.9"/>
+      <property name="Population" value="Starting position; final value/source-end placement TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>638bda44-d685-4f72-81d0-6453bd0471f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R43">
+      <value>33</value>
+      <fields>
+        <field name="Role">ASP output-data series</field>
+        <field name="Source">Plan section 9; S03-G pp.9 / S03-S p.9</field>
+        <field name="Population">Starting position; final value/source-end placement TBD</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ASP output-data series"/>
+      <property name="Source" value="Plan section 9; S03-G pp.9 / S03-S p.9"/>
+      <property name="Population" value="Starting position; final value/source-end placement TBD"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ba76452-a123-42a9-a90b-f52cd29bf899</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>CS4282P</value>
+      <fields>
+        <field name="Source">S01 DS1318F1 Tables 1-1/1-2 pp.4-6</field>
+        <field name="Role">power and references</field>
+        <field name="PinMapping">symbols/CS4282P_pin_mapping.json</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="A7S_CS4282P" part="CS4282P" description="CS4282P codec; DS1318F1 Tables 1-1/1-2; PAD identifier retained pending footprint mapping"/>
+      <property name="Source" value="S01 DS1318F1 Tables 1-1/1-2 pp.4-6"/>
+      <property name="Role" value="NC pins"/>
+      <property name="PinMapping" value="symbols/CS4282P_pin_mapping.json"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a988cf89-ac71-4868-80f0-5d7187019297 b0b39aec-feef-4f6e-8044-8b5b5ee89a68 4d90daf0-c0de-40fd-bccc-2dd254a3d350 18817c8e-089a-4583-9c95-0d6de06c6d85 06dafb74-1ce7-4a7f-bfd8-118b637fb861</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="2"/>
+            <pin num="38"/>
+            <pin num="11"/>
+            <pin num="7"/>
+            <pin num="3"/>
+            <pin num="37"/>
+            <pin num="12"/>
+            <pin num="PAD"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="42"/>
+            <pin num="41"/>
+            <pin num="47"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="32"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="16"/>
+            <pin num="15"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="17"/>
+            <pin num="20"/>
+            <pin num="48"/>
+            <pin num="1"/>
+            <pin num="22"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="14"/>
+            <pin num="13"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="44"/>
+            <pin num="43"/>
+            <pin num="46"/>
+            <pin num="45"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="34"/>
+            <pin num="33"/>
+            <pin num="29"/>
+            <pin num="28"/>
+          </pins>
+        </unit>
+        <unit name="E">
+          <pins>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="35"/>
+            <pin num="36"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>OPA1654</value>
+      <fields>
+        <field name="MPN">OPA1654AIDR</field>
+        <field name="Source">S10 SBOS477B p.4 package pinout</field>
+        <field name="Role">ADC A P driver</field>
+        <field name="PinMapping">symbols/OPA1654_pin_mapping.json</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="A7S_OPA1654" part="OPA1654" description="OPA1654 quad amplifier; SBOS477B p.4 package diagram; pin 10 +IN C per diagram"/>
+      <property name="MPN" value="OPA1654AIDR"/>
+      <property name="Source" value="Plan section 7; S10 SBOS477B p.4"/>
+      <property name="Role" value="Shared package supply pins; rail voltages TBD"/>
+      <property name="PinMapping" value="symbols/OPA1654_pin_mapping.json"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>82a59beb-cd5d-422c-9152-6485b07ccd7c b68cf282-1b8c-48ba-a35e-4fabcba0fa02 ed1282b3-3963-4a40-b446-7eedda6b1192 6f1fb00d-6b60-456c-bd43-f3fe810f9652 547d5300-4208-4f28-92d9-4e4f76a8b710</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+        <unit name="E">
+          <pins>
+            <pin num="4"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>OPA1654</value>
+      <fields>
+        <field name="MPN">OPA1654AIDR</field>
+        <field name="Source">S10 SBOS477B p.4 package pinout</field>
+        <field name="Role">DAC A P I/V</field>
+        <field name="PinMapping">symbols/OPA1654_pin_mapping.json</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="A7S_OPA1654" part="OPA1654" description="OPA1654 quad amplifier; SBOS477B p.4 package diagram; pin 10 +IN C per diagram"/>
+      <property name="MPN" value="OPA1654AIDR"/>
+      <property name="Source" value="Plan section 7; S10 SBOS477B p.4"/>
+      <property name="Role" value="Shared package supply pins; rail voltages TBD"/>
+      <property name="PinMapping" value="symbols/OPA1654_pin_mapping.json"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9488cbd8-39d9-43a4-96f2-b49685658b96 38008e87-0497-4218-ab97-8bcac3d97759 26688a8f-da25-4874-b99c-f53d78b7aa57 c0c4675f-9e3a-443c-9c4a-11626d18058d 220e6d7e-5e4c-4152-a830-3f5150b9a6dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+        <unit name="E">
+          <pins>
+            <pin num="4"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>OPA1654</value>
+      <fields>
+        <field name="MPN">OPA1654AIDR</field>
+        <field name="Source">S10 SBOS477B p.4 package pinout</field>
+        <field name="Role">RESERVED/TBD for later Lane A / Lane B integration</field>
+        <field name="PinMapping">symbols/OPA1654_pin_mapping.json</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="A7S_OPA1654" part="OPA1654" description="OPA1654 quad amplifier; SBOS477B p.4 package diagram; pin 10 +IN C per diagram"/>
+      <property name="MPN" value="OPA1654AIDR"/>
+      <property name="Source" value="S10 SBOS477B p.4 package pinout"/>
+      <property name="Role" value="Independent ADC bias follower"/>
+      <property name="PinMapping" value="symbols/OPA1654_pin_mapping.json"/>
+      <property name="Sheetname" value="A7S_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="A7S_Analog_FX_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1a45425-0e6d-4275-894b-cc243d21cf37 bf524ed1-b2c2-413e-9cd1-ae07c30e47d0 e2a1f056-f362-4d57-8e30-d2eeefbcbe97 365366b1-ab9d-424f-8d20-e0eb7eaa3d82 1f8cc5db-ff0c-4d8a-b7b6-094aa2459ece</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="2"/>
+            <pin num="1"/>
+          </pins>
+        </unit>
+        <unit name="B">
+          <pins>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+          </pins>
+        </unit>
+        <unit name="C">
+          <pins>
+            <pin num="10"/>
+            <pin num="9"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+        <unit name="D">
+          <pins>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+        <unit name="E">
+          <pins>
+            <pin num="4"/>
+            <pin num="11"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="A7S_CS4282P" part="CS4282P">
+      <description>CS4282P codec; DS1318F1 Tables 1-1/1-2; PAD identifier retained pending footprint mapping</description>
+      <docs>https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">CS4282P</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf</field>
+        <field name="Description">CS4282P codec; DS1318F1 Tables 1-1/1-2; PAD identifier retained pending footprint mapping</field>
+      </fields>
+      <pins>
+        <pin num="1" name="CONFIG5" type="bidirectional"/>
+        <pin num="2" name="VDD_A1" type="power_in"/>
+        <pin num="3" name="GND_A" type="power_in"/>
+        <pin num="4" name="LDO_A_FILT" type="power_out"/>
+        <pin num="5" name="RESET" type="input"/>
+        <pin num="6" name="LDO_D_FILT" type="power_out"/>
+        <pin num="7" name="VDD_D" type="power_in"/>
+        <pin num="8" name="MCLK" type="input"/>
+        <pin num="9" name="ASP_BCLK" type="bidirectional"/>
+        <pin num="10" name="ASP_FSYNC" type="bidirectional"/>
+        <pin num="11" name="VDD_IO" type="power_in"/>
+        <pin num="12" name="GND_D" type="power_in"/>
+        <pin num="13" name="ASP_DOUT2" type="output"/>
+        <pin num="14" name="ASP_DOUT1" type="output"/>
+        <pin num="15" name="ASP_DIN2" type="input"/>
+        <pin num="16" name="ASP_DIN1" type="input"/>
+        <pin num="17" name="SPI_SCK" type="input"/>
+        <pin num="18" name="SPI_SDO/I2C_SCL" type="bidirectional"/>
+        <pin num="19" name="SPI_SDI/I2C_SDA" type="bidirectional"/>
+        <pin num="20" name="SPI_CS" type="input"/>
+        <pin num="21" name="CONFIG3/HGC_SDO" type="bidirectional"/>
+        <pin num="22" name="CONFIG2/HGC_SCK" type="bidirectional"/>
+        <pin num="23" name="CONFIG4/HGC_CS" type="bidirectional"/>
+        <pin num="24" name="NC" type="no_connect"/>
+        <pin num="25" name="NC" type="no_connect"/>
+        <pin num="26" name="NC" type="no_connect"/>
+        <pin num="27" name="NC" type="no_connect"/>
+        <pin num="28" name="OUT2N" type="output"/>
+        <pin num="29" name="OUT2P" type="output"/>
+        <pin num="30" name="NC" type="no_connect"/>
+        <pin num="31" name="NC" type="no_connect"/>
+        <pin num="32" name="DAC_VMID" type="output"/>
+        <pin num="33" name="OUT1N" type="output"/>
+        <pin num="34" name="OUT1P" type="output"/>
+        <pin num="35" name="NC" type="no_connect"/>
+        <pin num="36" name="NC" type="no_connect"/>
+        <pin num="37" name="GND_A" type="power_in"/>
+        <pin num="38" name="VDD_A2" type="power_in"/>
+        <pin num="39" name="DAC_FILTP" type="output"/>
+        <pin num="40" name="DAC_FILTN" type="output"/>
+        <pin num="41" name="ADC_FILTN" type="output"/>
+        <pin num="42" name="ADC_FILTP" type="output"/>
+        <pin num="43" name="IN1N" type="input"/>
+        <pin num="44" name="IN1P" type="input"/>
+        <pin num="45" name="IN2N" type="input"/>
+        <pin num="46" name="IN2P" type="input"/>
+        <pin num="47" name="ADC_VMID" type="output"/>
+        <pin num="48" name="CONFIG1" type="bidirectional"/>
+        <pin num="PAD" name="GND_A" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="A7S_OPA1654" part="OPA1654">
+      <description>OPA1654 quad amplifier; SBOS477B p.4 package diagram; pin 10 +IN C per diagram</description>
+      <docs>https://www.ti.com/lit/ds/symlink/opa1654.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">OPA1654</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/opa1654.pdf</field>
+        <field name="Description">OPA1654 quad amplifier; SBOS477B p.4 package diagram; pin 10 +IN C per diagram</field>
+      </fields>
+      <pins>
+        <pin num="1" name="OUT_A" type="output"/>
+        <pin num="2" name="–IN_A" type="input"/>
+        <pin num="3" name="+IN_A" type="input"/>
+        <pin num="4" name="V+" type="power_in"/>
+        <pin num="5" name="+IN_B" type="input"/>
+        <pin num="6" name="–IN_B" type="input"/>
+        <pin num="7" name="OUT_B" type="output"/>
+        <pin num="8" name="OUT_C" type="output"/>
+        <pin num="9" name="–IN_C" type="input"/>
+        <pin num="10" name="+IN_C" type="input"/>
+        <pin num="11" name="V–" type="power_in"/>
+        <pin num="12" name="+IN_D" type="input"/>
+        <pin num="13" name="–IN_D" type="input"/>
+        <pin num="14" name="OUT_D" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="A7S_CS4282P">
+      <uri>${KIPRJMOD}/symbols/CS4282P.kicad_sym</uri>
+    </library>
+    <library logical="A7S_OPA1654">
+      <uri>${KIPRJMOD}/symbols/OPA1654.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ADC_A_AC_N" class="Default">
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="2" name="/ADC_A_AC_P" class="Default">
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/ADC_A_DRV_N" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="OUT_B_7" pintype="output"/>
+    </net>
+    <net code="4" name="/ADC_A_DRV_P" class="Default">
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="OUT_A_1" pintype="output"/>
+    </net>
+    <net code="5" name="/ADC_A_FILT_N" class="Default">
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/ADC_A_FILT_P" class="Default">
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/ADC_A_N" class="Default">
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="IN1N_43" pintype="input"/>
+    </net>
+    <net code="8" name="/ADC_A_P" class="Default">
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="IN1P_44" pintype="input"/>
+    </net>
+    <net code="9" name="/ADC_A_SUM_N" class="Default">
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="–IN_B_6" pintype="input"/>
+    </net>
+    <net code="10" name="/ADC_A_SUM_P" class="Default">
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="–IN_A_2" pintype="input"/>
+    </net>
+    <net code="11" name="/ADC_BIAS_BUF" class="Default">
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="OUT_A_1" pintype="output"/>
+      <node ref="U4" pin="2" pinfunction="–IN_A_2" pintype="input"/>
+    </net>
+    <net code="12" name="/ADC_BIAS_DIV" class="Default">
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="+IN_A_3" pintype="input"/>
+    </net>
+    <net code="13" name="/ADC_BIAS_EXT" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="+IN_C_10" pintype="input"/>
+      <node ref="U2" pin="12" pinfunction="+IN_D_12" pintype="input"/>
+      <node ref="U2" pin="3" pinfunction="+IN_A_3" pintype="input"/>
+      <node ref="U2" pin="5" pinfunction="+IN_B_5" pintype="input"/>
+    </net>
+    <net code="14" name="/ADC_B_AC_N" class="Default">
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="15" name="/ADC_B_AC_P" class="Default">
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="16" name="/ADC_B_DRV_N" class="Default">
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="OUT_D_14" pintype="output"/>
+    </net>
+    <net code="17" name="/ADC_B_DRV_P" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="OUT_C_8" pintype="output"/>
+    </net>
+    <net code="18" name="/ADC_B_FILT_N" class="Default">
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="/ADC_B_FILT_P" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/ADC_B_N" class="Default">
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="IN2N_45" pintype="input"/>
+    </net>
+    <net code="21" name="/ADC_B_P" class="Default">
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="IN2P_46" pintype="input"/>
+    </net>
+    <net code="22" name="/ADC_B_SUM_N" class="Default">
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+      <node ref="U2" pin="13" pinfunction="–IN_D_13" pintype="input"/>
+    </net>
+    <net code="23" name="/ADC_B_SUM_P" class="Default">
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="–IN_C_9" pintype="input"/>
+    </net>
+    <net code="24" name="/ADC_FILTP" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="ADC_FILTP_42" pintype="output"/>
+    </net>
+    <net code="25" name="/ADC_VMID_RAW" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="ADC_VMID_47" pintype="output"/>
+    </net>
+    <net code="26" name="/CODEC_BCLK" class="Default">
+      <node ref="R40" pin="2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="ASP_BCLK_9" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/CODEC_CONFIG1" class="Default">
+      <node ref="R29" pin="1" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="CONFIG1_48" pintype="bidirectional"/>
+    </net>
+    <net code="28" name="/CODEC_CONFIG2" class="Default">
+      <node ref="R30" pin="1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="CONFIG2/HGC_SCK_22" pintype="bidirectional"/>
+    </net>
+    <net code="29" name="/CODEC_CONFIG3" class="Default">
+      <node ref="R31" pin="1" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="CONFIG3/HGC_SDO_21" pintype="bidirectional"/>
+    </net>
+    <net code="30" name="/CODEC_CONFIG4" class="Default">
+      <node ref="R32" pin="1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="CONFIG4/HGC_CS_23" pintype="bidirectional"/>
+    </net>
+    <net code="31" name="/CODEC_CONFIG5" class="Default">
+      <node ref="R35" pin="1" pintype="passive"/>
+      <node ref="R36" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="CONFIG5_1" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/CODEC_DIN1" class="Default">
+      <node ref="R42" pin="2" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="ASP_DIN1_16" pintype="input"/>
+    </net>
+    <net code="33" name="/CODEC_DOUT1" class="Default">
+      <node ref="R43" pin="1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="ASP_DOUT1_14" pintype="output"/>
+    </net>
+    <net code="34" name="/CODEC_FSYNC" class="Default">
+      <node ref="R41" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="ASP_FSYNC_10" pintype="bidirectional"/>
+    </net>
+    <net code="35" name="/CODEC_SPI_CS" class="Default">
+      <node ref="R33" pin="1" pintype="passive"/>
+      <node ref="U1" pin="20" pinfunction="SPI_CS_20" pintype="input"/>
+    </net>
+    <net code="36" name="/CODEC_SPI_SCK" class="Default">
+      <node ref="R34" pin="1" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="SPI_SCK_17" pintype="input"/>
+    </net>
+    <net code="37" name="/CORE_1V2" class="Default">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="LDO_D_FILT_6" pintype="power_out"/>
+      <node ref="U1" pin="7" pinfunction="VDD_D_7" pintype="power_in"/>
+    </net>
+    <net code="38" name="/DAC_A_IV_N" class="Default">
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="OUT_B_7" pintype="output"/>
+    </net>
+    <net code="39" name="/DAC_A_IV_P" class="Default">
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="OUT_A_1" pintype="output"/>
+    </net>
+    <net code="40" name="/DAC_A_RAW_N" class="Default">
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="OUT1N_33" pintype="output"/>
+      <node ref="U3" pin="2" pinfunction="–IN_A_2" pintype="input"/>
+    </net>
+    <net code="41" name="/DAC_A_RAW_P" class="Default">
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="OUT1P_34" pintype="output"/>
+      <node ref="U3" pin="6" pinfunction="–IN_B_6" pintype="input"/>
+    </net>
+    <net code="42" name="/DAC_B_IV_N" class="Default">
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="R27" pin="1" pintype="passive"/>
+      <node ref="R28" pin="1" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="OUT_D_14" pintype="output"/>
+    </net>
+    <net code="43" name="/DAC_B_IV_P" class="Default">
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="OUT_C_8" pintype="output"/>
+    </net>
+    <net code="44" name="/DAC_B_RAW_N" class="Default">
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C38" pin="2" pintype="passive"/>
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="OUT2N_28" pintype="output"/>
+      <node ref="U3" pin="9" pinfunction="–IN_C_9" pintype="input"/>
+    </net>
+    <net code="45" name="/DAC_B_RAW_P" class="Default">
+      <node ref="C37" pin="2" pintype="passive"/>
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="R27" pin="2" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="OUT2P_29" pintype="output"/>
+      <node ref="U3" pin="13" pinfunction="–IN_D_13" pintype="input"/>
+    </net>
+    <net code="46" name="/DAC_FILTN" class="Default">
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="U1" pin="40" pinfunction="DAC_FILTN_40" pintype="output"/>
+    </net>
+    <net code="47" name="/DAC_FILTP" class="Default">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="DAC_FILTP_39" pintype="output"/>
+    </net>
+    <net code="48" name="/DAC_VMID_RAW" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="DAC_VMID_32" pintype="output"/>
+      <node ref="U3" pin="10" pinfunction="+IN_C_10" pintype="input"/>
+      <node ref="U3" pin="12" pinfunction="+IN_D_12" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="+IN_A_3" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="+IN_B_5" pintype="input"/>
+    </net>
+    <net code="49" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="C45" pin="2" pintype="passive"/>
+      <node ref="C46" pin="2" pintype="passive"/>
+      <node ref="C47" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R30" pin="2" pintype="passive"/>
+      <node ref="R31" pin="2" pintype="passive"/>
+      <node ref="R32" pin="2" pintype="passive"/>
+      <node ref="R34" pin="2" pintype="passive"/>
+      <node ref="R35" pin="2" pintype="passive"/>
+      <node ref="R36" pin="2" pintype="passive"/>
+      <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="GND_D_12" pintype="power_in"/>
+      <node ref="U1" pin="15" pinfunction="ASP_DIN2_15" pintype="input"/>
+      <node ref="U1" pin="3" pinfunction="GND_A_3" pintype="power_in"/>
+      <node ref="U1" pin="37" pinfunction="GND_A_37" pintype="power_in"/>
+      <node ref="U1" pin="41" pinfunction="ADC_FILTN_41" pintype="output"/>
+      <node ref="U1" pin="PAD" pinfunction="GND_A_PAD" pintype="power_in"/>
+    </net>
+    <net code="50" name="/LDO_A_FILT" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="LDO_A_FILT_4" pintype="power_out"/>
+    </net>
+    <net code="51" name="BUF_VN" class="Default">
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="C45" pin="1" pintype="passive"/>
+      <node ref="C47" pin="1" pintype="passive"/>
+      <node ref="U2" pin="11" pinfunction="V–_11" pintype="power_in"/>
+      <node ref="U3" pin="11" pinfunction="V–_11" pintype="power_in"/>
+      <node ref="U4" pin="11" pinfunction="V–_11" pintype="power_in"/>
+    </net>
+    <net code="52" name="BUF_VP" class="Default">
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="V+_4" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="V+_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="V+_4" pintype="power_in"/>
+    </net>
+    <net code="53" name="CODEC_3V3" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R29" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VDD_A1_2" pintype="power_in"/>
+      <node ref="U1" pin="38" pinfunction="VDD_A2_38" pintype="power_in"/>
+    </net>
+    <net code="54" name="CODEC_IO" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="R33" pin="2" pintype="passive"/>
+      <node ref="R37" pin="2" pintype="passive"/>
+      <node ref="R38" pin="2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="VDD_IO_11" pintype="power_in"/>
+    </net>
+    <net code="55" name="CODEC_RESET_N" class="Default">
+      <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="RESET_5" pintype="input"/>
+    </net>
+    <net code="56" name="DAC_A_SEND_N" class="Default">
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+    </net>
+    <net code="57" name="DAC_A_SEND_P" class="Default">
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+    </net>
+    <net code="58" name="DAC_B_SEND_N" class="Default">
+      <node ref="C39" pin="2" pintype="passive"/>
+      <node ref="R28" pin="2" pintype="passive"/>
+    </net>
+    <net code="59" name="DAC_B_SEND_P" class="Default">
+      <node ref="C39" pin="1" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="60" name="FX_A_RETURN_N" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+    </net>
+    <net code="61" name="FX_A_RETURN_P" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+    </net>
+    <net code="62" name="FX_B_RETURN_N" class="Default">
+      <node ref="C26" pin="1" pintype="passive"/>
+    </net>
+    <net code="63" name="FX_B_RETURN_P" class="Default">
+      <node ref="C28" pin="1" pintype="passive"/>
+    </net>
+    <net code="64" name="HOST_AUDIO_RX" class="Default">
+      <node ref="R43" pin="2" pintype="passive"/>
+    </net>
+    <net code="65" name="HOST_AUDIO_TX" class="Default">
+      <node ref="R42" pin="1" pintype="passive"/>
+    </net>
+    <net code="66" name="HOST_BCLK" class="Default">
+      <node ref="R40" pin="1" pintype="passive"/>
+    </net>
+    <net code="67" name="HOST_FSYNC" class="Default">
+      <node ref="R41" pin="1" pintype="passive"/>
+    </net>
+    <net code="68" name="HOST_I2C_SCL" class="Default">
+      <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="SPI_SDO/I2C_SCL_18" pintype="bidirectional"/>
+    </net>
+    <net code="69" name="HOST_I2C_SDA" class="Default">
+      <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="SPI_SDI/I2C_SDA_19" pintype="bidirectional"/>
+    </net>
+    <net code="70" name="HOST_MCLK" class="Default">
+      <node ref="U1" pin="8" pinfunction="MCLK_8" pintype="input"/>
+    </net>
+    <net code="71" name="unconnected-(U1B-ASP_DOUT2-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="ASP_DOUT2_13" pintype="output+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U1E-NC-Pad24)" class="Default">
+      <node ref="U1" pin="24" pinfunction="NC_24" pintype="no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U1E-NC-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="NC_25" pintype="no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U1E-NC-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="NC_26" pintype="no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U1E-NC-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="NC_27" pintype="no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U1E-NC-Pad30)" class="Default">
+      <node ref="U1" pin="30" pinfunction="NC_30" pintype="no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U1E-NC-Pad31)" class="Default">
+      <node ref="U1" pin="31" pinfunction="NC_31" pintype="no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U1E-NC-Pad35)" class="Default">
+      <node ref="U1" pin="35" pinfunction="NC_35" pintype="no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1E-NC-Pad36)" class="Default">
+      <node ref="U1" pin="36" pinfunction="NC_36" pintype="no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U4B-+IN_B-Pad5)" class="Default">
+      <node ref="U4" pin="5" pinfunction="+IN_B_5" pintype="input"/>
+    </net>
+    <net code="81" name="unconnected-(U4B-OUT_B-Pad7)" class="Default">
+      <node ref="U4" pin="7" pinfunction="OUT_B_7" pintype="output"/>
+    </net>
+    <net code="82" name="unconnected-(U4B-–IN_B-Pad6)" class="Default">
+      <node ref="U4" pin="6" pinfunction="–IN_B_6" pintype="input"/>
+    </net>
+    <net code="83" name="unconnected-(U4C-+IN_C-Pad10)" class="Default">
+      <node ref="U4" pin="10" pinfunction="+IN_C_10" pintype="input"/>
+    </net>
+    <net code="84" name="unconnected-(U4C-OUT_C-Pad8)" class="Default">
+      <node ref="U4" pin="8" pinfunction="OUT_C_8" pintype="output"/>
+    </net>
+    <net code="85" name="unconnected-(U4C-–IN_C-Pad9)" class="Default">
+      <node ref="U4" pin="9" pinfunction="–IN_C_9" pintype="input"/>
+    </net>
+    <net code="86" name="unconnected-(U4D-+IN_D-Pad12)" class="Default">
+      <node ref="U4" pin="12" pinfunction="+IN_D_12" pintype="input"/>
+    </net>
+    <net code="87" name="unconnected-(U4D-OUT_D-Pad14)" class="Default">
+      <node ref="U4" pin="14" pinfunction="OUT_D_14" pintype="output"/>
+    </net>
+    <net code="88" name="unconnected-(U4D-–IN_D-Pad13)" class="Default">
+      <node ref="U4" pin="13" pinfunction="–IN_D_13" pintype="input"/>
+    </net>
+  </nets>
+</export>
