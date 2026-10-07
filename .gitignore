@@ -1,0 +1,8 @@
+reference/
+.kicad-mcp/
+*-backups/
+*.lck
+*.tmp
+*.bak
+*.kicad_prl
+.DS_Store
