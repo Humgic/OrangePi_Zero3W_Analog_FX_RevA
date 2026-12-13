@@ -1,12 +1,19 @@
-# CS4282P schematic-core capture completed
+# CS4282P core schematic review
 
-Date: 2026-10-07. This report supersedes the earlier pin-display-name stop. Cosmetic KiCad name normalization was explicitly authorized; pin numbers, functions and amplifier-unit identities remain mandatory and were verified.
+The original capture dates to 2026-10-07. The 2026-12-13 drawing review preserves that circuit on one A2 sheet. [Open the PDF](output/CS4282P_CORE_REVIEW.pdf) or [run the checks](README.md#验证当前原理图). The sheet still has **21 ERC errors and 9 warnings**. Board layout and assembly remain pending.
+
+## A2 drawing review
+
+- Both return stages now connect directly to U1C and both I/V stages to U1D. Each polarity has a visible feedback path. The drawing uses 114 labels, down from 253.
+- The OPA1654 units show the inverting and noninverting inputs on a triangle. The CS4282P units separate supply, bus and analog pin groups. Pin numbers, names, types, unit assignments and component UUIDs are unchanged.
+- KiCad 10.0.8 exported the saved sheet before and after the redraw. All 70 scoped net names, their 253 connected endpoints and the 18 unused pins agree. The three DNP positions remain C6, R35 and R36.
+- The SVG check found zero text-to-text and text-to-wire collisions across 526 distinct text boxes and 373 orthogonal wires. It measures native stroke-font outlines with a 0.19 mm margin, excludes the drawing frame and does not test every symbol outline. The PDF was also reviewed visually.
 
 ## Captured scope
 
 Captured the implementation plan’s sections 3–9 through KiCad MCP: codec power/reference decoupling, independent ADC_BIAS_EXT, both complete differential ADC driver/filter networks, both DAC I/V/filter networks, software-mode configuration/reset/I2C, and named abstract clock/audio/host ports. There are **94 physical components**, **110 placed symbol units**, **43 resistors**, **47 capacitors**, and **70 connected named nets**.
 
-The codec-core electrical plan content and PCB are unchanged by this host migration; only host naming and project paths were updated. Footprint fields are empty throughout the schematic and both project-local custom libraries. No Orange Pi Zero 3W header pins, Lane A/B circuitry, MCP4728, LM27762, or TPS7A2033 were implemented. Sections 10–11 measurement/loopback/isolation implementation remains deferred. Analog filter/buffer output resistors specified in the core circuitry are retained.
+The PCB, project settings and implementation plan retain their original hashes. Footprint fields are empty throughout the schematic and both project-local custom libraries. Host header assignments, both analog effect stages, MCP4728, LM27762 and TPS7A2033 remain outside this capture. Sections 10–11 measurement/loopback/isolation implementation remains deferred. Analog filter/buffer output resistors specified in the core circuitry are retained.
 
 ## Allocation and population
 
@@ -26,7 +33,7 @@ OPA1654 is the electrical device. OPA1654AIDR is recorded as the intended MPN, w
 ## Custom-symbol provenance
 
 - [CS4282P local symbol](symbols/CS4282P.kicad_sym) and [one-to-one pin mapping](symbols/CS4282P_pin_mapping.json): production pins 1–48 plus manufacturer identifier PAD. PAD-to-footprint-pad mapping remains deferred.
-- [OPA1654 local symbol](symbols/OPA1654.kicad_sym) and [one-to-one pin mapping](symbols/OPA1654_pin_mapping.json): 14 pins across four amplifier units and a power unit. Display-name spaces normalize to underscores.
+- [OPA1654 local symbol](symbols/OPA1654.kicad_sym) and [one-to-one pin mapping](symbols/OPA1654_pin_mapping.json): 14 pins across four amplifier units and a power unit. The schematic shows polarity marks. The full pin names remain in the library and schematic cache.
 
 S10 SBOS477B p.4’s package diagram identifies pin 10 as +IN C. Its pin-functions table mistakenly labels that row +IN D while describing channel C; pin 12 is +IN D. Capture follows the package diagram and retains this source discrepancy in provenance. No amplifier units were swapped.
 
@@ -40,9 +47,9 @@ The narrowed capture leaves MCLK directly on HOST_MCLK as an abstract source int
 
 The earlier primary-source review and 14-file SHA-256 manifest check remain recorded in [CS4282P_CAPTURE_BLOCKERS.md](CS4282P_CAPTURE_BLOCKERS.md). No new electrical values, rail voltages, footprints or effect-interface conversion were selected. Effective-capacitance requirements and source citations are retained in component properties; exact capacitor MPN/derating verification remains a later implementation check.
 
-## Final ERC — 21 errors, 9 warnings
+## ERC baseline — 21 errors, 9 warnings
 
-Native KiCad 10.0.6 ERC was run with `--severity-all`; the KiCad MCP schematic gate independently reports the same 30 violations. No exclusions or new severity/rule changes were added, and no electrical changes were made to clear findings. At the time of capture, project settings were unchanged; the project filename metadata is updated only for this migration.
+KiCad 10.0.8 with `--severity-all` reproduces the original 10.0.6 findings by severity, rule and affected object UUID. No ERC exclusions, power flags or severity changes were added.
 
 | Severity | ERC type | Count |
 |---|---|---:|
@@ -53,7 +60,7 @@ Native KiCad 10.0.6 ERC was run with `--severity-all`; the KiCad MCP schematic g
 
 The undriven MCLK and abstract-rail errors remain for later source integration. The nine unconnected pins and six undriven inputs of U4B–D remain explicitly reserved under the user’s instructions. Isolated-label warnings correspond to four return ports and five abstract host clock/data ports.
 
-Every reported error and warning follows:
+The table groups all findings by affected pin or interface.
 
 | ID | Severity | Type | Reported item |
 |---|---|---|---|
@@ -105,11 +112,9 @@ The existing project settings disable these four ERC checks; they were left unch
 
 No unresolved electrical ambiguity was introduced to complete this schematic-core pass. ERC remains non-clean because the deferred interfaces and reserved units are intentionally incomplete.
 
-MCP visual QA remains WARN: 14 warning entries and 1 informational entry. Generated symbol pin text and some fields/labels remain crowded. The field-autoplacing call timed out; its presentation changes were followed by successful connectivity validation. A safe label-justification pass changed six text directions without moving anchors, and the sheet was enlarged to A0. These cosmetic limitations did not stop electrical capture. Full visual findings are retained in the artifact below.
+## Reproducing the review
 
-MCP’s semantic IR undercounts pins on multi-unit components, so its aggregate pin count was not used as electrical evidence. The complete MCP connectivity graph and native exported netlist were checked instead. The MCP PNG renderer is unavailable because its environment lacks CairoSVG/Pillow; a native KiCad PDF export was generated and inspected.
-
-The bounded MCP project validation loop used `fix_tier="suggest"` and one iteration, applied no automatic fixes, and reports eight non-pass project gates. Schematic/connectivity/pre-sync/cosmetic gates remain held; PCB, placement, transfer and manufacturing gates concern deferred work. Suggested power flags, junction repairs, PCB synchronization, placement or zone refills were not applied. Native pin-to-net comparison confirms that the captured connections match the plan.
+Run `python3 tools/verify_core.py --export-dir build` from the repository root. Compare the new review files with the tracked baseline before accepting intentional circuit changes. For multi-unit components the XML can show a single unit’s Role or Source as the package field. The verifier reads those properties from every placed unit in the schematic.
 
 ## Review artifacts
 
@@ -117,13 +122,18 @@ The bounded MCP project validation loop used `fix_tier="suggest"` and one iterat
 - [PDF review](output/CS4282P_CORE_REVIEW.pdf)
 - [All ERC findings](output/CS4282P_CORE_ERC.json)
 - [Connectivity / value / pin-mapping audit](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json)
-- [Final MCP symbol inventory](output/CS4282P_CORE_MCP_SYMBOLS.txt)
-- [Final MCP connectivity graph](output/CS4282P_CORE_MCP_CONNECTIVITY.txt)
+- [Capture specification](output/CS4282P_CORE_CAPTURE_SPEC.json) — electrical reference. Placement coordinates belong to the first capture.
+
+## Historical MCP reports from the A0 sheet
+
+These are records of the 2026-10-07 capture. The original visual review flagged 14 warnings. The A2 review above uses a separate native SVG check. The original MCP review has not been rerun.
+
+- [Original MCP symbol inventory](output/CS4282P_CORE_MCP_SYMBOLS.txt)
+- [Original MCP connectivity graph](output/CS4282P_CORE_MCP_CONNECTIVITY.txt)
 - [Visual QA findings](output/CS4282P_CORE_VISUAL_QA.json)
 - [MCP validation loop](output/CS4282P_CORE_PROJECT_VALIDATION.json)
-- [Capture specification](output/CS4282P_CORE_CAPTURE_SPEC.json)
 
-Protected-file hashes:
+## Protected files
 
 | File | SHA-256 |
 |---|---|

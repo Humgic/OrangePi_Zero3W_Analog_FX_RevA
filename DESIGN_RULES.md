@@ -21,7 +21,7 @@
 - DAC_VMID 标称约 1.65 V，允许外部电路从其汲/供的电流能力有限（表列 10 µA）。它不能直接驱动负载。[S01, Table 3-12, p.14]
 - ASP 时钟关系必须结合主/从模式选择。数据手册给出常用 44.1/48 kHz 家族 MCLK 倍频和 64fs BCLK 示例；BCLK 用作 PLL 参考有模式条件。Orange Pi Zero 3W 是否能提供对应时钟尚未确认。[S01, §4.7, Table 4-7; S02, §1.5]
 - RESET 最低低脉宽 1 ms；释放复位到控制接口有效最长 5 ms。[S01, Table 3-13, p.15]
-- 参考电容取值、QFN 焊盘/散热焊盘实现和完整 DAC/ADC 外围必须从原件及评估板设计逐项核对；本轮未下载 S01/S03 原件，故不据在线摘要填入精确网络数值。
+- 参考电容及 DAC/ADC 外围的初始值见[实施计划](CS4282P_IMPLEMENTATION_PLAN.md)与[核心原理图](output/CS4282P_CORE_REVIEW.pdf)。有效电容量、QFN 焊盘和散热焊盘仍待核实。
 
 ## SSI2140
 
@@ -84,7 +84,7 @@
 
 ## JLCPCB 能力与装配
 
-来源 S20–S25；网页查询快照记录于 2026-10-07，详见 [JLCPCB_RULES_SNAPSHOT.md](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md)。
+2026-10-07 的目录与工艺记录见[来源索引 S20–S25](SOURCES.md)。
 
 - 官网能力页列出 4–32 层刚性 FR-4、最小板厚 0.8 mm，以及多层 1 oz 的最小线宽/间距 0.09/0.09 mm。能力极限不是设计目标；最终堆叠和阻抗规则需按下单配置复核。[S20]
 - 官网 FAQ 将 Basic 与 Extended 器件分开；快照中 Extended 每种器件的换料站费用为 3 美元，Preferred Extended 有特定经济装配豁免规则。价格/分类会变动。[S21]

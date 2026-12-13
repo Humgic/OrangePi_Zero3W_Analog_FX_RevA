@@ -1,17 +1,49 @@
 {
-  "status": "PASS",
+  "schematic_sha256": "3da91a5511e72fcb6e7c51575e8fbcf26e883570a42c04a926754af8c4636969",
   "physical_components": 94,
-  "expected_named_nets": 70,
-  "verified_connected_pins": 253,
-  "verified_unused_pins": 18,
-  "custom_symbol_pins_verified": 63,
-  "custom_symbol_unit_instances": 20,
-  "footprint_fields_empty": true,
+  "named_nets": 70,
+  "connected_pins": 253,
+  "unused_pins": 18,
+  "symbol_units": 110,
+  "custom_symbol_pins": 63,
   "no_connect_markers": 9,
-  "dnp_flags": 3,
+  "dnp": [
+    "C6",
+    "R35",
+    "R36"
+  ],
+  "erc": {
+    "kicad_version": "10.0.8",
+    "counts": {
+      "error": 21,
+      "warning": 9
+    },
+    "types": {
+      "power_pin_not_driven": 5,
+      "pin_not_connected": 9,
+      "pin_not_driven": 7,
+      "isolated_pin_label": 9
+    },
+    "ignored_checks": [
+      "footprint_filter",
+      "four_way_junction",
+      "simulation_model_issue",
+      "single_global_label"
+    ],
+    "total": 30
+  },
+  "drawing": {
+    "text_boxes": 526,
+    "labels": 114,
+    "wires": 373,
+    "text_text": 0,
+    "text_wire": 0
+  },
   "protected_file_hashes": {
     "OrangePi_Zero3W_Analog_FX_RevA.kicad_pcb": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4",
+    "OrangePi_Zero3W_Analog_FX_RevA.kicad_pro": "8aed086327c0edf3c7a455603357d9a6b048822cae255d5ad4fdf7543696708e",
     "CS4282P_IMPLEMENTATION_PLAN.md": "cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6"
   },
+  "status": "PASS",
   "failures": []
 }

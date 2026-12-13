@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 0 0)
+			(at 0 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22,7 +22,7 @@
 			)
 		)
 		(property "Value" "CS4282P"
-			(at 0 -2.54 0)
+			(at 0 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -66,8 +66,8 @@
 		)
 		(symbol "CS4282P_1_1"
 			(rectangle
-				(start -6.35 11.43)
-				(end 6.35 -11.43)
+				(start -17.78 29.21)
+				(end 17.78 -29.21)
 				(stroke
 					(width 0)
 					(type default)
@@ -77,8 +77,8 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 8.89 0)
-				(length 2.54)
+				(at -21.59 20.32 0)
+				(length 3.81)
 				(name "VDD_A1"
 					(effects
 						(font
@@ -95,8 +95,8 @@
 				)
 			)
 			(pin power_in line
-				(at -3.81 -13.97 90)
-				(length 2.54)
+				(at -13.97 -33.02 90)
+				(length 3.81)
 				(name "GND_A"
 					(effects
 						(font
@@ -113,8 +113,8 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 8.89 180)
-				(length 2.54)
+				(at 21.59 20.32 180)
+				(length 3.81)
 				(name "LDO_A_FILT"
 					(effects
 						(font
@@ -131,8 +131,8 @@
 				)
 			)
 			(pin power_out line
-				(at 8.89 6.35 180)
-				(length 2.54)
+				(at 21.59 11.43 180)
+				(length 3.81)
 				(name "LDO_D_FILT"
 					(effects
 						(font
@@ -149,8 +149,8 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 1.27 0)
-				(length 2.54)
+				(at 21.59 6.35 180)
+				(length 3.81)
 				(name "VDD_D"
 					(effects
 						(font
@@ -167,8 +167,8 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 3.81 0)
-				(length 2.54)
+				(at -21.59 -10.16 0)
+				(length 3.81)
 				(name "VDD_IO"
 					(effects
 						(font
@@ -185,8 +185,8 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -13.97 90)
-				(length 2.54)
+				(at -1.27 -33.02 90)
+				(length 3.81)
 				(name "GND_D"
 					(effects
 						(font
@@ -203,8 +203,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 -8.89 180)
-				(length 2.54)
+				(at 21.59 -25.4 180)
+				(length 3.81)
 				(name "DAC_VMID"
 					(effects
 						(font
@@ -221,8 +221,8 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -13.97 90)
-				(length 2.54)
+				(at -7.62 -33.02 90)
+				(length 3.81)
 				(name "GND_A"
 					(effects
 						(font
@@ -239,8 +239,8 @@
 				)
 			)
 			(pin power_in line
-				(at -8.89 6.35 0)
-				(length 2.54)
+				(at -21.59 5.08 0)
+				(length 3.81)
 				(name "VDD_A2"
 					(effects
 						(font
@@ -257,8 +257,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 -3.81 180)
-				(length 2.54)
+				(at 21.59 -15.24 180)
+				(length 3.81)
 				(name "DAC_FILTP"
 					(effects
 						(font
@@ -275,8 +275,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 -6.35 180)
-				(length 2.54)
+				(at 21.59 -20.32 180)
+				(length 3.81)
 				(name "DAC_FILTN"
 					(effects
 						(font
@@ -293,8 +293,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 1.27 180)
-				(length 2.54)
+				(at 21.59 -5.08 180)
+				(length 3.81)
 				(name "ADC_FILTN"
 					(effects
 						(font
@@ -311,8 +311,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 3.81 180)
-				(length 2.54)
+				(at 21.59 0 180)
+				(length 3.81)
 				(name "ADC_FILTP"
 					(effects
 						(font
@@ -329,8 +329,8 @@
 				)
 			)
 			(pin output line
-				(at 8.89 -1.27 180)
-				(length 2.54)
+				(at 21.59 -10.16 180)
+				(length 3.81)
 				(name "ADC_VMID"
 					(effects
 						(font
@@ -347,8 +347,8 @@
 				)
 			)
 			(pin power_in line
-				(at 3.81 -13.97 90)
-				(length 2.54)
+				(at 5.08 -33.02 90)
+				(length 3.81)
 				(name "GND_A"
 					(effects
 						(font
@@ -367,8 +367,8 @@
 		)
 		(symbol "CS4282P_2_1"
 			(rectangle
-				(start -5.08 20.32)
-				(end 5.08 -20.32)
+				(start -25.4 45.72)
+				(end 25.4 -45.72)
 				(stroke
 					(width 0)
 					(type default)
@@ -378,8 +378,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -10.16 0)
-				(length 2.54)
+				(at 29.21 -40.64 180)
+				(length 3.81)
 				(name "CONFIG5"
 					(effects
 						(font
@@ -396,8 +396,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 17.78 0)
-				(length 2.54)
+				(at -29.21 -30.48 0)
+				(length 3.81)
 				(name "RESET"
 					(effects
 						(font
@@ -414,8 +414,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 15.24 0)
-				(length 2.54)
+				(at -29.21 40.64 0)
+				(length 3.81)
 				(name "MCLK"
 					(effects
 						(font
@@ -432,8 +432,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 12.7 0)
-				(length 2.54)
+				(at -29.21 30.48 0)
+				(length 3.81)
 				(name "ASP_BCLK"
 					(effects
 						(font
@@ -450,8 +450,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 10.16 0)
-				(length 2.54)
+				(at -29.21 20.32 0)
+				(length 3.81)
 				(name "ASP_FSYNC"
 					(effects
 						(font
@@ -468,8 +468,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 15.24 180)
-				(length 2.54)
+				(at -29.21 -20.32 0)
+				(length 3.81)
 				(name "ASP_DOUT2"
 					(effects
 						(font
@@ -486,8 +486,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 17.78 180)
-				(length 2.54)
+				(at -29.21 0 0)
+				(length 3.81)
 				(name "ASP_DOUT1"
 					(effects
 						(font
@@ -504,8 +504,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 5.08 0)
-				(length 2.54)
+				(at -29.21 -10.16 0)
+				(length 3.81)
 				(name "ASP_DIN2"
 					(effects
 						(font
@@ -522,8 +522,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 7.62 0)
-				(length 2.54)
+				(at -29.21 10.16 0)
+				(length 3.81)
 				(name "ASP_DIN1"
 					(effects
 						(font
@@ -540,8 +540,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -2.54 0)
-				(length 2.54)
+				(at 29.21 10.16 180)
+				(length 3.81)
 				(name "SPI_SCK"
 					(effects
 						(font
@@ -558,8 +558,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 2.54 0)
-				(length 2.54)
+				(at 29.21 40.64 180)
+				(length 3.81)
 				(name "SPI_SDO/I2C_SCL"
 					(effects
 						(font
@@ -576,8 +576,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 0 0)
-				(length 2.54)
+				(at 29.21 30.48 180)
+				(length 3.81)
 				(name "SPI_SDI/I2C_SDA"
 					(effects
 						(font
@@ -594,8 +594,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -5.08 0)
-				(length 2.54)
+				(at 29.21 20.32 180)
+				(length 3.81)
 				(name "SPI_CS"
 					(effects
 						(font
@@ -612,8 +612,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -15.24 0)
-				(length 2.54)
+				(at 29.21 -20.32 180)
+				(length 3.81)
 				(name "CONFIG3/HGC_SDO"
 					(effects
 						(font
@@ -630,8 +630,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -12.7 0)
-				(length 2.54)
+				(at 29.21 -10.16 180)
+				(length 3.81)
 				(name "CONFIG2/HGC_SCK"
 					(effects
 						(font
@@ -648,8 +648,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -17.78 0)
-				(length 2.54)
+				(at 29.21 -30.48 180)
+				(length 3.81)
 				(name "CONFIG4/HGC_CS"
 					(effects
 						(font
@@ -666,8 +666,8 @@
 				)
 			)
 			(pin bidirectional line
-				(at -7.62 -7.62 0)
-				(length 2.54)
+				(at 29.21 0 180)
+				(length 3.81)
 				(name "CONFIG1"
 					(effects
 						(font
@@ -686,8 +686,8 @@
 		)
 		(symbol "CS4282P_3_1"
 			(rectangle
-				(start -5.08 6.35)
-				(end 5.08 -6.35)
+				(start -8.89 30.48)
+				(end 8.89 -30.48)
 				(stroke
 					(width 0)
 					(type default)
@@ -696,9 +696,17 @@
 					(type background)
 				)
 			)
+			(text "ADC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(pin input line
-				(at -7.62 1.27 0)
-				(length 2.54)
+				(at -12.7 17.78 0)
+				(length 3.81)
 				(name "IN1N"
 					(effects
 						(font
@@ -715,8 +723,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 3.81 0)
-				(length 2.54)
+				(at -12.7 25.4 0)
+				(length 3.81)
 				(name "IN1P"
 					(effects
 						(font
@@ -733,8 +741,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -3.81 0)
-				(length 2.54)
+				(at -12.7 -25.4 0)
+				(length 3.81)
 				(name "IN2N"
 					(effects
 						(font
@@ -751,8 +759,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -1.27 0)
-				(length 2.54)
+				(at -12.7 -17.78 0)
+				(length 3.81)
 				(name "IN2P"
 					(effects
 						(font
@@ -771,8 +779,8 @@
 		)
 		(symbol "CS4282P_4_1"
 			(rectangle
-				(start -5.08 6.35)
-				(end 5.08 -6.35)
+				(start -8.89 30.48)
+				(end 8.89 -30.48)
 				(stroke
 					(width 0)
 					(type default)
@@ -781,9 +789,17 @@
 					(type background)
 				)
 			)
+			(text "DAC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(pin output line
-				(at 7.62 -3.81 180)
-				(length 2.54)
+				(at 12.7 -17.78 180)
+				(length 3.81)
 				(name "OUT2N"
 					(effects
 						(font
@@ -800,8 +816,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 -1.27 180)
-				(length 2.54)
+				(at 12.7 -25.4 180)
+				(length 3.81)
 				(name "OUT2P"
 					(effects
 						(font
@@ -818,8 +834,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 12.7 25.4 180)
+				(length 3.81)
 				(name "OUT1N"
 					(effects
 						(font
@@ -836,8 +852,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 3.81 180)
-				(length 2.54)
+				(at 12.7 17.78 180)
+				(length 3.81)
 				(name "OUT1P"
 					(effects
 						(font
@@ -856,8 +872,8 @@
 		)
 		(symbol "CS4282P_5_1"
 			(rectangle
-				(start -5.08 11.43)
-				(end 5.08 -11.43)
+				(start -6.35 12.7)
+				(end 6.35 -12.7)
 				(stroke
 					(width 0)
 					(type default)
@@ -867,8 +883,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 8.89 180)
-				(length 2.54)
+				(at 10.16 8.89 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -885,8 +901,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 6.35 180)
-				(length 2.54)
+				(at 10.16 6.35 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -903,8 +919,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 3.81 180)
-				(length 2.54)
+				(at 10.16 3.81 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -921,8 +937,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 10.16 1.27 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -939,8 +955,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -1.27 180)
-				(length 2.54)
+				(at 10.16 -1.27 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -957,8 +973,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -3.81 180)
-				(length 2.54)
+				(at 10.16 -3.81 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -975,8 +991,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -6.35 180)
-				(length 2.54)
+				(at 10.16 -6.35 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font
@@ -993,8 +1009,8 @@
 				)
 			)
 			(pin no_connect line
-				(at 7.62 -8.89 180)
-				(length 2.54)
+				(at 10.16 -8.89 180)
+				(length 3.81)
 				(name "NC"
 					(effects
 						(font

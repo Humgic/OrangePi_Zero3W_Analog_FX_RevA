@@ -1,15 +1,15 @@
 {
+  "kicad_version": "10.0.8",
   "counts": {
     "error": 21,
     "warning": 9
   },
   "types": {
-    "pin_not_driven": 7,
     "power_pin_not_driven": 5,
     "pin_not_connected": 9,
+    "pin_not_driven": 7,
     "isolated_pin_label": 9
   },
-  "total": 30,
   "ignored_checks": [
     {
       "description": "Global label only appears once in the schematic",
@@ -28,6 +28,7 @@
       "key": "footprint_filter"
     }
   ],
-  "snapshot_sha256": "9ce6e4c09a0b2ec9f20e94e4bfd254e0ba98d99cd59222efad3bf6667dbda906",
+  "total": 30,
+  "snapshot_sha256": "3da91a5511e72fcb6e7c51575e8fbcf26e883570a42c04a926754af8c4636969",
   "schematic_unchanged_during_native_checks": true
 }

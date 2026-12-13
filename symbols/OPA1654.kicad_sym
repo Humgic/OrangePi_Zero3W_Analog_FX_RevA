@@ -5,6 +5,7 @@
 	(symbol "OPA1654"
 		(pin_names
 			(offset 1.016)
+			(hide yes)
 		)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12,7 +13,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 0 0 0)
+			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22,7 +23,7 @@
 			)
 		)
 		(property "Value" "OPA1654"
-			(at 0 -2.54 0)
+			(at 0 8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -65,20 +66,57 @@
 			)
 		)
 		(symbol "OPA1654_1_1"
-			(rectangle
-				(start -5.08 3.81)
-				(end 5.08 -3.81)
+			(polyline
+				(pts
+					(xy -6.35 -6.35) (xy -6.35 6.35) (xy 6.35 0) (xy -6.35 -6.35)
+				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -3.175 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.175 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.1275 -3.4925) (xy -4.1275 -1.5875)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin output line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 10.16 0 180)
+				(length 3.81)
 				(name "OUT_A"
 					(effects
 						(font
@@ -95,8 +133,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -1.27 0)
-				(length 2.54)
+				(at -10.16 2.54 0)
+				(length 3.81)
 				(name "–IN_A"
 					(effects
 						(font
@@ -113,8 +151,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 1.27 0)
-				(length 2.54)
+				(at -10.16 -2.54 0)
+				(length 3.81)
 				(name "+IN_A"
 					(effects
 						(font
@@ -132,20 +170,57 @@
 			)
 		)
 		(symbol "OPA1654_2_1"
-			(rectangle
-				(start -5.08 3.81)
-				(end 5.08 -3.81)
+			(polyline
+				(pts
+					(xy -6.35 -6.35) (xy -6.35 6.35) (xy 6.35 0) (xy -6.35 -6.35)
+				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -3.175 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.175 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.1275 -3.4925) (xy -4.1275 -1.5875)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin input line
-				(at -7.62 1.27 0)
-				(length 2.54)
+				(at -10.16 -2.54 0)
+				(length 3.81)
 				(name "+IN_B"
 					(effects
 						(font
@@ -162,8 +237,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -1.27 0)
-				(length 2.54)
+				(at -10.16 2.54 0)
+				(length 3.81)
 				(name "–IN_B"
 					(effects
 						(font
@@ -180,8 +255,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 10.16 0 180)
+				(length 3.81)
 				(name "OUT_B"
 					(effects
 						(font
@@ -199,20 +274,57 @@
 			)
 		)
 		(symbol "OPA1654_3_1"
-			(rectangle
-				(start -5.08 3.81)
-				(end 5.08 -3.81)
+			(polyline
+				(pts
+					(xy -6.35 -6.35) (xy -6.35 6.35) (xy 6.35 0) (xy -6.35 -6.35)
+				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -3.175 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.175 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.1275 -3.4925) (xy -4.1275 -1.5875)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin output line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 10.16 0 180)
+				(length 3.81)
 				(name "OUT_C"
 					(effects
 						(font
@@ -229,8 +341,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -1.27 0)
-				(length 2.54)
+				(at -10.16 2.54 0)
+				(length 3.81)
 				(name "–IN_C"
 					(effects
 						(font
@@ -247,8 +359,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 1.27 0)
-				(length 2.54)
+				(at -10.16 -2.54 0)
+				(length 3.81)
 				(name "+IN_C"
 					(effects
 						(font
@@ -266,20 +378,57 @@
 			)
 		)
 		(symbol "OPA1654_4_1"
-			(rectangle
-				(start -5.08 3.81)
-				(end 5.08 -3.81)
+			(polyline
+				(pts
+					(xy -6.35 -6.35) (xy -6.35 6.35) (xy 6.35 0) (xy -6.35 -6.35)
+				)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type default)
 				)
 				(fill
 					(type background)
 				)
 			)
+			(polyline
+				(pts
+					(xy -5.08 2.54) (xy -3.175 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -5.08 -2.54) (xy -3.175 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -4.1275 -3.4925) (xy -4.1275 -1.5875)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
 			(pin input line
-				(at -7.62 1.27 0)
-				(length 2.54)
+				(at -10.16 -2.54 0)
+				(length 3.81)
 				(name "+IN_D"
 					(effects
 						(font
@@ -296,8 +445,8 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -1.27 0)
-				(length 2.54)
+				(at -10.16 2.54 0)
+				(length 3.81)
 				(name "–IN_D"
 					(effects
 						(font
@@ -314,8 +463,8 @@
 				)
 			)
 			(pin output line
-				(at 7.62 1.27 180)
-				(length 2.54)
+				(at 10.16 0 180)
+				(length 3.81)
 				(name "OUT_D"
 					(effects
 						(font
@@ -334,8 +483,8 @@
 		)
 		(symbol "OPA1654_5_1"
 			(rectangle
-				(start -5.08 2.54)
-				(end 5.08 -2.54)
+				(start -5.08 5.08)
+				(end 5.08 -5.08)
 				(stroke
 					(width 0)
 					(type default)
@@ -344,8 +493,24 @@
 					(type background)
 				)
 			)
+			(text "V+"
+				(at 0 2.8575 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(text "V-"
+				(at 0 -2.8575 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(pin power_in line
-				(at 0 5.08 270)
+				(at 0 7.62 270)
 				(length 2.54)
 				(name "V+"
 					(effects
@@ -363,7 +528,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -5.08 90)
+				(at 0 -7.62 90)
 				(length 2.54)
 				(name "V–"
 					(effects

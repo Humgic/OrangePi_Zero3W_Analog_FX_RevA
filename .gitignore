@@ -7,3 +7,6 @@ reference/
 *.kicad_prl
 .DS_Store
 output/
+
+/build/
+__pycache__/

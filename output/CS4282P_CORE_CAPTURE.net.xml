@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/OrangePi_Zero3W_Analog_FX_RevA.kicad_sch</source>
-    <date>2026-10-07T18:34:35</date>
-    <tool>Eeschema 10.0.6</tool>
+    <source>OrangePi_Zero3W_Analog_FX_RevA.kicad_sch</source>
+    <date>2026-12-13T11:31:56</date>
+    <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>CS4282P schematic core — plan sections 3–9</title>
-        <company/>
-        <rev>A — CORE REVIEW</rev>
-        <date>2026-10-07</date>
+        <title>CS4282P   /   Analog insert core</title>
+        <company>Orange Pi Zero 3W   /   Analog FX</company>
+        <rev>A</rev>
+        <date>2026-12-13</date>
         <source>OrangePi_Zero3W_Analog_FX_RevA.kicad_sch</source>
-        <comment number="1" value="Footprints deferred. Host ports, CODEC_IO and BUF_VP/VN remain TBD."/>
-        <comment number="2" value="U2A-D: ADC; U3A-D: DAC I/V; U4A: ADC bias; U4B-D: RESERVED/TBD."/>
-        <comment number="3" value="CONFIG5: fit exactly one address option; both DNP pending choice. No Orange Pi Zero 3W header pin mapping."/>
-        <comment number="4" value="Measurement / loopback / source-isolation networks deferred. See core capture status and symbol pin mappings."/>
+        <comment number="1" value="Review only. Host pinout, rails and footprints pending."/>
+        <comment number="2" value="CONFIG5    Fit R35 or R36 before use. Both DNP in this capture."/>
+        <comment number="3" value="U4B to U4D reserved. Resolve unused inputs before assembly."/>
+        <comment number="4" value="One mono board per side. A and B are independent inserts."/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
         <comment number="7" value=""/>
@@ -2604,20 +2604,20 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>a988cf89-ac71-4868-80f0-5d7187019297 b0b39aec-feef-4f6e-8044-8b5b5ee89a68 4d90daf0-c0de-40fd-bccc-2dd254a3d350 18817c8e-089a-4583-9c95-0d6de06c6d85 06dafb74-1ce7-4a7f-bfd8-118b637fb861</tstamps>
+      <tstamps>b0b39aec-feef-4f6e-8044-8b5b5ee89a68 4d90daf0-c0de-40fd-bccc-2dd254a3d350 a988cf89-ac71-4868-80f0-5d7187019297 18817c8e-089a-4583-9c95-0d6de06c6d85 06dafb74-1ce7-4a7f-bfd8-118b637fb861</tstamps>
       <units>
         <unit name="A">
           <pins>
             <pin num="2"/>
             <pin num="38"/>
             <pin num="11"/>
-            <pin num="7"/>
             <pin num="3"/>
             <pin num="37"/>
             <pin num="12"/>
             <pin num="PAD"/>
             <pin num="4"/>
             <pin num="6"/>
+            <pin num="7"/>
             <pin num="42"/>
             <pin num="41"/>
             <pin num="47"/>
@@ -2628,23 +2628,23 @@
         </unit>
         <unit name="B">
           <pins>
-            <pin num="5"/>
             <pin num="8"/>
             <pin num="9"/>
             <pin num="10"/>
             <pin num="16"/>
+            <pin num="14"/>
             <pin num="15"/>
+            <pin num="13"/>
+            <pin num="5"/>
             <pin num="18"/>
             <pin num="19"/>
-            <pin num="17"/>
             <pin num="20"/>
+            <pin num="17"/>
             <pin num="48"/>
-            <pin num="1"/>
             <pin num="22"/>
             <pin num="21"/>
             <pin num="23"/>
-            <pin num="14"/>
-            <pin num="13"/>
+            <pin num="1"/>
           </pins>
         </unit>
         <unit name="C">
@@ -2657,10 +2657,10 @@
         </unit>
         <unit name="D">
           <pins>
-            <pin num="34"/>
             <pin num="33"/>
-            <pin num="29"/>
+            <pin num="34"/>
             <pin num="28"/>
+            <pin num="29"/>
           </pins>
         </unit>
         <unit name="E">
@@ -2696,33 +2696,33 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>82a59beb-cd5d-422c-9152-6485b07ccd7c b68cf282-1b8c-48ba-a35e-4fabcba0fa02 ed1282b3-3963-4a40-b446-7eedda6b1192 6f1fb00d-6b60-456c-bd43-f3fe810f9652 547d5300-4208-4f28-92d9-4e4f76a8b710</tstamps>
+      <tstamps>b68cf282-1b8c-48ba-a35e-4fabcba0fa02 82a59beb-cd5d-422c-9152-6485b07ccd7c ed1282b3-3963-4a40-b446-7eedda6b1192 6f1fb00d-6b60-456c-bd43-f3fe810f9652 547d5300-4208-4f28-92d9-4e4f76a8b710</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="3"/>
             <pin num="2"/>
+            <pin num="3"/>
             <pin num="1"/>
           </pins>
         </unit>
         <unit name="B">
           <pins>
-            <pin num="5"/>
             <pin num="6"/>
+            <pin num="5"/>
             <pin num="7"/>
           </pins>
         </unit>
         <unit name="C">
           <pins>
-            <pin num="10"/>
             <pin num="9"/>
+            <pin num="10"/>
             <pin num="8"/>
           </pins>
         </unit>
         <unit name="D">
           <pins>
-            <pin num="12"/>
             <pin num="13"/>
+            <pin num="12"/>
             <pin num="14"/>
           </pins>
         </unit>
@@ -2753,33 +2753,33 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>9488cbd8-39d9-43a4-96f2-b49685658b96 38008e87-0497-4218-ab97-8bcac3d97759 26688a8f-da25-4874-b99c-f53d78b7aa57 c0c4675f-9e3a-443c-9c4a-11626d18058d 220e6d7e-5e4c-4152-a830-3f5150b9a6dd</tstamps>
+      <tstamps>c0c4675f-9e3a-443c-9c4a-11626d18058d 26688a8f-da25-4874-b99c-f53d78b7aa57 38008e87-0497-4218-ab97-8bcac3d97759 9488cbd8-39d9-43a4-96f2-b49685658b96 220e6d7e-5e4c-4152-a830-3f5150b9a6dd</tstamps>
       <units>
         <unit name="A">
           <pins>
-            <pin num="3"/>
             <pin num="2"/>
+            <pin num="3"/>
             <pin num="1"/>
           </pins>
         </unit>
         <unit name="B">
           <pins>
-            <pin num="5"/>
             <pin num="6"/>
+            <pin num="5"/>
             <pin num="7"/>
           </pins>
         </unit>
         <unit name="C">
           <pins>
-            <pin num="10"/>
             <pin num="9"/>
+            <pin num="10"/>
             <pin num="8"/>
           </pins>
         </unit>
         <unit name="D">
           <pins>
-            <pin num="12"/>
             <pin num="13"/>
+            <pin num="12"/>
             <pin num="14"/>
           </pins>
         </unit>
@@ -2795,8 +2795,8 @@
       <value>OPA1654</value>
       <fields>
         <field name="MPN">OPA1654AIDR</field>
-        <field name="Source">S10 SBOS477B p.4 package pinout</field>
-        <field name="Role">RESERVED/TBD for later Lane A / Lane B integration</field>
+        <field name="Source">Plan section 7; S10 SBOS477B p.4</field>
+        <field name="Role">Shared package supply pins; rail voltages TBD</field>
         <field name="PinMapping">symbols/OPA1654_pin_mapping.json</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
@@ -2814,29 +2814,29 @@
       <units>
         <unit name="A">
           <pins>
-            <pin num="3"/>
             <pin num="2"/>
+            <pin num="3"/>
             <pin num="1"/>
           </pins>
         </unit>
         <unit name="B">
           <pins>
-            <pin num="5"/>
             <pin num="6"/>
+            <pin num="5"/>
             <pin num="7"/>
           </pins>
         </unit>
         <unit name="C">
           <pins>
-            <pin num="10"/>
             <pin num="9"/>
+            <pin num="10"/>
             <pin num="8"/>
           </pins>
         </unit>
         <unit name="D">
           <pins>
-            <pin num="12"/>
             <pin num="13"/>
+            <pin num="12"/>
             <pin num="14"/>
           </pins>
         </unit>

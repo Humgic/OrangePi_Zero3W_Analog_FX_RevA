@@ -1,6 +1,6 @@
 # 来源索引与获取状态
 
-查询日期：2026-10-07（Asia/Shanghai）。优先采用芯片厂商、平台厂商和代工厂官方来源。链接为原始官方页面或文件地址。目录中目前只有说明文件，没有已下载的 PDF/XLSX 原件：命令行下载因 DNS 解析失败（`curl: (6) Could not resolve host`）而未完成；在线页面核对不等于已归档原件。取得网络访问后，按建议文件名下载并复核版次、页码和文件校验值。
+本表记录 2026-10-07 首轮检索时的资料状态。后续编解码器核对使用的原件及 SHA-256 清单见[历史核对记录](CS4282P_CAPTURE_BLOCKERS.md)和[核心图说明](CS4282P_CORE_CAPTURE_STATUS.md)。本地 `reference/` 目录未纳入版本控制。跨设备查阅时可按来源编号打开下表中的厂商链接。
 
 ## 芯片数据手册及官方资料
 
@@ -37,12 +37,12 @@ S14–S17 记录的是前一候选 Radxa Cubie A7S，仅保留作历史来源，
 
 | ID | 来源 | 官方链接 | 本地记录 | 状态 |
 |---|---|---|---|---|
-| S20 | JLCPCB PCB Manufacturing & Assembly Capabilities | [能力页面](https://jlcpcb.com/capabilities/Capabilities) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 2026-10-07 查询；页面规则和价格可能变化 |
-| S21 | JLCPCB PCB Assembly FAQs | [FAQ](https://jlcpcb.com/help/article/pcb-assembly-faqs) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 2026-10-07 查询；Extended 费用等以订单页为准 |
-| S22 | JLCPCB Parts Library | [目录](https://jlcpcb.com/parts) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 实时目录动态变化，库存未作最终报价确认 |
-| S23 | JLCPCB CS4282P-DNR catalog listing | [零件条目](https://jlcpcb.com/partdetail/CirrusLogic-CS4282PDNR/C44940185) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 搜索结果显示 Extended；封装字段/库存未确认 |
-| S24 | JLCPCB SSI2140 catalog listing | [零件条目](https://jlcpcb.com/partdetail/SoundSemiconductor-SSI2140/C9900160731) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 搜索结果显示 SSOP-20、Extended；库存未确认 |
-| S25 | JLCPCB MCP4728-E/UN catalog listing | [零件条目](https://jlcpcb.com/partdetail/C108207) | [规则快照](reference/fab_rules/JLCPCB_RULES_SNAPSHOT.md) | 搜索结果显示 MSOP-10、Extended；库存快照变化，待订单页核实 |
+| S20 | JLCPCB PCB Manufacturing & Assembly Capabilities | [能力页面](https://jlcpcb.com/capabilities/Capabilities) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 2026-10-07 查询；页面规则和价格可能变化 |
+| S21 | JLCPCB PCB Assembly FAQs | [FAQ](https://jlcpcb.com/help/article/pcb-assembly-faqs) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 2026-10-07 查询；Extended 费用等以订单页为准 |
+| S22 | JLCPCB Parts Library | [目录](https://jlcpcb.com/parts) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 实时目录动态变化，库存未作最终报价确认 |
+| S23 | JLCPCB CS4282P-DNR catalog listing | [零件条目](https://jlcpcb.com/partdetail/CirrusLogic-CS4282PDNR/C44940185) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 搜索结果显示 Extended；封装字段/库存未确认 |
+| S24 | JLCPCB SSI2140 catalog listing | [零件条目](https://jlcpcb.com/partdetail/SoundSemiconductor-SSI2140/C9900160731) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 搜索结果显示 SSOP-20、Extended；库存未确认 |
+| S25 | JLCPCB MCP4728-E/UN catalog listing | [零件条目](https://jlcpcb.com/partdetail/C108207) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 搜索结果显示 MSOP-10、Extended；库存快照变化，待订单页核实 |
 
 ## 背景书目
 
