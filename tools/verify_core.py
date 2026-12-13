@@ -1,4 +1,4 @@
-"""Verify the saved Rev A codec sheet against its electrical and ERC baselines."""
+"""Verify the Rev A codec bench circuit and require a clean KiCad ERC."""
 
 import argparse
 import hashlib
@@ -23,6 +23,22 @@ PROTECTED = {
     SHEET.with_suffix(".kicad_pro").name: "8aed086327c0edf3c7a455603357d9a6b048822cae255d5ad4fdf7543696708e",
     "CS4282P_IMPLEMENTATION_PLAN.md": "cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6",
 }
+
+# Order gives the connector and test point numbers. These are schematic
+# contacts for an external fixture, not Orange Pi header pin assignments.
+RAILS = ("CODEC_3V3", "CODEC_IO", "BUF_VP", "BUF_VN", "GND")
+PROBES = (
+    ("MCLK", "HOST_MCLK"), ("BCLK", "HOST_BCLK"), ("FSYNC", "HOST_FSYNC"),
+    ("AUDIO_TX", "HOST_AUDIO_TX"), ("AUDIO_RX", "HOST_AUDIO_RX"),
+    ("RESET_N", "CODEC_RESET_N"), ("SCL", "HOST_I2C_SCL"), ("SDA", "HOST_I2C_SDA"),
+    ("GND", "GND"),
+    ("RETURN_A_N", "FX_A_RETURN_N"), ("RETURN_A_P", "FX_A_RETURN_P"),
+    ("SEND_A_P", "DAC_A_SEND_P"), ("SEND_A_N", "DAC_A_SEND_N"),
+    ("RETURN_B_N", "FX_B_RETURN_N"), ("RETURN_B_P", "FX_B_RETURN_P"),
+    ("SEND_B_P", "DAC_B_SEND_P"), ("SEND_B_N", "DAC_B_SEND_N"),
+) + (("GND", "GND"),) * 4  # TP18–21, one local ground per differential pair
+ERC_SEVERITIES = ("error", "warning", "exclusion")
+IGNORED_CHECKS = ("single_global_label", "four_way_junction", "simulation_model_issue", "footprint_filter")
 
 
 def read_json(path):
@@ -71,15 +87,53 @@ def compare(label, expected, actual, failures):
         })
 
 
-def check_netlist(tree, spec, failures):
-    # Global ports have no leading slash. Local names are scoped to this single sheet.
-    globals_ = set(spec["abstract_nets"])
-    expected = {}
-    for net in spec["nets"]:
-        name = net["name"]
-        full_name = name if name in globals_ else "/" + name
-        expected[full_name] = [p["reference"] + "." + p["pin"] for p in net["endpoints"]]
+def bench_spec():
+    """Apply only the reviewed fixture changes to the original capture."""
+    original = read_json(BASELINE / (PREFIX + "CAPTURE_SPEC.json"))
+    nets = {n["name"]: [e["reference"] + "." + e["pin"] for e in n["endpoints"]]
+            for n in original["nets"]}
+    units = original["symbols"]
 
+    def part(ref, value, library, symbol_name, **fields):
+        units.append(dict(reference=ref, value=value, library=library, symbol_name=symbol_name,
+                          unit=1, footprint="", properties=fields))
+
+    for i, name in enumerate(RAILS, 1):
+        part(f"J{i}", name, "Connector", "Conn_01x01_Pin")
+        nets[name].append(f"J{i}.1")
+    for i, (value, name) in enumerate(PROBES, 1):
+        part(f"TP{i}", value, "Connector", "TestPoint")
+        nets[name].append(f"TP{i}.1")
+
+    # Plan §4. Return all three reference capacitors to pin 41 on the
+    # codec side of the populated link. A wire bypassing R44 must fail.
+    part("R44", "0", "Device", "R", Role="ADC_FILTN ground link, fit for operation",
+         Source="Plan section 4 / S01 Fig.2-2 / S03-S R274 p.9")
+    returns = ["U1.41", "C9.2", "C10.2", "C11.2"]
+    for pin in returns:
+        nets["GND"].remove(pin)
+    nets["ADC_FILTN"] = returns + ["R44.1"]
+    nets["GND"].append("R44.2")
+
+    # Three separate idle followers. No active signal or bias node is shared.
+    nets["GND"].extend(["U4.5", "U4.10", "U4.12"])
+    nets["U4B_FB"] = ["U4.6", "U4.7"]
+    nets["U4C_FB"] = ["U4.9", "U4.8"]
+    nets["U4D_FB"] = ["U4.13", "U4.14"]
+    for unit in units:
+        if unit["reference"] == "U4" and unit["unit"] in (2, 3, 4):
+            unit["properties"].update(Role="Reserved / idle unity follower on split supplies",
+                                      Source="TI SBOA204A / SBOS477B sections 6.6 and 7")
+        if unit["reference"] == "C9":
+            unit["properties"]["Polarity"] = "Pin 1 positive to ADC_FILTP, pin 2 to ADC_FILTN before R44"
+
+    # Only the original global ports have unscoped names in the KiCad XML.
+    scoped = {n if n in original["abstract_nets"] else "/" + n: pins for n, pins in nets.items()}
+    return dict(nets=scoped, symbols=units, no_connect=original["no_connect"], dnp=original["dnp"])
+
+
+def check_netlist(tree, spec, failures):
+    expected = spec["nets"]
     named = {}
     unused = []
     for net in tree.findall("nets/net"):
@@ -98,8 +152,7 @@ def check_netlist(tree, spec, failures):
     for name in sorted(expected.keys() | named.keys()):
         compare(name, expected.get(name, []), named.get(name, []), failures)
     compare("unused pins and NC status", [
-        (p["reference"] + "." + p["pin"], key == "no_connect")
-        for key in ("no_connect", "reserved") for p in spec[key]
+        (p["reference"] + "." + p["pin"], True) for p in spec["no_connect"]
     ], unused, failures)
 
     refs = {s["reference"]: s for s in spec["symbols"]}
@@ -146,14 +199,19 @@ def check_symbols(doc, spec, failures):
     placed = children(doc, "symbol")
     expected_units = {(s["reference"], s["unit"]): s for s in spec["symbols"]}
     actual_units = []
+    flags = []
     dnp = []
     for symbol in placed:
         props = {p[1]: p[2] for p in children(symbol, "property")}
         ref = props["Reference"]
         key = ref, int(one(symbol, "unit")[1])
-        actual_units.append(key)
         if one(symbol, "dnp")[1] == "yes":
             dnp.append(ref)
+        # KiCad omits virtual power flags from the exported XML.
+        if one(symbol, "lib_id")[1] == "power:PWR_FLAG":
+            flags.append((ref, props["Value"]))
+            continue
+        actual_units.append(key)
         if key not in expected_units:
             continue
         s = expected_units[key]
@@ -161,11 +219,14 @@ def check_symbols(doc, spec, failures):
         changed = [k for k, v in fields.items() if props.get(k) != v]
         if one(symbol, "lib_id")[1] != s["library"] + ":" + s["symbol_name"]:
             changed.append("lib_id")
-        for field in ("in_bom", "on_board"):
-            if one(symbol, field)[1] != "yes":
+        include = "no" if s["symbol_name"] == "TestPoint" else "yes"
+        for field, value in (("in_bom", include), ("in_pos_files", include), ("on_board", "yes")):
+            if one(symbol, field)[1] != value:
                 changed.append(field)
         if changed:
             failures.append({"check": "symbol fields", "unit": key, "fields": changed})
+    compare("power flags", [(f"#FLG{i:03d}", "PWR_FLAG") for i in range(1, len(RAILS) + 1)],
+            flags, failures)
     compare("placed units", list(expected_units), actual_units, failures)
     compare("DNP", [p["reference"] for p in spec["dnp"]], dnp, failures)
     markers = [tuple(map(float, one(n, "at")[1:])) for n in children(doc, "no_connect")]
@@ -173,6 +234,7 @@ def check_symbols(doc, spec, failures):
         failures.append({"check": "miscounted or coincident NC markers"})
     return {
         "symbol_units": len(placed),
+        "power_flags": len(flags),
         "custom_symbol_pins": count,
         "no_connect_markers": len(markers),
         "dnp": sorted(dnp),
@@ -187,14 +249,18 @@ def erc_items(report):
             yield sheet["uuid_path"], item["severity"], item["type"], ids
 
 
-def check_erc(actual, baseline, failures):
+def check_erc(actual, failures):
+    # A stale or edited report in output/ must never authorize a violation.
     items = list(erc_items(actual))
-    compare("ERC findings", erc_items(baseline), items, failures)
-    compare("ignored ERC rules", [r["key"] for r in baseline["ignored_checks"]],
-            [r["key"] for r in actual["ignored_checks"]], failures)
+    compare("ERC findings", [], items, failures)
+    compare("ERC severities", ERC_SEVERITIES, actual["included_severities"], failures)
+    compare("ignored ERC rules", IGNORED_CHECKS, [r["key"] for r in actual["ignored_checks"]], failures)
+    compare("ERC sheets", ["/"], [s["path"] for s in actual["sheets"]], failures)
+    counts = Counter(dict.fromkeys(ERC_SEVERITIES, 0))
+    counts.update(item[1] for item in items)
     return {
         "kicad_version": actual["kicad_version"],
-        "counts": Counter(item[1] for item in items),
+        "counts": counts,
         "types": Counter(item[2] for item in items),
         "ignored_checks": sorted(r["key"] for r in actual["ignored_checks"]),
         "total": len(items),
@@ -250,7 +316,7 @@ def verify(work, cli, export):
         subprocess.run([cli, "sch", *args, str(SHEET)], check=True, capture_output=True, text=True)
 
     before = digest(SHEET)
-    spec = read_json(BASELINE / (PREFIX + "CAPTURE_SPEC.json"))
+    spec = bench_spec()
     xml = work / (PREFIX + "CAPTURE.net.xml")
     erc = work / (PREFIX + "ERC.json")
     run("export", "netlist", "--format", "kicadxml", "-o", str(xml))
@@ -261,24 +327,30 @@ def verify(work, cli, export):
 
     failures = []
     doc = parse_sexpr(SHEET)
+    erc_report = read_json(erc)
     result = {
         "schematic_sha256": before,
         **check_netlist(ET.parse(xml), spec, failures),
         **check_symbols(doc, spec, failures),
-        "erc": check_erc(read_json(erc), read_json(BASELINE / (PREFIX + "ERC.json")), failures),
+        "erc": check_erc(erc_report, failures),
         "drawing": check_drawing(doc, ET.parse(work / (SHEET.stem + ".svg")), failures),
         "protected_file_hashes": {p: digest(ROOT / p) for p in PROTECTED},
     }
     for name, expected in PROTECTED.items():
         if result["protected_file_hashes"][name] != expected:
             failures.append({"check": "protected file changed", "file": name})
-    if before != digest(SHEET):
+    unchanged = before == digest(SHEET)
+    if not unchanged:
         failures.append({"check": "schematic changed during export"})
     result.update(status="FAIL" if failures else "PASS", failures=failures)
     if export:
         # Do not publish the checkout's absolute path or modify comparison inputs.
         xml.write_text(re.sub(r"<source>[^<]+</source>", f"<source>{SHEET.name}</source>",
                               xml.read_text(encoding="utf-8"), count=1), encoding="utf-8")
+        summary = dict(result["erc"], ignored_checks=erc_report["ignored_checks"],
+                       snapshot_sha256=before, schematic_unchanged_during_native_checks=unchanged)
+        (work / (PREFIX + "ERC_SUMMARY.json")).write_text(json.dumps(summary, indent=2) + "\n",
+                                                         encoding="utf-8")
         report = work / (PREFIX + "CONNECTIVITY_VERIFICATION.json")
         report.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
         export.mkdir(parents=True, exist_ok=True)
@@ -292,7 +364,7 @@ def main():
     parser.add_argument("--export-dir", type=Path, help="write a fresh PDF, netlist, ERC and check report")
     args = parser.parse_args()
     if args.export_dir and args.export_dir.resolve() == BASELINE.resolve():
-        parser.error("output/ contains the reviewed ERC baseline. Choose another directory.")
+        parser.error("output/ contains the reviewed capture specification. Choose another directory.")
     cli = os.environ.get("KICAD_CLI") or shutil.which("kicad-cli")
     if not cli:
         parser.error("KiCad 10 is required. Put kicad-cli on PATH or set KICAD_CLI.")

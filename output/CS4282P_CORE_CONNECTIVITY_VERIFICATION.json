@@ -1,10 +1,11 @@
 {
-  "schematic_sha256": "3da91a5511e72fcb6e7c51575e8fbcf26e883570a42c04a926754af8c4636969",
-  "physical_components": 94,
-  "named_nets": 70,
-  "connected_pins": 253,
-  "unused_pins": 18,
-  "symbol_units": 110,
+  "schematic_sha256": "0a11b2f06af46a28e0a184e347eb50b07c17d192cbe6f875398517763b66329b",
+  "physical_components": 121,
+  "named_nets": 74,
+  "connected_pins": 290,
+  "unused_pins": 9,
+  "symbol_units": 142,
+  "power_flags": 5,
   "custom_symbol_pins": 63,
   "no_connect_markers": 9,
   "dnp": [
@@ -15,27 +16,23 @@
   "erc": {
     "kicad_version": "10.0.8",
     "counts": {
-      "error": 21,
-      "warning": 9
+      "error": 0,
+      "warning": 0,
+      "exclusion": 0
     },
-    "types": {
-      "power_pin_not_driven": 5,
-      "pin_not_connected": 9,
-      "pin_not_driven": 7,
-      "isolated_pin_label": 9
-    },
+    "types": {},
     "ignored_checks": [
       "footprint_filter",
       "four_way_junction",
       "simulation_model_issue",
       "single_global_label"
     ],
-    "total": 30
+    "total": 0
   },
   "drawing": {
-    "text_boxes": 526,
-    "labels": 114,
-    "wires": 373,
+    "text_boxes": 581,
+    "labels": 131,
+    "wires": 423,
     "text_text": 0,
     "text_wire": 0
   },

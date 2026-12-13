@@ -1,128 +1,55 @@
-# CS4282P core schematic review
+# CS4282P core · A2 bench schematic
 
-The original capture dates to 2026-10-07. The 2026-12-13 drawing review preserves that circuit on one A2 sheet. [Open the PDF](output/CS4282P_CORE_REVIEW.pdf) or [run the checks](README.md#验证当前原理图). The sheet still has **21 ERC errors and 9 warnings**. Board layout and assembly remain pending.
+**KiCad 10.0.8 on 2026-12-13 reported 0 errors, 0 warnings and 0 exclusions.** The sheet models an externally powered fixture. It does not establish power margins, clock quality, analog performance or a production pinout. Footprint assignment and PCB layout are still pending.
 
-## A2 drawing review
+[Review PDF](output/CS4282P_CORE_REVIEW.pdf) · [Schematic](OrangePi_Zero3W_Analog_FX_RevA.kicad_sch) · [Contact map](README.md#台架接点) · [Native ERC](output/CS4282P_CORE_ERC.json) · [Electrical audit](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json)
 
-- Both return stages now connect directly to U1C and both I/V stages to U1D. Each polarity has a visible feedback path. The drawing uses 114 labels, down from 253.
-- The OPA1654 units show the inverting and noninverting inputs on a triangle. The CS4282P units separate supply, bus and analog pin groups. Pin numbers, names, types, unit assignments and component UUIDs are unchanged.
-- KiCad 10.0.8 exported the saved sheet before and after the redraw. All 70 scoped net names, their 253 connected endpoints and the 18 unused pins agree. The three DNP positions remain C6, R35 and R36.
-- The SVG check found zero text-to-text and text-to-wire collisions across 526 distinct text boxes and 373 orthogonal wires. It measures native stroke-font outlines with a 0.19 mm margin, excludes the drawing frame and does not test every symbol outline. The PDF was also reviewed visually.
+## Resolution of the 30 earlier findings
 
-## Captured scope
+The [previous ERC report](https://github.com/Humgic/OrangePi_Zero3W_Analog_FX_RevA/blob/21bfc55c65c67ea7f58f5599c978c76dc24c616b/output/CS4282P_CORE_ERC.json) covers the same core before the bench contacts and idle terminations were drawn.
 
-Captured the implementation plan’s sections 3–9 through KiCad MCP: codec power/reference decoupling, independent ADC_BIAS_EXT, both complete differential ADC driver/filter networks, both DAC I/V/filter networks, software-mode configuration/reset/I2C, and named abstract clock/audio/host ports. There are **94 physical components**, **110 placed symbol units**, **43 resistors**, **47 capacitors**, and **70 connected named nets**.
+| Original finding | Count | Change on the sheet |
+|---|---:|---|
+| `pin_not_connected` on U4B–D | 9 errors | Each output feeds its own inverting input. The three noninverting inputs connect to GND. |
+| `pin_not_driven` on U4B–D | 6 errors | The three unloaded followers now have a defined reference and closed feedback paths. |
+| `power_pin_not_driven` | 5 errors | J1–J5 each have a `PWR_FLAG` on the supply entry. They cover CODEC_3V3, CODEC_IO, BUF_VP, BUF_VN and GND. |
+| `pin_not_driven` on U1.8 | 1 error | TP1 is the external MCLK input. The fixture must actively drive it. |
+| `isolated_pin_label` on host nets | 5 warnings | TP1–TP5 provide MCLK, BCLK, FSYNC, host audio TX and host audio RX. |
+| `isolated_pin_label` on returns | 4 warnings | TP10/11 and TP14/15 land on the A and B differential inputs ahead of the coupling capacitors. |
 
-The PCB, project settings and implementation plan retain their original hashes. Footprint fields are empty throughout the schematic and both project-local custom libraries. Host header assignments, both analog effect stages, MCP4728, LM27762 and TPS7A2033 remain outside this capture. Sections 10–11 measurement/loopback/isolation implementation remains deferred. Analog filter/buffer output resistors specified in the core circuitry are retained.
+All five supply flags describe power entering through passive contacts. TP1 is also passive. ERC cannot verify the presence or timing of an external source. The project settings file is unchanged, including its four existing ignored rules (`single_global_label`, `four_way_junction`, `simulation_model_issue` and `footprint_filter`). Only U1 pins 13, 24–27, 30, 31, 35 and 36 carry no-connect markers.
 
-## Allocation and population
+## Electrical decisions and limits
 
-| Reference / units | Captured role |
+- **ADC reference.** U1.41 retains the output type from the [CS4282P pin map](symbols/CS4282P_pin_mapping.json). The new external ground flag makes a direct output-to-power-output connection conflict in ERC. The [implementation plan](CS4282P_IMPLEMENTATION_PLAN.md) §4 permits a fitted 0 Ω link, following S01 Fig. 2-2 and the S03-S R274 example. **Fit R44 for operation.** C9, C10 and C11 all return to U1.41 on the codec side of R44. C9 pin 1 faces ADC_FILTP. Keep this loop short at layout.
+- **Unused amplifiers.** B uses pins 6–7, C uses 9–8 and D uses 13–14 as independent feedback pairs. Pins 5, 10 and 12 connect to GND. This assumes split supplies with 0 V inside the OPA1654 input common-mode and output swing ranges. Recheck if the rails change. Remove both the local feedback and the ground connection before assigning a section to an effect. See [S10 and S26](SOURCES.md).
+- **Host interface.** The bench setup uses the MCLK-reference, codec-secondary option in plan §9. The fixture provides synchronous MCLK, BCLK and FSYNC from one source. TP2–TP5 are on the host side of R40–R43 (33 Ω). TP6–TP9 carry reset, I²C and ground. Match CODEC_IO, check bus loading and validate sequencing before use. Source selection, BCLK-only strapping and the Orange Pi header remain open. Do not tie two codec DOUT pins together in ordinary I²S mode.
+- **Analog interface.** TP12/13 and TP16/17 are after the 100 Ω output resistors. TP18–TP21 provide ground near the four pairs on the drawing. Plan pad placement on the signal routes, with short returns. DAC B remains available for measurement. Neither lane has a loopback or a connected effect stage.
+- **Population.** C6 is optional. R35 (4.7 kΩ, 0x31) and R36 (0 Ω, 0x30) are mutually exclusive. The shared schematic marks all three DNP. Fit exactly one address option per board and use distinct addresses on a shared bus. J1–J5 are in the BOM. TP1–TP21 are on-board pads excluded from the BOM and placement list.
+
+## Circuit review
+
+The [XML netlist](output/CS4282P_CORE_CAPTURE.net.xml) has 121 board references including 21 test points, 74 named nets, 290 connected pins and 9 no-connect pins. The schematic has 142 symbol units including five power flags. The original 110 units retain their identifiers. Resolving the fitted link to ground and comparing only the original 253 connected pins reproduces the original 70 nets and pin types.
+
+| Unit | Checked path |
 |---|---|
-| U1, units A–E | CS4282P: power/references, control/ASP, ADC pins, DAC pins, NC pins |
-| U2A / U2B / U2C / U2D | ADC A P / A N / B P / B N drivers |
-| U3A / U3B / U3C / U3D | DAC A IV_P / IV_N / B IV_P / IV_N |
-| U4A | Independent ADC bias follower; feedback before the 100-ohm resistor |
-| U4B–D | RESERVED/TBD for later Lane A/B integration; all nine amplifier pins remain unconnected |
-| U2E / U3E / U4E | Shared package supply pins on abstract BUF_VP / BUF_VN |
-| C6 | Optional CODEC_IO 1u capacitor, native DNP; 100n baseline fitted |
-| R35 / R36 | CONFIG5 4.7k/0x31 and 0-ohm/0x30 options; both native DNP pending selection. Fit exactly one before operation |
+| U1A–E | Pins 6 and 7 share CORE_1V2. C15 returns to VDD_A2. The pin 41 return runs through R44. |
+| U2A–D | ADC A and B drivers. The 300 Ω feedback senses after 10 Ω, the 680 pF path before it. Both 15 nF differential capacitors and the final 1 Ω legs remain on each lane. |
+| U3A–D | DAC A and B I/V stages. Feedback is 300 Ω in parallel with 2.4 nF. Each 100 pF capacitor bridges a raw DAC pair. |
+| U4A | The independent ADC bias buffer senses before R4. ADC_BIAS_EXT remains separate from both raw VMID references. |
+| U2E, U3E, U4E | Shared rails supplied through J3 and J4. Final voltages, regulator headroom and current budget remain open. |
 
-OPA1654 is the electrical device. OPA1654AIDR is recorded as the intended MPN, with no footprint inferred. DAC_B_SEND_P/N remain reserved conditioned interfaces.
+The verifier checks 63 pins across the [CS4282P](symbols/CS4282P.kicad_sym) and [OPA1654](symbols/OPA1654.kicad_sym) libraries and the sheet cache. U1 uses pins 1–48 plus PAD. Paddle mapping awaits package review. The [OPA1654 mapping](symbols/OPA1654_pin_mapping.json) follows the S10 package diagram on p. 4 for pin 10 (+IN C). The pin-functions table labels it +IN D but describes channel C. Pin 12 is +IN D. OPA1654AIDR remains the intended MPN.
 
-## Custom-symbol provenance
-
-- [CS4282P local symbol](symbols/CS4282P.kicad_sym) and [one-to-one pin mapping](symbols/CS4282P_pin_mapping.json): production pins 1–48 plus manufacturer identifier PAD. PAD-to-footprint-pad mapping remains deferred.
-- [OPA1654 local symbol](symbols/OPA1654.kicad_sym) and [one-to-one pin mapping](symbols/OPA1654_pin_mapping.json): 14 pins across four amplifier units and a power unit. The schematic shows polarity marks. The full pin names remain in the library and schematic cache.
-
-S10 SBOS477B p.4’s package diagram identifies pin 10 as +IN C. Its pin-functions table mistakenly labels that row +IN D while describing channel C; pin 12 is +IN D. Capture follows the package diagram and retains this source discrepancy in provenance. No amplifier units were swapped.
-
-## Connectivity and source checks
-
-`sch_get_symbols` reports 110 symbol units. Both the MCP connectivity graph and native KiCad XML netlist match all 70 planned nets and 253 connected pin endpoints exactly. The native audit also verifies all 18 unused pins, all 63 custom-library pin names/functions/types/unit mappings in both library files and embedded schematic cache, all 20 custom-symbol unit instances, every component value/library identity, empty footprints, nine no-connect markers and the three DNP references.
-
-Critical checks pass: LDO_D_FILT pin 6 directly shares CORE_1V2 with VDD_D pin 7; DAC_FILTP’s capacitor returns to CODEC_3V3/VDD_A2; ADC_FILTN pin 41 directly shares GND; ADC_BIAS_EXT stays independent of both raw VMID references; the ADC 300-ohm feedback senses after 10 ohms while 680p feedback senses before it; both ADC 15n differential capacitors and final 1-ohm legs are present; DAC feedback is 300 ohms in parallel with 2.4n, and 100p connects only across each raw DAC pair.
-
-The narrowed capture leaves MCLK directly on HOST_MCLK as an abstract source interface. Source-selection/isolation, the alternative ground strap and test access are deferred. Four documented ASP series positions carry the 33-ohm starting value. Upstream supply measurement and ADC_FILTN characterization links are deferred.
-
-The earlier primary-source review and 14-file SHA-256 manifest check remain recorded in [CS4282P_CAPTURE_BLOCKERS.md](CS4282P_CAPTURE_BLOCKERS.md). No new electrical values, rail voltages, footprints or effect-interface conversion were selected. Effective-capacitance requirements and source citations are retained in component properties; exact capacitor MPN/derating verification remains a later implementation check.
-
-## ERC baseline — 21 errors, 9 warnings
-
-KiCad 10.0.8 with `--severity-all` reproduces the original 10.0.6 findings by severity, rule and affected object UUID. No ERC exclusions, power flags or severity changes were added.
-
-| Severity | ERC type | Count |
-|---|---|---:|
-| Error | pin_not_driven | 7 |
-| Error | power_pin_not_driven | 5 |
-| Error | pin_not_connected | 9 |
-| Warning | isolated_pin_label | 9 |
-
-The undriven MCLK and abstract-rail errors remain for later source integration. The nine unconnected pins and six undriven inputs of U4B–D remain explicitly reserved under the user’s instructions. Isolated-label warnings correspond to four return ports and five abstract host clock/data ports.
-
-The table groups all findings by affected pin or interface.
-
-| ID | Severity | Type | Reported item |
-|---|---|---|---|
-| E1 | error | pin_not_driven | Symbol U1 Pin 8 [MCLK, Input, Line] |
-| E2 | error | power_pin_not_driven | Symbol U1 Pin 2 [VDD_A1, Power input, Line] |
-| E3 | error | power_pin_not_driven | Symbol U1 Pin 11 [VDD_IO, Power input, Line] |
-| E4 | error | power_pin_not_driven | Symbol U1 Pin 3 [GND_A, Power input, Line] |
-| E5 | error | power_pin_not_driven | Symbol U2 Pin 4 [V+, Power input, Line] |
-| E6 | error | power_pin_not_driven | Symbol U2 Pin 11 [V–, Power input, Line] |
-| E7 | error | pin_not_connected | Symbol U4 Pin 5 [+IN_B, Input, Line] |
-| E8 | error | pin_not_driven | Symbol U4 Pin 5 [+IN_B, Input, Line] |
-| E9 | error | pin_not_connected | Symbol U4 Pin 6 [–IN_B, Input, Line] |
-| E10 | error | pin_not_driven | Symbol U4 Pin 6 [–IN_B, Input, Line] |
-| E11 | error | pin_not_connected | Symbol U4 Pin 7 [OUT_B, Output, Line] |
-| E12 | error | pin_not_connected | Symbol U4 Pin 10 [+IN_C, Input, Line] |
-| E13 | error | pin_not_driven | Symbol U4 Pin 10 [+IN_C, Input, Line] |
-| E14 | error | pin_not_connected | Symbol U4 Pin 9 [–IN_C, Input, Line] |
-| E15 | error | pin_not_driven | Symbol U4 Pin 9 [–IN_C, Input, Line] |
-| E16 | error | pin_not_connected | Symbol U4 Pin 8 [OUT_C, Output, Line] |
-| E17 | error | pin_not_connected | Symbol U4 Pin 12 [+IN_D, Input, Line] |
-| E18 | error | pin_not_driven | Symbol U4 Pin 12 [+IN_D, Input, Line] |
-| E19 | error | pin_not_connected | Symbol U4 Pin 13 [–IN_D, Input, Line] |
-| E20 | error | pin_not_driven | Symbol U4 Pin 13 [–IN_D, Input, Line] |
-| E21 | error | pin_not_connected | Symbol U4 Pin 14 [OUT_D, Output, Line] |
-| W1 | warning | isolated_pin_label | Global Label 'FX_A_RETURN_N' |
-| W2 | warning | isolated_pin_label | Global Label 'FX_A_RETURN_P' |
-| W3 | warning | isolated_pin_label | Global Label 'HOST_MCLK' |
-| W4 | warning | isolated_pin_label | Global Label 'HOST_BCLK' |
-| W5 | warning | isolated_pin_label | Global Label 'HOST_FSYNC' |
-| W6 | warning | isolated_pin_label | Global Label 'HOST_AUDIO_TX' |
-| W7 | warning | isolated_pin_label | Global Label 'HOST_AUDIO_RX' |
-| W8 | warning | isolated_pin_label | Global Label 'FX_B_RETURN_N' |
-| W9 | warning | isolated_pin_label | Global Label 'FX_B_RETURN_P' |
-
-The existing project settings disable these four ERC checks; they were left unchanged and are disclosed here. The counts above cover enabled checks at all reported severities:
-
-- `single_global_label`: Global label only appears once in the schematic.
-- `four_way_junction`: Four connection points are joined together.
-- `simulation_model_issue`: SPICE model issue.
-- `footprint_filter`: Assigned footprint doesn't match footprint filters.
-
-## Remaining review holds and tool limitations
-
-- Select CODEC_IO and the BUF_VP/BUF_VN voltages/sources; verify headroom and power budget. These remain named abstract rails.
-- Resolve host synchronous-clock source, host IO compatibility and actual effect return/send levels/formats. All host-facing clock, data and control connections remain named abstract nets; Orange Pi Zero 3W header pins are unassigned.
-- Select exactly one CONFIG5 address population and validate I2C pull-ups against total bus loading.
-- Integrate or define termination for U4B–D in the later Lane A/B pass.
-- Footprints, capacitor MPN/effective values, package/paddle verification, measurements, loopback and PCB work remain deferred.
-
-No unresolved electrical ambiguity was introduced to complete this schematic-core pass. ERC remains non-clean because the deferred interfaces and reserved units are intentionally incomplete.
+The original source review and 14-file manifest check are recorded in [CS4282P_CAPTURE_BLOCKERS.md](CS4282P_CAPTURE_BLOCKERS.md). Remaining work includes the host mapping, power budget, exact capacitors and derating, control and effect stages, internal measurement points, signal ranges and board-level testing.
 
 ## Reproducing the review
 
-Run `python3 tools/verify_core.py --export-dir build` from the repository root. Compare the new review files with the tracked baseline before accepting intentional circuit changes. For multi-unit components the XML can show a single unit’s Role or Source as the package field. The verifier reads those properties from every placed unit in the schematic.
+Run `python3 tools/verify_core.py --export-dir build` and `python3 -m unittest discover -s tests -v`. The [verifier](tools/verify_core.py) applies the explicit changes in `bench_spec()` to the [original capture specification](output/CS4282P_CORE_CAPTURE_SPEC.json). Coordinates in that file document the initial placement. The verifier reads each placed unit’s fields directly because the XML can show a single unit’s role for an entire package.
 
-## Review artifacts
+The live netlist must match the expected pins on every scoped net, including the isolated U4 feedback pairs, the R44 return and each test contact. The live ERC must include all severities and contain zero findings. Saved XML and ERC files never define the pass condition.
 
-- [Native schematic](OrangePi_Zero3W_Analog_FX_RevA.kicad_sch)
-- [PDF review](output/CS4282P_CORE_REVIEW.pdf)
-- [All ERC findings](output/CS4282P_CORE_ERC.json)
-- [Connectivity / value / pin-mapping audit](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json)
-- [Capture specification](output/CS4282P_CORE_CAPTURE_SPEC.json) — electrical reference. Placement coordinates belong to the first capture.
+The SVG check measured 581 distinct stroke-text boxes and 423 orthogonal wire segments and found zero text-to-text or text-to-wire overlaps. It uses a 0.19 mm margin and excludes the drawing frame. It does not check every symbol outline. The PDF was also inspected visually.
 
 ## Historical MCP reports from the A0 sheet
 

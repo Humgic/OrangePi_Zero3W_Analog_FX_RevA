@@ -14,25 +14,41 @@ from tools import verify_core as core
 
 
 class CoreChecks(unittest.TestCase):
-    def test_erc_identity_matters_even_when_counts_match(self):
+    def test_no_error_warning_or_exclusion_is_accepted(self):
         report = core.read_json(core.BASELINE / (core.PREFIX + "ERC.json"))
-        changed = json.loads(json.dumps(report))
-        item = changed["sheets"][0]["violations"][0]["items"][0]
-        item["pos"]["x"] += 2.54
+        for severity in ("error", "warning", "exclusion"):
+            with self.subTest(severity=severity):
+                report["sheets"][0]["violations"] = [{
+                    "severity": severity, "type": "pin_not_driven", "items": [{"uuid": "test-pin"}],
+                }]
+                failures = []
+                stats = core.check_erc(report, failures)
+                self.assertEqual(stats["counts"][severity], 1)
+                self.assertEqual([f["check"] for f in failures], ["ERC findings"])
+
+    def test_zero_findings_cannot_mask_disabled_checks(self):
+        report = core.read_json(core.BASELINE / (core.PREFIX + "ERC.json"))
+        report["included_severities"].remove("warning")
+        report["ignored_checks"].append({"key": "pin_not_driven"})
         failures = []
-        core.check_erc(changed, report, failures)
-        self.assertEqual(failures, [])
-        item["uuid"] = "different-pin"
-        core.check_erc(changed, report, failures)
-        self.assertEqual(failures[0]["check"], "ERC findings")
+        core.check_erc(report, failures)
+        self.assertEqual([f["check"] for f in failures], ["ERC severities", "ignored ERC rules"])
+
+    def test_ground_link_must_be_populated_and_flags_present(self):
+        doc = core.parse_sexpr(core.SHEET)
+        symbols = {core.children(s, "property")[0][2]: s for s in core.children(doc, "symbol")}
+        core.one(symbols["R44"], "dnp")[1] = "yes"
+        doc.remove(symbols["#FLG001"])
+        failures = []
+        core.check_symbols(doc, core.bench_spec(), failures)
+        self.assertEqual({f["check"] for f in failures}, {"DNP", "power flags"})
 
     def test_duplicate_nc_markers_fail_even_with_nine_markers(self):
         doc = core.parse_sexpr(core.SHEET)
         markers = core.children(doc, "no_connect")
         core.one(markers[0], "at")[:] = core.one(markers[1], "at")
         failures = []
-        spec = core.read_json(core.BASELINE / (core.PREFIX + "CAPTURE_SPEC.json"))
-        core.check_symbols(doc, spec, failures)
+        core.check_symbols(doc, core.bench_spec(), failures)
         self.assertEqual([f["check"] for f in failures], ["miscounted or coincident NC markers"])
 
     def test_text_collision_and_wire_through_label(self):
@@ -52,7 +68,7 @@ class CoreChecks(unittest.TestCase):
             capture_output=True, text=True,
         )
         self.assertEqual(result.returncode, 2)
-        self.assertIn("reviewed ERC baseline", result.stderr)
+        self.assertIn("reviewed capture specification", result.stderr)
 
 
 @unittest.skipUnless(os.getenv("KICAD_CLI") or shutil.which("kicad-cli"), "requires KiCad 10")
@@ -75,9 +91,36 @@ class NativeExport(unittest.TestCase):
         self.assertEqual(result.returncode, code, result.stderr or result.stdout)
         return json.loads(result.stdout)
 
-    def test_saved_sheet_passes_without_an_archived_netlist(self):
-        (self.root / "output" / (core.PREFIX + "CAPTURE.net.xml")).unlink()
-        self.assertEqual(self.run_check(0)["status"], "PASS")
+    def test_saved_sheet_passes_without_archived_netlist_or_erc(self):
+        for suffix in ("CAPTURE.net.xml", "ERC.json", "ERC_SUMMARY.json"):
+            (self.root / "output" / (core.PREFIX + suffix)).unlink()
+        audit = self.run_check(0)
+        self.assertEqual(audit["status"], "PASS")
+        self.assertEqual(audit["erc"]["counts"], {"error": 0, "warning": 0, "exclusion": 0})
+
+    def test_shorting_two_idle_amplifiers_fails_netlist_and_erc(self):
+        text = self.sheet.read_text(encoding="utf-8")
+        self.sheet.write_text(text.replace('"U4B_FB"', '"U4C_FB"'), encoding="utf-8")
+        audit = self.run_check(1)
+        checks = {f["check"] for f in audit["failures"]}
+        self.assertTrue({"/U4B_FB", "/U4C_FB", "ERC findings"} <= checks)
+        self.assertGreater(audit["erc"]["counts"]["error"], 0)
+
+    def test_crossed_return_contacts_fail_even_with_clean_erc(self):
+        text = self.sheet.read_text(encoding="utf-8")
+        text = text.replace('"FX_A_RETURN_N"', '"swap"').replace('"FX_A_RETURN_P"', '"FX_A_RETURN_N"')
+        self.sheet.write_text(text.replace('"swap"', '"FX_A_RETURN_P"'), encoding="utf-8")
+        audit = self.run_check(1)
+        self.assertEqual(audit["erc"]["total"], 0)
+        failures = {f["check"]: f for f in audit["failures"]}
+        self.assertIn("TP10.1", failures["FX_A_RETURN_N"]["missing"])
+        self.assertIn("TP11.1", failures["FX_A_RETURN_N"]["unexpected"])
+
+    def test_r44_bypass_breaks_the_reference_return(self):
+        text = self.sheet.read_text(encoding="utf-8")
+        self.sheet.write_text(text.replace('(label "ADC_FILTN"', '(label "GND"'), encoding="utf-8")
+        checks = {f["check"] for f in self.run_check(1)["failures"]}
+        self.assertTrue({"/ADC_FILTN", "/GND"} <= checks)
 
     def test_stale_xml_cannot_hide_a_wrong_value_or_swapped_labels(self):
         text = self.sheet.read_text(encoding="utf-8")

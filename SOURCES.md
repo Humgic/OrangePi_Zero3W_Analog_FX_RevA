@@ -44,6 +44,15 @@ S14–S17 记录的是前一候选 Radxa Cubie A7S，仅保留作历史来源，
 | S24 | JLCPCB SSI2140 catalog listing | [零件条目](https://jlcpcb.com/partdetail/SoundSemiconductor-SSI2140/C9900160731) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 搜索结果显示 SSOP-20、Extended；库存未确认 |
 | S25 | JLCPCB MCP4728-E/UN catalog listing | [零件条目](https://jlcpcb.com/partdetail/C108207) | 本地 `JLCPCB_RULES_SNAPSHOT.md` | 搜索结果显示 MSOP-10、Extended；库存快照变化，待订单页核实 |
 
+## 台架接线复核（2026-12-13）
+
+| ID | 来源 | 用途 |
+|---|---|---|
+| S26 | TI [How to Properly Configure Unused Operational Amplifiers](https://www.ti.com/lit/ab/sboa204a/sboa204a.pdf)，SBOA204A，第 2 页 · [OPA1654 产品页](https://www.ti.com/product/OPA1654) | U4B–D 在双电源下的空闲接法。输入、输出范围仍按 S10 第 6.6 节核对 |
+| S27 | KiCad 10 [Schematic Editor](https://docs.kicad.org/10.0/en/eeschema/eeschema.html) | `PWR_FLAG` 标明电源由外部接点引入 |
+
+U1 的 41 脚接地和测试夹具的时钟关系分别见 S01 图 2-2 与第 4.4.2 节。R44 采用[实施计划第 4 节](CS4282P_IMPLEMENTATION_PLAN.md)记录的评估板 R274 实装 0 Ω 方案。
+
 ## 背景书目
 
 | ID | 书目 / 官方出版信息 |

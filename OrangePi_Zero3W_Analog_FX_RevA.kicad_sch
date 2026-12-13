@@ -9,12 +9,275 @@
 		(date "2026-12-13")
 		(rev "A")
 		(company "Orange Pi Zero 3W   /   Analog FX")
-		(comment 1 "Review only. Host pinout, rails and footprints pending.")
+		(comment 1 "Bench core only. External supplies and synchronous clocks required.")
 		(comment 2 "CONFIG5    Fit R35 or R36 before use. Both DNP in this capture.")
-		(comment 3 "U4B to U4D reserved. Resolve unused inputs before assembly.")
+		(comment 3 "U4B-D are idle followers on split supplies. No host pinout assigned.")
 		(comment 4 "One mono board per side. A and B are independent inserts.")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x01_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Pin"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -2060,6 +2323,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "C15 returns to VDD_A2."
 		(exclude_from_sim no)
@@ -2136,7 +2514,7 @@
 		)
 		(uuid "1628ee6d-a4cf-59c1-af05-0edc1b2e8b66")
 	)
-	(text "ADC_VMID_RAW and ADC_BIAS_EXT are separate nets."
+	(text "C9 to C11 return to pin 41. Keep R44 fitted during operation."
 		(exclude_from_sim no)
 		(at 19.05 370.84 0)
 		(effects
@@ -2210,7 +2588,7 @@
 		)
 		(uuid "53974594-48fe-52b3-8f52-b8727c396447")
 	)
-	(text "REV A     /     SCHEMATIC REVIEW ONLY"
+	(text "REV A     /     EXTERNALLY POWERED BENCH CORE"
 		(exclude_from_sim no)
 		(at 576.58 22.225 0)
 		(effects
@@ -2223,7 +2601,7 @@
 		)
 		(uuid "5456edcd-3be7-5840-ac1d-cc94af692a3c")
 	)
-	(text "CS4282P"
+	(text "External supplies at J1 to J5"
 		(exclude_from_sim no)
 		(at 213.36 230.759 0)
 		(effects
@@ -2298,7 +2676,7 @@
 		)
 		(uuid "69dc70f6-8ba9-5e4d-96fd-6466fe1ea82c")
 	)
-	(text "Voltages and sources open"
+	(text "External split supply"
 		(exclude_from_sim no)
 		(at 575.31 291.719 0)
 		(effects
@@ -2310,7 +2688,7 @@
 		)
 		(uuid "6b7f1daf-b442-5d55-97df-240f86e9cb5d")
 	)
-	(text "Host pinout, logic levels and clock sources pending."
+	(text "Bench fixture supplies synchronous MCLK, BCLK and FSYNC. Host pinout pending."
 		(exclude_from_sim no)
 		(at 223.52 241.3 0)
 		(effects
@@ -2359,7 +2737,7 @@
 		)
 		(uuid "7970558c-e7c4-5542-9810-a04ce9c67b8c")
 	)
-	(text "U4B to U4D   /   Reserved"
+	(text "U4B to U4D   /   Idle followers"
 		(exclude_from_sim no)
 		(at 223.52 364.109 0)
 		(effects
@@ -2372,7 +2750,7 @@
 		)
 		(uuid "7e22de0b-cb34-5839-8d84-f2b56351dabb")
 	)
-	(text "All nine pins open"
+	(text "Split supplies only"
 		(exclude_from_sim no)
 		(at 402.59 364.109 0)
 		(effects
@@ -2433,7 +2811,7 @@
 		)
 		(uuid "a9c41f1b-31e8-559b-8f03-026ca1f4f967")
 	)
-	(text "Pin 41 returns to GND."
+	(text "Fit R44 (0R) from pin 41 to GND."
 		(exclude_from_sim no)
 		(at 151.13 299.72 0)
 		(effects
@@ -2577,7 +2955,7 @@
 		)
 		(uuid "ecd4d487-084c-57d3-86e9-738ee8336342")
 	)
-	(text "Allocate these units to the effect stages or define termination before assembly."
+	(text "Keep 0 V within the input and output ranges. Remove each local feedback link before reuse."
 		(exclude_from_sim no)
 		(at 223.52 397.51 0)
 		(effects
@@ -2692,10 +3070,28 @@
 		(uuid "26318e86-7830-5f63-9967-110d2b95590f")
 	)
 	(junction
+		(at 52.07 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a089309-9c92-5f5e-bef3-d6fd5e3ce940")
+	)
+	(junction
+		(at 248.92 275.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "304f216e-5156-5d76-9502-dc1a66a084be")
+	)
+	(junction
 		(at 121.92 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3085b8a4-b78f-54f4-b2e1-bb20f67307bf")
+	)
+	(junction
+		(at 248.92 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "309aade2-b20f-5f6f-9db1-bed9dcb41288")
 	)
 	(junction
 		(at 101.6 318.77)
@@ -2728,6 +3124,12 @@
 		(uuid "3877df0e-acde-5d2c-b7c1-3fa43f36620a")
 	)
 	(junction
+		(at 248.92 295.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c35820c-6f24-5041-ae29-6eb7c8ccebda")
+	)
+	(junction
 		(at 407.67 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2738,6 +3140,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4060a447-f8af-5ae9-86ac-cdc6a8416b9a")
+	)
+	(junction
+		(at 266.7 326.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4204e507-a6d4-5061-a4a7-ab1a975ba572")
 	)
 	(junction
 		(at 407.67 95.25)
@@ -2780,6 +3188,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4b056b2f-3a12-5e16-b5a9-8fb9c4dec588")
+	)
+	(junction
+		(at 52.07 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4b5a7e91-18c0-5e95-b2f3-6e0d2ef6e740")
 	)
 	(junction
 		(at 541.02 257.81)
@@ -2878,6 +3292,12 @@
 		(uuid "669a6fc8-266b-5532-b899-9ee54c97c3a1")
 	)
 	(junction
+		(at 533.4 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6815328b-a597-57cf-acd6-fa26c087744a")
+	)
+	(junction
 		(at 407.67 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2926,6 +3346,12 @@
 		(uuid "7bbe06c5-c153-53b0-b597-7af5ff3e769e")
 	)
 	(junction
+		(at 77.47 361.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7dcff738-92dc-506c-9679-9d928e6511d3")
+	)
+	(junction
 		(at 480.06 306.07)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2960,6 +3386,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "885dc139-91fc-5342-bc14-cdb96f5fb258")
+	)
+	(junction
+		(at 248.92 285.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c3825b0-03c6-5be1-b12c-49cc9dec7a76")
 	)
 	(junction
 		(at 407.67 59.69)
@@ -2998,6 +3430,12 @@
 		(uuid "9ff1d803-e70b-55e3-8dd6-e6309d7e75f5")
 	)
 	(junction
+		(at 262.89 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a87cab9f-9584-56cb-b755-34a682c28a68")
+	)
+	(junction
 		(at 121.92 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3014,6 +3452,42 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aa79acd4-598b-5069-9614-0a874a0f4307")
+	)
+	(junction
+		(at 533.4 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa9c50bb-c2c0-54bc-809f-da587a7951f4")
+	)
+	(junction
+		(at 69.85 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae78e96b-5e0e-5455-9dba-a36856e05d02")
+	)
+	(junction
+		(at 52.07 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b13553d3-f868-51e8-8c20-34aa38c24de2")
+	)
+	(junction
+		(at 361.95 265.43)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5562431-0f44-5118-b78c-7dd209981afa")
+	)
+	(junction
+		(at 533.4 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b6ad5ee2-6cd4-537f-b10b-361013bbb2af")
+	)
+	(junction
+		(at 52.07 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba1de06b-0a52-5a55-b147-42ef34995870")
 	)
 	(junction
 		(at 59.69 288.29)
@@ -3038,6 +3512,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bfaf386b-b3cf-56be-8479-d7b930c00299")
+	)
+	(junction
+		(at 361.95 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bffd9f10-a104-5079-bacb-1175c5919b7e")
 	)
 	(junction
 		(at 407.67 198.12)
@@ -3068,6 +3548,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ca83e647-e213-5bed-9a93-b2cf8712c333")
+	)
+	(junction
+		(at 121.92 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "caaeb6da-b99a-50f3-b7bf-75faf7dd8a72")
 	)
 	(junction
 		(at 497.84 306.07)
@@ -3130,6 +3616,12 @@
 		(uuid "e58c50ac-1f08-543f-b828-3a1f0b6198c4")
 	)
 	(junction
+		(at 33.02 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f01b1b5b-7b3c-5708-ba03-f5eb3dd3243c")
+	)
+	(junction
 		(at 476.25 165.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3160,6 +3652,18 @@
 		(uuid "fbe000b4-331e-5d48-bb7d-ddf8faaad87a")
 	)
 	(junction
+		(at 158.75 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fc2835eb-7a33-56e6-b90f-46ffa1f3c3a3")
+	)
+	(junction
+		(at 533.4 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fe52dd7b-d4ce-5647-a15f-59a781c7dcfe")
+	)
+	(junction
 		(at 121.92 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3170,6 +3674,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ff488977-006f-5e40-9e8d-2e16cbf78485")
+	)
+	(junction
+		(at 195.58 245.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff90c1c3-3c84-5b97-8ac7-18dcac437d36")
 	)
 	(no_connect
 		(at 309.88 196.85)
@@ -3330,6 +3840,26 @@
 	)
 	(wire
 		(pts
+			(xy 538.48 90.17) (xy 543.56 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e83bcf-7985-5c38-a304-52f03797ef87")
+	)
+	(wire
+		(pts
+			(xy 115.57 245.11) (xy 121.92 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07273e04-3880-50f3-991f-561f97e47c94")
+	)
+	(wire
+		(pts
 			(xy 143.51 187.96) (xy 165.1 187.96)
 		)
 		(stroke
@@ -3420,6 +3950,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 384.81) (xy 299.72 384.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba9b3e2-405e-556d-b3e1-a15fb6a831ca")
+	)
+	(wire
+		(pts
 			(xy 497.84 306.07) (xy 520.7 306.07)
 		)
 		(stroke
@@ -3488,6 +4028,16 @@
 			(color 26 47 72 1)
 		)
 		(uuid "0f23def2-ad6a-5765-a683-11eda1410bf4")
+	)
+	(wire
+		(pts
+			(xy 323.85 372.11) (xy 323.85 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f35ae40-c45e-588d-a860-6fc985852633")
 	)
 	(wire
 		(pts
@@ -3601,7 +4151,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 285.75) (xy 251.46 285.75)
+			(xy 247.65 285.75) (xy 248.92 285.75)
 		)
 		(stroke
 			(width 0)
@@ -3618,6 +4168,16 @@
 			(type default)
 		)
 		(uuid "184755ab-9728-56ff-a5dd-55ee518be8cb")
+	)
+	(wire
+		(pts
+			(xy 52.07 105.41) (xy 57.15 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18d7bec1-9870-57b2-90e6-d0765ecdfbad")
 	)
 	(wire
 		(pts
@@ -3681,6 +4241,16 @@
 	)
 	(wire
 		(pts
+			(xy 295.91 372.11) (xy 323.85 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b80b8c6-e5e2-566f-99aa-6e38177431c3")
+	)
+	(wire
+		(pts
 			(xy 364.49 347.98) (xy 364.49 351.79)
 		)
 		(stroke
@@ -3701,7 +4271,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 265.43) (xy 251.46 265.43)
+			(xy 247.65 265.43) (xy 248.92 265.43)
 		)
 		(stroke
 			(width 0)
@@ -3728,6 +4298,16 @@
 			(type default)
 		)
 		(uuid "200f8ace-dbcb-5f21-99c6-2caa0a3a92be")
+	)
+	(wire
+		(pts
+			(xy 237.49 379.73) (xy 237.49 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "204baaa3-cbde-5aa9-a256-e099bf23dcf6")
 	)
 	(polyline
 		(pts
@@ -3762,6 +4342,26 @@
 	)
 	(wire
 		(pts
+			(xy 538.48 182.88) (xy 543.56 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "237a7ca2-7147-58c3-9d57-a7672beeb871")
+	)
+	(wire
+		(pts
+			(xy 361.95 255.27) (xy 364.49 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23a9b47c-783b-5515-8c5d-231b9f48f453")
+	)
+	(wire
+		(pts
 			(xy 179.07 165.1) (xy 199.39 165.1)
 		)
 		(stroke
@@ -3769,6 +4369,16 @@
 			(type default)
 		)
 		(uuid "23aedfd5-b77f-52e7-8300-7dff8def7478")
+	)
+	(wire
+		(pts
+			(xy 323.85 382.27) (xy 320.04 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23b479c9-058a-5812-ae62-2ba08545e251")
 	)
 	(wire
 		(pts
@@ -3842,6 +4452,16 @@
 	)
 	(wire
 		(pts
+			(xy 382.27 382.27) (xy 378.46 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "293d12dd-cd1b-57b3-9f71-3107e7bc16c2")
+	)
+	(wire
+		(pts
 			(xy 44.45 287.02) (xy 44.45 288.29)
 		)
 		(stroke
@@ -3859,6 +4479,16 @@
 			(type default)
 		)
 		(uuid "2af137ba-ffd4-5428-9814-228352194ec3")
+	)
+	(wire
+		(pts
+			(xy 152.4 245.11) (xy 158.75 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b7f21e2-1b52-56c4-8518-0533b1b86767")
 	)
 	(wire
 		(pts
@@ -3909,6 +4539,16 @@
 			(type default)
 		)
 		(uuid "2ebaf62b-0ef7-520f-b621-c93702667d1f")
+	)
+	(wire
+		(pts
+			(xy 195.58 245.11) (xy 201.93 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eeac1f9-e5ab-5aa6-80bb-1193318a271c")
 	)
 	(wire
 		(pts
@@ -4032,6 +4672,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 361.95) (xy 46.99 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361d527e-440c-5b9d-b119-a340828560e1")
+	)
+	(wire
+		(pts
 			(xy 372.11 275.59) (xy 381 275.59)
 		)
 		(stroke
@@ -4069,6 +4719,16 @@
 			(type default)
 		)
 		(uuid "3816f561-adbe-50db-b66b-dbde0b5d5bc9")
+	)
+	(wire
+		(pts
+			(xy 265.43 372.11) (xy 265.43 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "386c2eb1-c6c1-5342-9b51-cf4813e76917")
 	)
 	(wire
 		(pts
@@ -4122,6 +4782,16 @@
 	)
 	(wire
 		(pts
+			(xy 361.95 265.43) (xy 364.49 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de877a6-d935-5714-a437-fae29ec0649f")
+	)
+	(wire
+		(pts
 			(xy 419.1 167.64) (xy 424.18 167.64)
 		)
 		(stroke
@@ -4132,7 +4802,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 255.27) (xy 278.13 255.27)
+			(xy 247.65 255.27) (xy 262.89 255.27)
 		)
 		(stroke
 			(width 0)
@@ -4189,6 +4859,16 @@
 			(type default)
 		)
 		(uuid "425431ac-b97e-53e1-87d9-02e591eecb03")
+	)
+	(wire
+		(pts
+			(xy 53.34 90.17) (xy 58.42 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4255af72-a5d0-5cae-872e-5369414a3781")
 	)
 	(wire
 		(pts
@@ -4273,13 +4953,23 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 72.39) (xy 542.29 72.39)
+			(xy 520.7 72.39) (xy 533.4 72.39)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "46f0f856-10b2-55f3-8d65-f7f91125aeb2")
+	)
+	(wire
+		(pts
+			(xy 234.95 384.81) (xy 241.3 384.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4766fc6d-2381-5322-8122-4157b66f037f")
 	)
 	(wire
 		(pts
@@ -4433,7 +5123,17 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 265.43) (xy 364.49 265.43)
+			(xy 248.92 295.91) (xy 251.46 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5312d46a-5c0e-5d94-8105-ee9ed32923b1")
+	)
+	(wire
+		(pts
+			(xy 340.36 265.43) (xy 361.95 265.43)
 		)
 		(stroke
 			(width 0)
@@ -4534,7 +5234,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 326.39) (xy 278.13 326.39)
+			(xy 256.54 326.39) (xy 266.7 326.39)
 		)
 		(stroke
 			(width 0)
@@ -4564,7 +5264,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 162.56) (xy 57.15 162.56)
+			(xy 49.53 162.56) (xy 52.07 162.56)
 		)
 		(stroke
 			(width 0)
@@ -4644,6 +5344,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 198.12) (xy 57.15 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "609f50a7-9792-5039-b03d-27036e770cbf")
+	)
+	(wire
+		(pts
 			(xy 538.48 317.5) (xy 538.48 321.31)
 		)
 		(stroke
@@ -4665,7 +5375,7 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 200.66) (xy 542.29 200.66)
+			(xy 520.7 200.66) (xy 533.4 200.66)
 		)
 		(stroke
 			(width 0)
@@ -4723,6 +5433,16 @@
 			(type default)
 		)
 		(uuid "6889805d-4316-503b-98cc-474023728e0b")
+	)
+	(wire
+		(pts
+			(xy 266.7 326.39) (xy 278.13 326.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ab7c36e-1bb2-5748-9c57-1354d4276aa7")
 	)
 	(wire
 		(pts
@@ -4828,7 +5548,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 105.41) (xy 57.15 105.41)
+			(xy 49.53 105.41) (xy 52.07 105.41)
 		)
 		(stroke
 			(width 0)
@@ -4848,6 +5568,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 361.95) (xy 77.47 361.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "719d3dab-8a8a-5d86-82dd-e8be9a83324f")
+	)
+	(wire
+		(pts
 			(xy 513.08 245.11) (xy 513.08 257.81)
 		)
 		(stroke
@@ -4855,6 +5585,16 @@
 			(type default)
 		)
 		(uuid "72dfbc79-75c4-5c95-a8cb-12b72c83b173")
+	)
+	(wire
+		(pts
+			(xy 53.34 182.88) (xy 58.42 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "742247bd-a21f-5dad-b2f0-2119c838bc36")
 	)
 	(wire
 		(pts
@@ -4928,6 +5668,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 285.75) (xy 251.46 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77c72602-3e8c-53a7-a213-91130c6625f3")
+	)
+	(wire
+		(pts
 			(xy 407.67 95.25) (xy 407.67 86.36)
 		)
 		(stroke
@@ -4985,6 +5735,16 @@
 			(type default)
 		)
 		(uuid "7c8020cf-5182-5b65-9e72-470de237708a")
+	)
+	(wire
+		(pts
+			(xy 533.4 72.39) (xy 542.29 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cf9e0ba-16b3-5962-9406-8cf6e1cf982d")
 	)
 	(polyline
 		(pts
@@ -5117,6 +5877,26 @@
 			(type default)
 		)
 		(uuid "845c3931-0bcb-536b-886a-2930952eb600")
+	)
+	(wire
+		(pts
+			(xy 189.23 245.11) (xy 195.58 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84aecd1e-2b08-5c15-9928-2a50bee8642b")
+	)
+	(wire
+		(pts
+			(xy 69.85 245.11) (xy 76.2 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84c67744-929b-5840-903a-a1c8c2fd88e0")
 	)
 	(wire
 		(pts
@@ -5301,6 +6081,16 @@
 	)
 	(wire
 		(pts
+			(xy 26.67 245.11) (xy 33.02 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c35b424-2135-5d1b-bdd6-d1f73520055f")
+	)
+	(wire
+		(pts
 			(xy 123.19 275.59) (xy 123.19 270.51)
 		)
 		(stroke
@@ -5341,13 +6131,23 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 275.59) (xy 251.46 275.59)
+			(xy 247.65 275.59) (xy 248.92 275.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "904637ae-484e-5a60-9f6d-9920c1be647e")
+	)
+	(wire
+		(pts
+			(xy 533.4 200.66) (xy 542.29 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9141e274-a3b8-56a3-9506-b5a3cb794fdb")
 	)
 	(wire
 		(pts
@@ -5431,7 +6231,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 69.85) (xy 57.15 69.85)
+			(xy 49.53 69.85) (xy 52.07 69.85)
 		)
 		(stroke
 			(width 0)
@@ -5531,6 +6331,16 @@
 	)
 	(wire
 		(pts
+			(xy 351.79 384.81) (xy 358.14 384.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c85cb1d-de86-597c-ae43-d02e9c56d451")
+	)
+	(wire
+		(pts
 			(xy 88.9 314.96) (xy 88.9 318.77)
 		)
 		(stroke
@@ -5611,6 +6421,16 @@
 	)
 	(wire
 		(pts
+			(xy 382.27 372.11) (xy 382.27 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fd6d267-98b5-5616-8048-e636ad8de726")
+	)
+	(wire
+		(pts
 			(xy 476.25 107.95) (xy 496.57 107.95)
 		)
 		(stroke
@@ -5661,6 +6481,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 379.73) (xy 354.33 379.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1743016-b014-53c2-807b-8182b731e7a6")
+	)
+	(wire
+		(pts
 			(xy 431.8 306.07) (xy 439.42 306.07)
 		)
 		(stroke
@@ -5701,6 +6531,16 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 275.59) (xy 251.46 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3e867dd-9a4d-5e70-ba41-7c0e581e12b8")
+	)
+	(wire
+		(pts
 			(xy 121.92 162.56) (xy 121.92 152.4)
 		)
 		(stroke
@@ -5721,7 +6561,7 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 165.1) (xy 542.29 165.1)
+			(xy 520.7 165.1) (xy 533.4 165.1)
 		)
 		(stroke
 			(width 0)
@@ -5871,6 +6711,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 255.27) (xy 278.13 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae0f2f8d-cbdc-5f34-be7e-4973418e1471")
+	)
+	(wire
+		(pts
 			(xy 340.36 251.46) (xy 344.17 251.46)
 		)
 		(stroke
@@ -5941,6 +6791,26 @@
 	)
 	(wire
 		(pts
+			(xy 354.33 372.11) (xy 382.27 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3ccb819-d711-5bcc-8233-aa4f4adcdb09")
+	)
+	(wire
+		(pts
+			(xy 533.4 107.95) (xy 542.29 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4ac9f71-fe0c-5c42-a068-8589874f4ee3")
+	)
+	(wire
+		(pts
 			(xy 165.1 187.96) (xy 165.1 200.66)
 		)
 		(stroke
@@ -5971,16 +6841,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 361.95) (xy 127 361.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b6aee4f1-872c-5130-990a-8a7a8457660d")
-	)
-	(wire
-		(pts
 			(xy 480.06 306.07) (xy 497.84 306.07)
 		)
 		(stroke
@@ -6001,6 +6861,26 @@
 	)
 	(wire
 		(pts
+			(xy 248.92 265.43) (xy 251.46 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a04bde-ca4f-58f0-a619-422c996e98bc")
+	)
+	(wire
+		(pts
+			(xy 533.4 165.1) (xy 542.29 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9a358e9-45b3-5da0-8349-a812f6380c52")
+	)
+	(wire
+		(pts
 			(xy 44.45 288.29) (xy 59.69 288.29)
 		)
 		(stroke
@@ -6011,6 +6891,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 382.27) (xy 261.62 382.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baf11087-22c4-5bb7-a3b3-4e58296d1159")
+	)
+	(wire
+		(pts
 			(xy 95.25 105.41) (xy 121.92 105.41)
 		)
 		(stroke
@@ -6018,6 +6908,16 @@
 			(type default)
 		)
 		(uuid "bbe36f2b-3631-5af2-bc63-9f9e21792052")
+	)
+	(wire
+		(pts
+			(xy 234.95 311.15) (xy 240.03 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bce92fa9-49c9-54bc-9954-1c4604e68379")
 	)
 	(wire
 		(pts
@@ -6058,6 +6958,16 @@
 			(type default)
 		)
 		(uuid "be9d983d-57b8-57ab-a467-fc26cdfd7a7d")
+	)
+	(wire
+		(pts
+			(xy 158.75 245.11) (xy 165.1 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee29f3b-7c0b-5069-9476-a50b426b106a")
 	)
 	(wire
 		(pts
@@ -6211,6 +7121,16 @@
 	)
 	(wire
 		(pts
+			(xy 52.07 69.85) (xy 57.15 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8bfac76-2608-5c5d-88c6-e7a710ae0576")
+	)
+	(wire
+		(pts
 			(xy 381 198.12) (xy 407.67 198.12)
 		)
 		(stroke
@@ -6321,7 +7241,7 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 295.91) (xy 251.46 295.91)
+			(xy 247.65 295.91) (xy 248.92 295.91)
 		)
 		(stroke
 			(width 0)
@@ -6481,6 +7401,16 @@
 	)
 	(wire
 		(pts
+			(xy 299.72 379.73) (xy 295.91 379.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d82d4be3-cafd-5fbe-b0e5-b5df0ca554fa")
+	)
+	(wire
+		(pts
 			(xy 199.39 72.39) (xy 199.39 86.36)
 		)
 		(stroke
@@ -6528,6 +7458,16 @@
 			(type default)
 		)
 		(uuid "da6a1bf5-2389-5d14-99e6-0504d16b9a84")
+	)
+	(wire
+		(pts
+			(xy 354.33 379.73) (xy 354.33 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab2abd1-caf7-512b-b7d1-cb301c9964ab")
 	)
 	(wire
 		(pts
@@ -6611,13 +7551,23 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 255.27) (xy 364.49 255.27)
+			(xy 340.36 255.27) (xy 361.95 255.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "df29541f-7dff-52e0-93f8-f45f1a251044")
+	)
+	(wire
+		(pts
+			(xy 295.91 379.73) (xy 295.91 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df4011be-a9b8-5afa-b84a-238b538e0100")
 	)
 	(wire
 		(pts
@@ -6658,6 +7608,16 @@
 			(type default)
 		)
 		(uuid "e151379b-6e99-5085-bc59-aa12eb0bbacd")
+	)
+	(wire
+		(pts
+			(xy 63.5 245.11) (xy 69.85 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e24d5017-0cee-5781-91a6-3a119d3a6510")
 	)
 	(wire
 		(pts
@@ -6781,7 +7741,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 198.12) (xy 57.15 198.12)
+			(xy 49.53 198.12) (xy 52.07 198.12)
 		)
 		(stroke
 			(width 0)
@@ -6881,13 +7841,23 @@
 	)
 	(wire
 		(pts
-			(xy 520.7 107.95) (xy 542.29 107.95)
+			(xy 520.7 107.95) (xy 533.4 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f149abd7-ac47-504c-b9a1-a0c0b458bca7")
+	)
+	(wire
+		(pts
+			(xy 241.3 379.73) (xy 237.49 379.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f27f338e-ecf8-5480-914c-9b6e9bf55911")
 	)
 	(wire
 		(pts
@@ -6918,6 +7888,16 @@
 			(type default)
 		)
 		(uuid "f4d46831-e79b-51ec-9d5d-794c7b545855")
+	)
+	(wire
+		(pts
+			(xy 237.49 372.11) (xy 265.43 372.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4e91fa1-3ff0-57e4-a80f-77d77cb6a733")
 	)
 	(wire
 		(pts
@@ -7031,6 +8011,36 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 245.11) (xy 128.27 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac27017-9c25-5aea-a4dc-5f4c84f650ca")
+	)
+	(wire
+		(pts
+			(xy 52.07 162.56) (xy 57.15 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb3fda7b-35d5-5dea-9c6b-a9ce5b02b0a3")
+	)
+	(wire
+		(pts
+			(xy 33.02 245.11) (xy 39.37 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb6cd7c8-82d8-5527-9f30-c20409d152d6")
+	)
+	(wire
+		(pts
 			(xy 407.67 143.51) (xy 449.58 143.51)
 		)
 		(stroke
@@ -7089,6 +8099,16 @@
 		)
 		(uuid "072ff9a2-a4a9-4c2e-bca6-ebcb2c68a836")
 	)
+	(label "U4B_FB"
+		(at 246.38 372.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e6ea882-93db-5965-9623-ca67ac3716d5")
+	)
 	(label "DAC_FILTP"
 		(at 180.34 346.71 0)
 		(effects
@@ -7098,6 +8118,36 @@
 			(justify left bottom)
 		)
 		(uuid "10d49c6c-3373-4327-8a26-645b23cad3a3")
+	)
+	(label "GND"
+		(at 293.37 384.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "308c96fd-aa9c-50be-89d5-88ea762421fa")
+	)
+	(label "GND"
+		(at 240.03 311.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3210490e-5027-5c4a-86e6-8208d7e9d907")
+	)
+	(label "GND"
+		(at 58.42 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33c34382-25b8-5476-814f-84f711d8a427")
 	)
 	(label "DAC_FILTP"
 		(at 123.19 297.18 0)
@@ -7190,6 +8240,16 @@
 		(uuid "5e291a61-90b7-47f3-bd5f-d8fb963d5769")
 	)
 	(label "GND"
+		(at 58.42 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63dcdcac-a1fc-50b7-ace6-30f1524fa253")
+	)
+	(label "GND"
 		(at 565.15 321.31 0)
 		(effects
 			(font
@@ -7249,6 +8309,16 @@
 		)
 		(uuid "73533bb4-4f9b-4263-9d31-a6d450039045")
 	)
+	(label "ADC_FILTN"
+		(at 58.42 361.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8241ad3f-7ca3-5e99-a5f1-de9aa4fceeb5")
+	)
 	(label "CORE_1V2"
 		(at 125.73 270.51 0)
 		(effects
@@ -7288,6 +8358,16 @@
 			(justify left bottom)
 		)
 		(uuid "873bb82d-8545-47e6-b5ce-1427676893a7")
+	)
+	(label "U4D_FB"
+		(at 363.22 372.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8917e76a-bb72-5eb0-8765-3493d6c38f12")
 	)
 	(label "GND"
 		(at 544.83 275.59 0)
@@ -7339,6 +8419,16 @@
 		)
 		(uuid "90e30b5a-11b8-4b8e-ad01-676ea1530664")
 	)
+	(label "U4C_FB"
+		(at 304.8 372.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91238501-d6a5-5a76-a885-0cee36890398")
+	)
 	(label "GND"
 		(at 381 326.39 0)
 		(effects
@@ -7358,6 +8448,16 @@
 			(justify left bottom)
 		)
 		(uuid "93f0ca2c-2727-434b-bda1-27db7abd1c50")
+	)
+	(label "GND"
+		(at 234.95 384.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "965df1e8-2064-5fe1-8093-dd3217124d4f")
 	)
 	(label "CODEC_CONFIG2"
 		(at 340.36 306.07 0)
@@ -7539,6 +8639,16 @@
 		)
 		(uuid "af87d93c-2512-4719-b31f-18ef486a773c")
 	)
+	(label "GND"
+		(at 543.56 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b1287664-53ed-506e-bc2d-e224c35fdcea")
+	)
 	(label "ADC_BIAS_EXT"
 		(at 127 167.64 180)
 		(effects
@@ -7630,14 +8740,14 @@
 		(uuid "c2eed6d2-28a7-4d20-aa71-4b5c26398cd3")
 	)
 	(label "GND"
-		(at 127 361.95 0)
+		(at 351.79 384.81 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "c3a8ca09-b18d-4f4b-abc2-720249a56eef")
+		(uuid "c31b930c-1992-5736-8145-42f4f29f845b")
 	)
 	(label "GND"
 		(at 114.3 318.77 0)
@@ -7649,7 +8759,7 @@
 		)
 		(uuid "ca42f6df-e705-48f7-8be2-2a6c3c40ff62")
 	)
-	(label "GND"
+	(label "ADC_FILTN"
 		(at 123.19 287.02 0)
 		(effects
 			(font
@@ -7749,6 +8859,16 @@
 		)
 		(uuid "dfbe5bb8-bd99-4a68-a7e4-b306556df1f5")
 	)
+	(label "GND"
+		(at 201.93 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0bde335-095a-5063-b332-32c284ba9574")
+	)
 	(label "CODEC_CONFIG5"
 		(at 340.36 336.55 0)
 		(effects
@@ -7810,6 +8930,16 @@
 		(uuid "e96daadb-6cf8-447e-8481-0ec115d37890")
 	)
 	(label "GND"
+		(at 543.56 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e977965e-c2be-5cc8-9df2-bd3ac5a93b9c")
+	)
+	(label "GND"
 		(at 68.58 288.29 0)
 		(effects
 			(font
@@ -7848,6 +8978,16 @@
 			(justify right bottom)
 		)
 		(uuid "f1e298fd-aeb6-4689-9ad3-b862e0465fa4")
+	)
+	(label "GND"
+		(at 40.64 361.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f3956c7b-b73e-5af7-9918-1a94e44a7770")
 	)
 	(label "CODEC_CONFIG4"
 		(at 340.36 326.39 0)
@@ -7929,6 +9069,28 @@
 		)
 		(uuid "fe4c4205-6e5a-41f4-9bb0-1c4be76d078a")
 	)
+	(global_label "BUF_VN"
+		(shape bidirectional)
+		(at 165.1 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "26638311-0b6c-5a22-aa85-ffbde06f7130")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 165.1 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "FX_B_RETURN_N"
 		(shape bidirectional)
 		(at 49.53 162.56 180)
@@ -7985,6 +9147,28 @@
 		(uuid "475ca91a-da81-4002-890a-3935592bb2b9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 49.53 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "CODEC_IO"
+		(shape bidirectional)
+		(at 76.2 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54584576-91e9-533e-a19c-7676b87bd9b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8183,6 +9367,28 @@
 		(uuid "9ffaf8e3-5271-4757-89f7-8af91a71489d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 542.29 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "BUF_VP"
+		(shape bidirectional)
+		(at 128.27 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae17e071-dadc-59ac-a2c6-513acfe87309")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.27 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8523,6 +9729,28 @@
 			)
 		)
 	)
+	(global_label "CODEC_3V3"
+		(shape bidirectional)
+		(at 39.37 245.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f02b0fd1-e4c3-5133-bd5b-76da4159b293")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 39.37 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "HOST_FSYNC"
 		(shape bidirectional)
 		(at 247.65 275.59 180)
@@ -8541,6 +9769,106 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 248.92 295.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "00abdfde-b456-529d-bd60-c8304fd9c3af")
+		(property "Reference" "TP5"
+			(at 246.761 292.608 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AUDIO_RX"
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "ASP fixture contact on host side of series resistor"
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 248.92 295.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c927ba59-e4b2-5628-9779-df242e7fa9b7")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP5")
+					(unit 1)
 				)
 			)
 		)
@@ -8640,6 +9968,106 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 52.07 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "03903786-a066-5dc3-b0bb-e39fb84b78be")
+		(property "Reference" "TP14"
+			(at 49.911 159.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RETURN_B_N"
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Differential injection before AC coupling"
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf7cd10b-9d3a-533a-9ba1-a087a68cbeff")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -8942,6 +10370,106 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 262.89 255.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "066b5c24-0892-57d1-bc8b-e26248b1bd2b")
+		(property "Reference" "TP1"
+			(at 265.049 251.968 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MCLK"
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External fixture master clock input"
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 262.89 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "432116fe-c4c2-5287-adbb-7a5871815947")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -9413,6 +10941,105 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 58.42 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "11620c22-d485-528e-8260-63394e4d9a21")
+		(property "Reference" "J2"
+			(at 58.42 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CODEC_IO"
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External bench supply contact for CODEC_IO"
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 58.42 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d0177df-4794-528c-b9e2-17b400015d98")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 453.39 86.36 270)
 		(unit 1)
@@ -9618,6 +11245,182 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 121.92 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1332b3d2-925a-5aa0-a56d-509919541eb0")
+		(property "Reference" "#FLG003"
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 121.92 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13b1ca29-c0d1-5ba8-b5bc-f183ab91e569")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "#FLG003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 184.15 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1531e2d9-534b-5703-85d5-af62de20a975")
+		(property "Reference" "J5"
+			(at 184.15 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External bench supply contact for GND"
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 184.15 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ba4d370-458e-5ca1-bd3c-369348d46297")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -10294,6 +12097,206 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 53.34 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1b2731c0-f4be-5558-8d51-4e70a9755da8")
+		(property "Reference" "TP18"
+			(at 51.181 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Local analog fixture ground"
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 53.34 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5e8f962-4ab6-5d10-89bf-e807dae10851")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 234.95 311.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "1de04d5c-dc0d-5e7d-a853-2246b31f915c")
+		(property "Reference" "TP9"
+			(at 232.791 307.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Digital fixture return"
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 234.95 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f9dbb68-8bbd-51e9-9e44-b44a7ee6b42c")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -11111,6 +13114,306 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 248.92 285.75 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2a8c7733-0f52-56f0-90fc-e518c8224775")
+		(property "Reference" "TP4"
+			(at 246.761 282.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "AUDIO_TX"
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "ASP fixture contact on host side of series resistor"
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 248.92 285.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8253875c-f41d-59a3-810b-5c24b581bfa8")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 538.48 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2db87f98-97e5-5095-8392-15838ea30360")
+		(property "Reference" "TP21"
+			(at 536.321 179.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Local analog fixture ground"
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 538.48 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "67777a06-1a61-5126-b22d-a24842a76347")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 538.48 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "2ee816ab-eee0-57e6-96bb-5a94193bbf5e")
+		(property "Reference" "TP19"
+			(at 536.321 86.868 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Local analog fixture ground"
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 538.48 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a31e6399-46c7-5fac-a182-68c15cc02a0f")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 457.2 313.69 0)
 		(unit 1)
@@ -11213,28 +13516,30 @@
 		)
 	)
 	(symbol
-		(lib_id "Project_OPA1654:OPA1654")
-		(at 251.46 379.73 0)
-		(unit 2)
+		(lib_id "Connector:TestPoint")
+		(at 52.07 198.12 0)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "365366b1-ab9d-424f-8d20-e0eb7eaa3d82")
-		(property "Reference" "U4"
-			(at 254 386.08 0)
+		(uuid "330a937d-70fa-552a-9cb6-251396bef4be")
+		(property "Reference" "TP15"
+			(at 49.911 194.818 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "OPA1654"
-			(at 254 388.62 0)
+		(property "Value" "RETURN_B_P"
+			(at 52.07 198.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11244,7 +13549,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 379.73 0)
+			(at 52.07 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11255,7 +13560,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 379.73 0)
+			(at 52.07 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11266,7 +13571,205 @@
 			)
 		)
 		(property "Description" ""
-			(at 251.46 379.73 0)
+			(at 52.07 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Differential injection before AC coupling"
+			(at 52.07 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 52.07 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98305afe-55ab-5517-a05d-e046018050ff")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 533.4 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "332273ef-3b6e-52f8-a18a-d68b641f00b1")
+		(property "Reference" "TP16"
+			(at 535.559 161.798 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SEND_B_P"
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Conditioned send after 100R output resistor"
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 533.4 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "66272afa-a9da-5e3a-9579-4d472f650d0b")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Project_OPA1654:OPA1654")
+		(at 251.46 382.27 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "365366b1-ab9d-424f-8d20-e0eb7eaa3d82")
+		(property "Reference" "U4"
+			(at 254 388.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "OPA1654"
+			(at 254 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 382.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11276,7 +13779,7 @@
 			)
 		)
 		(property "MPN" "OPA1654AIDR"
-			(at 251.46 379.73 0)
+			(at 251.46 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11286,8 +13789,8 @@
 				)
 			)
 		)
-		(property "Source" "S10 SBOS477B p.4 package pinout"
-			(at 251.46 379.73 0)
+		(property "Source" "TI SBOA204A / SBOS477B sections 6.6 and 7"
+			(at 251.46 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11297,8 +13800,8 @@
 				)
 			)
 		)
-		(property "Role" "RESERVED/TBD for later Lane A / Lane B integration"
-			(at 251.46 379.73 0)
+		(property "Role" "Reserved / idle unity follower on split supplies"
+			(at 251.46 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11309,7 +13812,7 @@
 			)
 		)
 		(property "PinMapping" "symbols/OPA1654_pin_mapping.json"
-			(at 251.46 379.73 0)
+			(at 251.46 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,6 +14027,83 @@
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "U3")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 195.58 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3877c3b5-ef56-5546-a0fb-0ca839b2e642")
+		(property "Reference" "#FLG005"
+			(at 195.58 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 195.58 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 195.58 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 195.58 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22fba0a5-2417-5ba1-a3dc-ff1e223e0c99")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "#FLG005")
+					(unit 1)
 				)
 			)
 		)
@@ -13019,6 +15599,206 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 248.92 275.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "577117f2-b934-591a-a92a-506f4c355a0c")
+		(property "Reference" "TP3"
+			(at 246.761 272.288 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "FSYNC"
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "ASP fixture contact on host side of series resistor"
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 248.92 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6554cd73-ed29-5307-821e-1d2e837815f7")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 533.4 200.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "58a852d8-f3bf-5bb4-93f4-1426df52e1ca")
+		(property "Reference" "TP17"
+			(at 535.559 197.358 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SEND_B_N"
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Conditioned send after 100R output resistor"
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 533.4 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "492440d6-7790-56e9-8445-6424f850f8d3")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 139.7 152.4 270)
 		(unit 1)
@@ -13468,6 +16248,105 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 361.95 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "61d1c5ea-6055-5fd4-ac32-681048341047")
+		(property "Reference" "TP8"
+			(at 361.95 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SDA"
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External I2C open-drain bus"
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 361.95 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d47232f0-1948-5a6a-a11e-4cca571eb3af")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -14046,6 +16925,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 33.02 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a87f4da-f704-5608-8e70-3fe2740be17f")
+		(property "Reference" "#FLG001"
+			(at 33.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 33.02 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8dd3e81-25c0-55f0-8632-2f769c9a129a")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "#FLG001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 520.7 90.17 0)
 		(unit 1)
@@ -14539,6 +17495,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 52.07 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "768b2806-974e-57aa-b246-6a73f17bb4e6")
+		(property "Reference" "TP10"
+			(at 49.911 66.548 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RETURN_A_N"
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Differential injection before AC coupling"
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 52.07 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8c5bb259-2f03-5c62-927d-da53dec8991c")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 383.54 344.17 0)
 		(unit 1)
@@ -14657,6 +17713,83 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 158.75 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "79581e46-1572-53cd-ac36-9b9474a12c16")
+		(property "Reference" "#FLG004"
+			(at 158.75 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 158.75 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.75 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 158.75 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b86cac4-d9f1-5dbb-85dc-25dc9bc83421")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "#FLG004")
 					(unit 1)
 				)
 			)
@@ -15469,6 +18602,205 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 21.59 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8a7b2912-b4b6-504a-a0b9-cfdeb9abd5f0")
+		(property "Reference" "J1"
+			(at 21.59 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CODEC_3V3"
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External bench supply contact for CODEC_3V3"
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 21.59 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "701f86bb-0385-56ef-a4a7-244d6f7ce4f1")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 248.92 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "8b9dc1c0-63fb-5105-b454-64edd047e3a8")
+		(property "Reference" "TP2"
+			(at 246.761 262.128 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BCLK"
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "ASP fixture contact on host side of series resistor"
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 248.92 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c1edaf93-fe9e-5f1a-8e9e-c0654679ab2d")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 255.27 295.91 270)
 		(unit 1)
@@ -15791,6 +19123,106 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 53.34 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "93c3b245-100a-58a8-974a-30f5ad87862a")
+		(property "Reference" "TP20"
+			(at 51.181 179.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Local analog fixture ground"
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 53.34 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ac06875-ee71-5139-b238-01f31f7b16a4")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 228.6 182.88 0)
 		(unit 1)
@@ -16092,7 +19524,7 @@
 				)
 			)
 		)
-		(property "Polarity" "Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND"
+		(property "Polarity" "Pin 1 positive to ADC_FILTP, pin 2 to ADC_FILTN before R44"
 			(at 77.47 354.33 0)
 			(hide yes)
 			(show_name no)
@@ -16954,6 +20386,206 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 533.4 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a64fab8f-0080-58f2-b655-bc6fdae60f98")
+		(property "Reference" "TP12"
+			(at 535.559 69.088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SEND_A_P"
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Conditioned send after 100R output resistor"
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 533.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25ad3fe3-f546-5a46-9fbe-a8a6f47411af")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 533.4 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "a8a05f11-2a8c-5b17-b710-ced375a359c5")
+		(property "Reference" "TP13"
+			(at 535.559 104.648 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SEND_A_N"
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Conditioned send after 100R output resistor"
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 533.4 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30859677-c671-5814-a2de-d9504e5a826c")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -18830,7 +22462,7 @@
 	)
 	(symbol
 		(lib_id "Project_OPA1654:OPA1654")
-		(at 368.3 379.73 0)
+		(at 368.3 382.27 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18840,16 +22472,6 @@
 		(dnp no)
 		(uuid "c1a45425-0e6d-4275-894b-cc243d21cf37")
 		(property "Reference" "U4"
-			(at 370.84 386.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1654"
 			(at 370.84 388.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18859,8 +22481,18 @@
 				)
 			)
 		)
+		(property "Value" "OPA1654"
+			(at 370.84 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
-			(at 368.3 379.73 0)
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18871,7 +22503,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 379.73 0)
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18882,7 +22514,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 368.3 379.73 0)
+			(at 368.3 382.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18892,7 +22524,7 @@
 			)
 		)
 		(property "MPN" "OPA1654AIDR"
-			(at 368.3 379.73 0)
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18902,8 +22534,8 @@
 				)
 			)
 		)
-		(property "Source" "S10 SBOS477B p.4 package pinout"
-			(at 368.3 379.73 0)
+		(property "Source" "TI SBOA204A / SBOS477B sections 6.6 and 7"
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18913,8 +22545,8 @@
 				)
 			)
 		)
-		(property "Role" "RESERVED/TBD for later Lane A / Lane B integration"
-			(at 368.3 379.73 0)
+		(property "Role" "Reserved / idle unity follower on split supplies"
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18925,7 +22557,7 @@
 			)
 		)
 		(property "PinMapping" "symbols/OPA1654_pin_mapping.json"
-			(at 368.3 379.73 0)
+			(at 368.3 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18982,6 +22614,205 @@
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "U4")
 					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 52.07 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c213048c-b7d1-5628-8745-7ab2ddb3ef9d")
+		(property "Reference" "TP11"
+			(at 49.911 102.108 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "RETURN_A_P"
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "Differential injection before AC coupling"
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 52.07 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "491f1cea-67d5-581b-8f74-96938af356b2")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 361.95 255.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c60b1ee3-222b-52f3-bdca-ff0b05147da7")
+		(property "Reference" "TP7"
+			(at 361.95 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SCL"
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External I2C open-drain bus"
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 361.95 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0357dbaf-a226-5efa-b550-bc9df98d4c85")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP7")
+					(unit 1)
 				)
 			)
 		)
@@ -19194,6 +23025,105 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 147.32 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c86cebe1-f350-5433-a298-1ab85790014c")
+		(property "Reference" "J4"
+			(at 147.32 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BUF_VN"
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External bench supply contact for BUF_VN"
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 147.32 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "780f827d-38d1-5be2-947b-0b001dabfbd9")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -19631,6 +23561,83 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 69.85 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4153b5a-ac03-5cbe-811b-84905ad7f5f3")
+		(property "Reference" "#FLG002"
+			(at 69.85 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 69.85 240.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 69.85 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 69.85 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 69.85 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b73c02a-44d5-5d5d-b985-707bc815cd3b")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "#FLG002")
 					(unit 1)
 				)
 			)
@@ -20373,7 +24380,7 @@
 	)
 	(symbol
 		(lib_id "Project_OPA1654:OPA1654")
-		(at 309.88 379.73 0)
+		(at 309.88 382.27 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20383,16 +24390,6 @@
 		(dnp no)
 		(uuid "e2a1f056-f362-4d57-8e30-d2eeefbcbe97")
 		(property "Reference" "U4"
-			(at 312.42 386.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "OPA1654"
 			(at 312.42 388.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20402,8 +24399,18 @@
 				)
 			)
 		)
+		(property "Value" "OPA1654"
+			(at 312.42 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
-			(at 309.88 379.73 0)
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20414,7 +24421,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 379.73 0)
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20425,7 +24432,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 309.88 379.73 0)
+			(at 309.88 382.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20435,7 +24442,7 @@
 			)
 		)
 		(property "MPN" "OPA1654AIDR"
-			(at 309.88 379.73 0)
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20445,8 +24452,8 @@
 				)
 			)
 		)
-		(property "Source" "S10 SBOS477B p.4 package pinout"
-			(at 309.88 379.73 0)
+		(property "Source" "TI SBOA204A / SBOS477B sections 6.6 and 7"
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20456,8 +24463,8 @@
 				)
 			)
 		)
-		(property "Role" "RESERVED/TBD for later Lane A / Lane B integration"
-			(at 309.88 379.73 0)
+		(property "Role" "Reserved / idle unity follower on split supplies"
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20468,7 +24475,7 @@
 			)
 		)
 		(property "PinMapping" "symbols/OPA1654_pin_mapping.json"
-			(at 309.88 379.73 0)
+			(at 309.88 382.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20724,6 +24731,305 @@
 			(project "OrangePi_Zero3W_Analog_FX_RevA"
 				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
 					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 110.49 245.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ec9c1c73-5b62-51cf-8350-16896718834d")
+		(property "Reference" "J3"
+			(at 110.49 241.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BUF_VP"
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External bench supply contact for BUF_VP"
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 110.49 245.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "379ffa51-6427-5233-aa6b-75432e8fb53e")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 266.7 326.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "ecee1189-bcf3-5b95-930f-5efd7e0979ff")
+		(property "Reference" "TP6"
+			(at 268.859 323.088 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "RESET_N"
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "External active-low reset control"
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rev A bench interface / plan sections 7, 9 and 10"
+			(at 266.7 326.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf41d3c6-3526-5f2b-afc0-e97163f32b2b")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 50.8 361.95 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecf94283-6048-571e-bf42-98c48f5a3089")
+		(property "Reference" "R44"
+			(at 50.8 356.235 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 50.8 358.775 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 361.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 361.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 361.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Role" "ADC_FILTN ground link, fit for operation"
+			(at 50.8 361.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Plan section 4 / S01 Fig.2-2 / S03-S R274 p.9"
+			(at 50.8 361.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "835afef6-c0f9-57fc-9f12-352155e75c6b")
+		)
+		(pin "2"
+			(uuid "daa752bf-83c5-56ed-a41b-010421065cff")
+		)
+		(instances
+			(project "OrangePi_Zero3W_Analog_FX_RevA"
+				(path "/0982065f-9392-495c-85a5-9d841b45bfdf"
+					(reference "R44")
 					(unit 1)
 				)
 			)

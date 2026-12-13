@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>OrangePi_Zero3W_Analog_FX_RevA.kicad_sch</source>
-    <date>2026-12-13T11:31:56</date>
+    <date>2026-12-13T11:49:38</date>
     <tool>Eeschema 10.0.8</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -11,9 +11,9 @@
         <rev>A</rev>
         <date>2026-12-13</date>
         <source>OrangePi_Zero3W_Analog_FX_RevA.kicad_sch</source>
-        <comment number="1" value="Review only. Host pinout, rails and footprints pending."/>
+        <comment number="1" value="Bench core only. External supplies and synchronous clocks required."/>
         <comment number="2" value="CONFIG5    Fit R35 or R36 before use. Both DNP in this capture."/>
-        <comment number="3" value="U4B to U4D reserved. Resolve unused inputs before assembly."/>
+        <comment number="3" value="U4B-D are idle followers on split supplies. No host pinout assigned."/>
         <comment number="4" value="One mono board per side. A and B are independent inserts."/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -254,7 +254,7 @@
       <fields>
         <field name="Role">ADC reference polarized bulk</field>
         <field name="Source">Plan section 4; S01 Fig.2-2 p.8</field>
-        <field name="Polarity">Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND</field>
+        <field name="Polarity">Pin 1 positive to ADC_FILTP, pin 2 to ADC_FILTN before R44</field>
         <field name="Technology">electrolytic</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
@@ -263,7 +263,7 @@
       <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
       <property name="Role" value="ADC reference polarized bulk"/>
       <property name="Source" value="Plan section 4; S01 Fig.2-2 p.8"/>
-      <property name="Polarity" value="Pin 1 positive to ADC_FILTP; pin 2 to ADC_FILTN=GND"/>
+      <property name="Polarity" value="Pin 1 positive to ADC_FILTP, pin 2 to ADC_FILTN before R44"/>
       <property name="Technology" value="electrolytic"/>
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
@@ -1382,6 +1382,136 @@
           <pins>
             <pin num="1"/>
             <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>CODEC_3V3</value>
+      <fields>
+        <field name="Role">External bench supply contact for CODEC_3V3</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x01_Pin" description="Generic connector, single row, 01x01, script generated"/>
+      <property name="Role" value="External bench supply contact for CODEC_3V3"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8a7b2912-b4b6-504a-a0b9-cfdeb9abd5f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>CODEC_IO</value>
+      <fields>
+        <field name="Role">External bench supply contact for CODEC_IO</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x01_Pin" description="Generic connector, single row, 01x01, script generated"/>
+      <property name="Role" value="External bench supply contact for CODEC_IO"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11620c22-d485-528e-8260-63394e4d9a21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>BUF_VP</value>
+      <fields>
+        <field name="Role">External bench supply contact for BUF_VP</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x01_Pin" description="Generic connector, single row, 01x01, script generated"/>
+      <property name="Role" value="External bench supply contact for BUF_VP"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec9c1c73-5b62-51cf-8350-16896718834d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>BUF_VN</value>
+      <fields>
+        <field name="Role">External bench supply contact for BUF_VN</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x01_Pin" description="Generic connector, single row, 01x01, script generated"/>
+      <property name="Role" value="External bench supply contact for BUF_VN"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c86cebe1-f350-5433-a298-1ab85790014c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>GND</value>
+      <fields>
+        <field name="Role">External bench supply contact for GND</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Conn_01x01_Pin" description="Generic connector, single row, 01x01, script generated"/>
+      <property name="Role" value="External bench supply contact for GND"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1531e2d9-534b-5703-85d5-af62de20a975</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
           </pins>
         </unit>
       </units>
@@ -2587,6 +2717,621 @@
         </unit>
       </units>
     </comp>
+    <comp ref="R44">
+      <value>0</value>
+      <fields>
+        <field name="Role">ADC_FILTN ground link, fit for operation</field>
+        <field name="Source">Plan section 4 / S01 Fig.2-2 / S03-S R274 p.9</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Role" value="ADC_FILTN ground link, fit for operation"/>
+      <property name="Source" value="Plan section 4 / S01 Fig.2-2 / S03-S R274 p.9"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecf94283-6048-571e-bf42-98c48f5a3089</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP1">
+      <value>MCLK</value>
+      <fields>
+        <field name="Role">External fixture master clock input</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="External fixture master clock input"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>066b5c24-0892-57d1-bc8b-e26248b1bd2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP2">
+      <value>BCLK</value>
+      <fields>
+        <field name="Role">ASP fixture contact on host side of series resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="ASP fixture contact on host side of series resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8b9dc1c0-63fb-5105-b454-64edd047e3a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP3">
+      <value>FSYNC</value>
+      <fields>
+        <field name="Role">ASP fixture contact on host side of series resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="ASP fixture contact on host side of series resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>577117f2-b934-591a-a92a-506f4c355a0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP4">
+      <value>AUDIO_TX</value>
+      <fields>
+        <field name="Role">ASP fixture contact on host side of series resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="ASP fixture contact on host side of series resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a8c7733-0f52-56f0-90fc-e518c8224775</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP5">
+      <value>AUDIO_RX</value>
+      <fields>
+        <field name="Role">ASP fixture contact on host side of series resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="ASP fixture contact on host side of series resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00abdfde-b456-529d-bd60-c8304fd9c3af</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP6">
+      <value>RESET_N</value>
+      <fields>
+        <field name="Role">External active-low reset control</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="External active-low reset control"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ecee1189-bcf3-5b95-930f-5efd7e0979ff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP7">
+      <value>SCL</value>
+      <fields>
+        <field name="Role">External I2C open-drain bus</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="External I2C open-drain bus"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c60b1ee3-222b-52f3-bdca-ff0b05147da7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP8">
+      <value>SDA</value>
+      <fields>
+        <field name="Role">External I2C open-drain bus</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="External I2C open-drain bus"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61d1c5ea-6055-5fd4-ac32-681048341047</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP9">
+      <value>GND</value>
+      <fields>
+        <field name="Role">Digital fixture return</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Digital fixture return"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1de04d5c-dc0d-5e7d-a853-2246b31f915c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP10">
+      <value>RETURN_A_N</value>
+      <fields>
+        <field name="Role">Differential injection before AC coupling</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Differential injection before AC coupling"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>768b2806-974e-57aa-b246-6a73f17bb4e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP11">
+      <value>RETURN_A_P</value>
+      <fields>
+        <field name="Role">Differential injection before AC coupling</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Differential injection before AC coupling"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c213048c-b7d1-5628-8745-7ab2ddb3ef9d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP12">
+      <value>SEND_A_P</value>
+      <fields>
+        <field name="Role">Conditioned send after 100R output resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Conditioned send after 100R output resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a64fab8f-0080-58f2-b655-bc6fdae60f98</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP13">
+      <value>SEND_A_N</value>
+      <fields>
+        <field name="Role">Conditioned send after 100R output resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Conditioned send after 100R output resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8a05f11-2a8c-5b17-b710-ced375a359c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP14">
+      <value>RETURN_B_N</value>
+      <fields>
+        <field name="Role">Differential injection before AC coupling</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Differential injection before AC coupling"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>03903786-a066-5dc3-b0bb-e39fb84b78be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP15">
+      <value>RETURN_B_P</value>
+      <fields>
+        <field name="Role">Differential injection before AC coupling</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Differential injection before AC coupling"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>330a937d-70fa-552a-9cb6-251396bef4be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP16">
+      <value>SEND_B_P</value>
+      <fields>
+        <field name="Role">Conditioned send after 100R output resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Conditioned send after 100R output resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>332273ef-3b6e-52f8-a18a-d68b641f00b1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP17">
+      <value>SEND_B_N</value>
+      <fields>
+        <field name="Role">Conditioned send after 100R output resistor</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Conditioned send after 100R output resistor"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58a852d8-f3bf-5bb4-93f4-1426df52e1ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP18">
+      <value>GND</value>
+      <fields>
+        <field name="Role">Local analog fixture ground</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Local analog fixture ground"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b2731c0-f4be-5558-8d51-4e70a9755da8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP19">
+      <value>GND</value>
+      <fields>
+        <field name="Role">Local analog fixture ground</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Local analog fixture ground"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2ee816ab-eee0-57e6-96bb-5a94193bbf5e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP20">
+      <value>GND</value>
+      <fields>
+        <field name="Role">Local analog fixture ground</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Local analog fixture ground"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93c3b245-100a-58a8-974a-30f5ad87862a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="TP21">
+      <value>GND</value>
+      <fields>
+        <field name="Role">Local analog fixture ground</field>
+        <field name="Source">Rev A bench interface / plan sections 7, 9 and 10</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Role" value="Local analog fixture ground"/>
+      <property name="Source" value="Rev A bench interface / plan sections 7, 9 and 10"/>
+      <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
+      <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="exclude_from_pos_files"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2db87f98-97e5-5095-8392-15838ea30360</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
     <comp ref="U1">
       <value>CS4282P</value>
       <fields>
@@ -2604,7 +3349,7 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b0b39aec-feef-4f6e-8044-8b5b5ee89a68 4d90daf0-c0de-40fd-bccc-2dd254a3d350 a988cf89-ac71-4868-80f0-5d7187019297 18817c8e-089a-4583-9c95-0d6de06c6d85 06dafb74-1ce7-4a7f-bfd8-118b637fb861</tstamps>
+      <tstamps>4d90daf0-c0de-40fd-bccc-2dd254a3d350 b0b39aec-feef-4f6e-8044-8b5b5ee89a68 18817c8e-089a-4583-9c95-0d6de06c6d85 a988cf89-ac71-4868-80f0-5d7187019297 06dafb74-1ce7-4a7f-bfd8-118b637fb861</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2696,7 +3441,7 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>b68cf282-1b8c-48ba-a35e-4fabcba0fa02 82a59beb-cd5d-422c-9152-6485b07ccd7c ed1282b3-3963-4a40-b446-7eedda6b1192 6f1fb00d-6b60-456c-bd43-f3fe810f9652 547d5300-4208-4f28-92d9-4e4f76a8b710</tstamps>
+      <tstamps>b68cf282-1b8c-48ba-a35e-4fabcba0fa02 ed1282b3-3963-4a40-b446-7eedda6b1192 82a59beb-cd5d-422c-9152-6485b07ccd7c 6f1fb00d-6b60-456c-bd43-f3fe810f9652 547d5300-4208-4f28-92d9-4e4f76a8b710</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2753,7 +3498,7 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c0c4675f-9e3a-443c-9c4a-11626d18058d 26688a8f-da25-4874-b99c-f53d78b7aa57 38008e87-0497-4218-ab97-8bcac3d97759 9488cbd8-39d9-43a4-96f2-b49685658b96 220e6d7e-5e4c-4152-a830-3f5150b9a6dd</tstamps>
+      <tstamps>c0c4675f-9e3a-443c-9c4a-11626d18058d 38008e87-0497-4218-ab97-8bcac3d97759 9488cbd8-39d9-43a4-96f2-b49685658b96 26688a8f-da25-4874-b99c-f53d78b7aa57 220e6d7e-5e4c-4152-a830-3f5150b9a6dd</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2795,8 +3540,8 @@
       <value>OPA1654</value>
       <fields>
         <field name="MPN">OPA1654AIDR</field>
-        <field name="Source">Plan section 7; S10 SBOS477B p.4</field>
-        <field name="Role">Shared package supply pins; rail voltages TBD</field>
+        <field name="Source">TI SBOA204A / SBOS477B sections 6.6 and 7</field>
+        <field name="Role">Reserved / idle unity follower on split supplies</field>
         <field name="PinMapping">symbols/OPA1654_pin_mapping.json</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
@@ -2810,7 +3555,7 @@
       <property name="Sheetname" value="OrangePi_Zero3W_Analog_FX_RevA"/>
       <property name="Sheetfile" value="OrangePi_Zero3W_Analog_FX_RevA.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
-      <tstamps>c1a45425-0e6d-4275-894b-cc243d21cf37 bf524ed1-b2c2-413e-9cd1-ae07c30e47d0 e2a1f056-f362-4d57-8e30-d2eeefbcbe97 365366b1-ab9d-424f-8d20-e0eb7eaa3d82 1f8cc5db-ff0c-4d8a-b7b6-094aa2459ece</tstamps>
+      <tstamps>e2a1f056-f362-4d57-8e30-d2eeefbcbe97 365366b1-ab9d-424f-8d20-e0eb7eaa3d82 bf524ed1-b2c2-413e-9cd1-ae07c30e47d0 c1a45425-0e6d-4275-894b-cc243d21cf37 1f8cc5db-ff0c-4d8a-b7b6-094aa2459ece</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2850,6 +3595,39 @@
     </comp>
   </components>
   <libparts>
+    <libpart lib="Connector" part="Conn_01x01_Pin">
+      <description>Generic connector, single row, 01x01, script generated</description>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x01_Pin</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">Generic connector, single row, 01x01, script generated</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Device" part="C">
       <description>Unpolarized capacitor</description>
       <footprints>
@@ -2992,6 +3770,9 @@
     </libpart>
   </libparts>
   <libraries>
+    <library logical="Connector">
+      <uri>${KICAD10_SYMBOL_DIR}/Connector.kicad_sym</uri>
+    </library>
     <library logical="Device">
       <uri>${KICAD10_SYMBOL_DIR}/Device.kicad_sym</uri>
     </library>
@@ -3127,129 +3908,136 @@
       <node ref="R16" pin="2" pintype="passive"/>
       <node ref="U2" pin="9" pinfunction="–IN_C_9" pintype="input"/>
     </net>
-    <net code="24" name="/ADC_FILTP" class="Default">
+    <net code="24" name="/ADC_FILTN" class="Default">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="R44" pin="1" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="ADC_FILTN_41" pintype="output"/>
+    </net>
+    <net code="25" name="/ADC_FILTP" class="Default">
       <node ref="C10" pin="1" pintype="passive"/>
       <node ref="C11" pin="1" pintype="passive"/>
       <node ref="C9" pin="1" pintype="passive"/>
       <node ref="R1" pin="2" pintype="passive"/>
       <node ref="U1" pin="42" pinfunction="ADC_FILTP_42" pintype="output"/>
     </net>
-    <net code="25" name="/ADC_VMID_RAW" class="Default">
+    <net code="26" name="/ADC_VMID_RAW" class="Default">
       <node ref="C12" pin="1" pintype="passive"/>
       <node ref="C13" pin="1" pintype="passive"/>
       <node ref="U1" pin="47" pinfunction="ADC_VMID_47" pintype="output"/>
     </net>
-    <net code="26" name="/CODEC_BCLK" class="Default">
+    <net code="27" name="/CODEC_BCLK" class="Default">
       <node ref="R40" pin="2" pintype="passive"/>
       <node ref="U1" pin="9" pinfunction="ASP_BCLK_9" pintype="bidirectional"/>
     </net>
-    <net code="27" name="/CODEC_CONFIG1" class="Default">
+    <net code="28" name="/CODEC_CONFIG1" class="Default">
       <node ref="R29" pin="1" pintype="passive"/>
       <node ref="U1" pin="48" pinfunction="CONFIG1_48" pintype="bidirectional"/>
     </net>
-    <net code="28" name="/CODEC_CONFIG2" class="Default">
+    <net code="29" name="/CODEC_CONFIG2" class="Default">
       <node ref="R30" pin="1" pintype="passive"/>
       <node ref="U1" pin="22" pinfunction="CONFIG2/HGC_SCK_22" pintype="bidirectional"/>
     </net>
-    <net code="29" name="/CODEC_CONFIG3" class="Default">
+    <net code="30" name="/CODEC_CONFIG3" class="Default">
       <node ref="R31" pin="1" pintype="passive"/>
       <node ref="U1" pin="21" pinfunction="CONFIG3/HGC_SDO_21" pintype="bidirectional"/>
     </net>
-    <net code="30" name="/CODEC_CONFIG4" class="Default">
+    <net code="31" name="/CODEC_CONFIG4" class="Default">
       <node ref="R32" pin="1" pintype="passive"/>
       <node ref="U1" pin="23" pinfunction="CONFIG4/HGC_CS_23" pintype="bidirectional"/>
     </net>
-    <net code="31" name="/CODEC_CONFIG5" class="Default">
+    <net code="32" name="/CODEC_CONFIG5" class="Default">
       <node ref="R35" pin="1" pintype="passive"/>
       <node ref="R36" pin="1" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="CONFIG5_1" pintype="bidirectional"/>
     </net>
-    <net code="32" name="/CODEC_DIN1" class="Default">
+    <net code="33" name="/CODEC_DIN1" class="Default">
       <node ref="R42" pin="2" pintype="passive"/>
       <node ref="U1" pin="16" pinfunction="ASP_DIN1_16" pintype="input"/>
     </net>
-    <net code="33" name="/CODEC_DOUT1" class="Default">
+    <net code="34" name="/CODEC_DOUT1" class="Default">
       <node ref="R43" pin="1" pintype="passive"/>
       <node ref="U1" pin="14" pinfunction="ASP_DOUT1_14" pintype="output"/>
     </net>
-    <net code="34" name="/CODEC_FSYNC" class="Default">
+    <net code="35" name="/CODEC_FSYNC" class="Default">
       <node ref="R41" pin="2" pintype="passive"/>
       <node ref="U1" pin="10" pinfunction="ASP_FSYNC_10" pintype="bidirectional"/>
     </net>
-    <net code="35" name="/CODEC_SPI_CS" class="Default">
+    <net code="36" name="/CODEC_SPI_CS" class="Default">
       <node ref="R33" pin="1" pintype="passive"/>
       <node ref="U1" pin="20" pinfunction="SPI_CS_20" pintype="input"/>
     </net>
-    <net code="36" name="/CODEC_SPI_SCK" class="Default">
+    <net code="37" name="/CODEC_SPI_SCK" class="Default">
       <node ref="R34" pin="1" pintype="passive"/>
       <node ref="U1" pin="17" pinfunction="SPI_SCK_17" pintype="input"/>
     </net>
-    <net code="37" name="/CORE_1V2" class="Default">
+    <net code="38" name="/CORE_1V2" class="Default">
       <node ref="C8" pin="1" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="LDO_D_FILT_6" pintype="power_out"/>
       <node ref="U1" pin="7" pinfunction="VDD_D_7" pintype="power_in"/>
     </net>
-    <net code="38" name="/DAC_A_IV_N" class="Default">
+    <net code="39" name="/DAC_A_IV_N" class="Default">
       <node ref="C33" pin="1" pintype="passive"/>
       <node ref="R23" pin="1" pintype="passive"/>
       <node ref="R24" pin="1" pintype="passive"/>
       <node ref="U3" pin="7" pinfunction="OUT_B_7" pintype="output"/>
     </net>
-    <net code="39" name="/DAC_A_IV_P" class="Default">
+    <net code="40" name="/DAC_A_IV_P" class="Default">
       <node ref="C32" pin="1" pintype="passive"/>
       <node ref="R21" pin="1" pintype="passive"/>
       <node ref="R22" pin="1" pintype="passive"/>
       <node ref="U3" pin="1" pinfunction="OUT_A_1" pintype="output"/>
     </net>
-    <net code="40" name="/DAC_A_RAW_N" class="Default">
+    <net code="41" name="/DAC_A_RAW_N" class="Default">
       <node ref="C32" pin="2" pintype="passive"/>
       <node ref="C34" pin="2" pintype="passive"/>
       <node ref="R21" pin="2" pintype="passive"/>
       <node ref="U1" pin="33" pinfunction="OUT1N_33" pintype="output"/>
       <node ref="U3" pin="2" pinfunction="–IN_A_2" pintype="input"/>
     </net>
-    <net code="41" name="/DAC_A_RAW_P" class="Default">
+    <net code="42" name="/DAC_A_RAW_P" class="Default">
       <node ref="C33" pin="2" pintype="passive"/>
       <node ref="C34" pin="1" pintype="passive"/>
       <node ref="R23" pin="2" pintype="passive"/>
       <node ref="U1" pin="34" pinfunction="OUT1P_34" pintype="output"/>
       <node ref="U3" pin="6" pinfunction="–IN_B_6" pintype="input"/>
     </net>
-    <net code="42" name="/DAC_B_IV_N" class="Default">
+    <net code="43" name="/DAC_B_IV_N" class="Default">
       <node ref="C37" pin="1" pintype="passive"/>
       <node ref="R27" pin="1" pintype="passive"/>
       <node ref="R28" pin="1" pintype="passive"/>
       <node ref="U3" pin="14" pinfunction="OUT_D_14" pintype="output"/>
     </net>
-    <net code="43" name="/DAC_B_IV_P" class="Default">
+    <net code="44" name="/DAC_B_IV_P" class="Default">
       <node ref="C36" pin="1" pintype="passive"/>
       <node ref="R25" pin="1" pintype="passive"/>
       <node ref="R26" pin="1" pintype="passive"/>
       <node ref="U3" pin="8" pinfunction="OUT_C_8" pintype="output"/>
     </net>
-    <net code="44" name="/DAC_B_RAW_N" class="Default">
+    <net code="45" name="/DAC_B_RAW_N" class="Default">
       <node ref="C36" pin="2" pintype="passive"/>
       <node ref="C38" pin="2" pintype="passive"/>
       <node ref="R25" pin="2" pintype="passive"/>
       <node ref="U1" pin="28" pinfunction="OUT2N_28" pintype="output"/>
       <node ref="U3" pin="9" pinfunction="–IN_C_9" pintype="input"/>
     </net>
-    <net code="45" name="/DAC_B_RAW_P" class="Default">
+    <net code="46" name="/DAC_B_RAW_P" class="Default">
       <node ref="C37" pin="2" pintype="passive"/>
       <node ref="C38" pin="1" pintype="passive"/>
       <node ref="R27" pin="2" pintype="passive"/>
       <node ref="U1" pin="29" pinfunction="OUT2P_29" pintype="output"/>
       <node ref="U3" pin="13" pinfunction="–IN_D_13" pintype="input"/>
     </net>
-    <net code="46" name="/DAC_FILTN" class="Default">
+    <net code="47" name="/DAC_FILTN" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="U1" pin="40" pinfunction="DAC_FILTN_40" pintype="output"/>
     </net>
-    <net code="47" name="/DAC_FILTP" class="Default">
+    <net code="48" name="/DAC_FILTP" class="Default">
       <node ref="C15" pin="1" pintype="passive"/>
       <node ref="U1" pin="39" pinfunction="DAC_FILTP_39" pintype="output"/>
     </net>
-    <net code="48" name="/DAC_VMID_RAW" class="Default">
+    <net code="49" name="/DAC_VMID_RAW" class="Default">
       <node ref="C16" pin="1" pintype="passive"/>
       <node ref="U1" pin="32" pinfunction="DAC_VMID_32" pintype="output"/>
       <node ref="U3" pin="10" pinfunction="+IN_C_10" pintype="input"/>
@@ -3257,10 +4045,8 @@
       <node ref="U3" pin="3" pinfunction="+IN_A_3" pintype="input"/>
       <node ref="U3" pin="5" pinfunction="+IN_B_5" pintype="input"/>
     </net>
-    <net code="49" name="/GND" class="Default">
+    <net code="50" name="/GND" class="Default">
       <node ref="C1" pin="2" pintype="passive"/>
-      <node ref="C10" pin="2" pintype="passive"/>
-      <node ref="C11" pin="2" pintype="passive"/>
       <node ref="C12" pin="2" pintype="passive"/>
       <node ref="C13" pin="2" pintype="passive"/>
       <node ref="C14" pin="2" pintype="passive"/>
@@ -3283,7 +4069,7 @@
       <node ref="C6" pin="2" pintype="passive"/>
       <node ref="C7" pin="2" pintype="passive"/>
       <node ref="C8" pin="2" pintype="passive"/>
-      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="R30" pin="2" pintype="passive"/>
       <node ref="R31" pin="2" pintype="passive"/>
@@ -3292,163 +4078,176 @@
       <node ref="R35" pin="2" pintype="passive"/>
       <node ref="R36" pin="2" pintype="passive"/>
       <node ref="R39" pin="2" pintype="passive"/>
+      <node ref="R44" pin="2" pintype="passive"/>
+      <node ref="TP18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="TP9" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="12" pinfunction="GND_D_12" pintype="power_in"/>
       <node ref="U1" pin="15" pinfunction="ASP_DIN2_15" pintype="input"/>
       <node ref="U1" pin="3" pinfunction="GND_A_3" pintype="power_in"/>
       <node ref="U1" pin="37" pinfunction="GND_A_37" pintype="power_in"/>
-      <node ref="U1" pin="41" pinfunction="ADC_FILTN_41" pintype="output"/>
       <node ref="U1" pin="PAD" pinfunction="GND_A_PAD" pintype="power_in"/>
+      <node ref="U4" pin="10" pinfunction="+IN_C_10" pintype="input"/>
+      <node ref="U4" pin="12" pinfunction="+IN_D_12" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="+IN_B_5" pintype="input"/>
     </net>
-    <net code="50" name="/LDO_A_FILT" class="Default">
+    <net code="51" name="/LDO_A_FILT" class="Default">
       <node ref="C7" pin="1" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="LDO_A_FILT_4" pintype="power_out"/>
     </net>
-    <net code="51" name="BUF_VN" class="Default">
+    <net code="52" name="/U4B_FB" class="Default">
+      <node ref="U4" pin="6" pinfunction="–IN_B_6" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="OUT_B_7" pintype="output"/>
+    </net>
+    <net code="53" name="/U4C_FB" class="Default">
+      <node ref="U4" pin="8" pinfunction="OUT_C_8" pintype="output"/>
+      <node ref="U4" pin="9" pinfunction="–IN_C_9" pintype="input"/>
+    </net>
+    <net code="54" name="/U4D_FB" class="Default">
+      <node ref="U4" pin="13" pinfunction="–IN_D_13" pintype="input"/>
+      <node ref="U4" pin="14" pinfunction="OUT_D_14" pintype="output"/>
+    </net>
+    <net code="55" name="BUF_VN" class="Default">
       <node ref="C41" pin="1" pintype="passive"/>
       <node ref="C43" pin="1" pintype="passive"/>
       <node ref="C45" pin="1" pintype="passive"/>
       <node ref="C47" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="U2" pin="11" pinfunction="V–_11" pintype="power_in"/>
       <node ref="U3" pin="11" pinfunction="V–_11" pintype="power_in"/>
       <node ref="U4" pin="11" pinfunction="V–_11" pintype="power_in"/>
     </net>
-    <net code="52" name="BUF_VP" class="Default">
+    <net code="56" name="BUF_VP" class="Default">
       <node ref="C40" pin="1" pintype="passive"/>
       <node ref="C42" pin="1" pintype="passive"/>
       <node ref="C44" pin="1" pintype="passive"/>
       <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="U2" pin="4" pinfunction="V+_4" pintype="power_in"/>
       <node ref="U3" pin="4" pinfunction="V+_4" pintype="power_in"/>
       <node ref="U4" pin="4" pinfunction="V+_4" pintype="power_in"/>
     </net>
-    <net code="53" name="CODEC_3V3" class="Default">
+    <net code="57" name="CODEC_3V3" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="C15" pin="2" pintype="passive"/>
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
       <node ref="R2" pin="1" pintype="passive"/>
       <node ref="R29" pin="2" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="VDD_A1_2" pintype="power_in"/>
       <node ref="U1" pin="38" pinfunction="VDD_A2_38" pintype="power_in"/>
     </net>
-    <net code="54" name="CODEC_IO" class="Default">
+    <net code="58" name="CODEC_IO" class="Default">
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
       <node ref="R33" pin="2" pintype="passive"/>
       <node ref="R37" pin="2" pintype="passive"/>
       <node ref="R38" pin="2" pintype="passive"/>
       <node ref="U1" pin="11" pinfunction="VDD_IO_11" pintype="power_in"/>
     </net>
-    <net code="55" name="CODEC_RESET_N" class="Default">
+    <net code="59" name="CODEC_RESET_N" class="Default">
       <node ref="R39" pin="1" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="RESET_5" pintype="input"/>
     </net>
-    <net code="56" name="DAC_A_SEND_N" class="Default">
+    <net code="60" name="DAC_A_SEND_N" class="Default">
       <node ref="C35" pin="2" pintype="passive"/>
       <node ref="R24" pin="2" pintype="passive"/>
+      <node ref="TP13" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="57" name="DAC_A_SEND_P" class="Default">
+    <net code="61" name="DAC_A_SEND_P" class="Default">
       <node ref="C35" pin="1" pintype="passive"/>
       <node ref="R22" pin="2" pintype="passive"/>
+      <node ref="TP12" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="58" name="DAC_B_SEND_N" class="Default">
+    <net code="62" name="DAC_B_SEND_N" class="Default">
       <node ref="C39" pin="2" pintype="passive"/>
       <node ref="R28" pin="2" pintype="passive"/>
+      <node ref="TP17" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="59" name="DAC_B_SEND_P" class="Default">
+    <net code="63" name="DAC_B_SEND_P" class="Default">
       <node ref="C39" pin="1" pintype="passive"/>
       <node ref="R26" pin="2" pintype="passive"/>
+      <node ref="TP16" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="60" name="FX_A_RETURN_N" class="Default">
+    <net code="64" name="FX_A_RETURN_N" class="Default">
       <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="TP10" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="61" name="FX_A_RETURN_P" class="Default">
+    <net code="65" name="FX_A_RETURN_P" class="Default">
       <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="TP11" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="62" name="FX_B_RETURN_N" class="Default">
+    <net code="66" name="FX_B_RETURN_N" class="Default">
       <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="TP14" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="63" name="FX_B_RETURN_P" class="Default">
+    <net code="67" name="FX_B_RETURN_P" class="Default">
       <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="TP15" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="64" name="HOST_AUDIO_RX" class="Default">
+    <net code="68" name="HOST_AUDIO_RX" class="Default">
       <node ref="R43" pin="2" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="65" name="HOST_AUDIO_TX" class="Default">
+    <net code="69" name="HOST_AUDIO_TX" class="Default">
       <node ref="R42" pin="1" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="66" name="HOST_BCLK" class="Default">
+    <net code="70" name="HOST_BCLK" class="Default">
       <node ref="R40" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="67" name="HOST_FSYNC" class="Default">
+    <net code="71" name="HOST_FSYNC" class="Default">
       <node ref="R41" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="68" name="HOST_I2C_SCL" class="Default">
+    <net code="72" name="HOST_I2C_SCL" class="Default">
       <node ref="R37" pin="1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="18" pinfunction="SPI_SDO/I2C_SCL_18" pintype="bidirectional"/>
     </net>
-    <net code="69" name="HOST_I2C_SDA" class="Default">
+    <net code="73" name="HOST_I2C_SDA" class="Default">
       <node ref="R38" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="19" pinfunction="SPI_SDI/I2C_SDA_19" pintype="bidirectional"/>
     </net>
-    <net code="70" name="HOST_MCLK" class="Default">
+    <net code="74" name="HOST_MCLK" class="Default">
+      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="MCLK_8" pintype="input"/>
     </net>
-    <net code="71" name="unconnected-(U1B-ASP_DOUT2-Pad13)" class="Default">
+    <net code="75" name="unconnected-(U1B-ASP_DOUT2-Pad13)" class="Default">
       <node ref="U1" pin="13" pinfunction="ASP_DOUT2_13" pintype="output+no_connect"/>
     </net>
-    <net code="72" name="unconnected-(U1E-NC-Pad24)" class="Default">
+    <net code="76" name="unconnected-(U1E-NC-Pad24)" class="Default">
       <node ref="U1" pin="24" pinfunction="NC_24" pintype="no_connect"/>
     </net>
-    <net code="73" name="unconnected-(U1E-NC-Pad25)" class="Default">
+    <net code="77" name="unconnected-(U1E-NC-Pad25)" class="Default">
       <node ref="U1" pin="25" pinfunction="NC_25" pintype="no_connect"/>
     </net>
-    <net code="74" name="unconnected-(U1E-NC-Pad26)" class="Default">
+    <net code="78" name="unconnected-(U1E-NC-Pad26)" class="Default">
       <node ref="U1" pin="26" pinfunction="NC_26" pintype="no_connect"/>
     </net>
-    <net code="75" name="unconnected-(U1E-NC-Pad27)" class="Default">
+    <net code="79" name="unconnected-(U1E-NC-Pad27)" class="Default">
       <node ref="U1" pin="27" pinfunction="NC_27" pintype="no_connect"/>
     </net>
-    <net code="76" name="unconnected-(U1E-NC-Pad30)" class="Default">
+    <net code="80" name="unconnected-(U1E-NC-Pad30)" class="Default">
       <node ref="U1" pin="30" pinfunction="NC_30" pintype="no_connect"/>
     </net>
-    <net code="77" name="unconnected-(U1E-NC-Pad31)" class="Default">
+    <net code="81" name="unconnected-(U1E-NC-Pad31)" class="Default">
       <node ref="U1" pin="31" pinfunction="NC_31" pintype="no_connect"/>
     </net>
-    <net code="78" name="unconnected-(U1E-NC-Pad35)" class="Default">
+    <net code="82" name="unconnected-(U1E-NC-Pad35)" class="Default">
       <node ref="U1" pin="35" pinfunction="NC_35" pintype="no_connect"/>
     </net>
-    <net code="79" name="unconnected-(U1E-NC-Pad36)" class="Default">
+    <net code="83" name="unconnected-(U1E-NC-Pad36)" class="Default">
       <node ref="U1" pin="36" pinfunction="NC_36" pintype="no_connect"/>
-    </net>
-    <net code="80" name="unconnected-(U4B-+IN_B-Pad5)" class="Default">
-      <node ref="U4" pin="5" pinfunction="+IN_B_5" pintype="input"/>
-    </net>
-    <net code="81" name="unconnected-(U4B-OUT_B-Pad7)" class="Default">
-      <node ref="U4" pin="7" pinfunction="OUT_B_7" pintype="output"/>
-    </net>
-    <net code="82" name="unconnected-(U4B-–IN_B-Pad6)" class="Default">
-      <node ref="U4" pin="6" pinfunction="–IN_B_6" pintype="input"/>
-    </net>
-    <net code="83" name="unconnected-(U4C-+IN_C-Pad10)" class="Default">
-      <node ref="U4" pin="10" pinfunction="+IN_C_10" pintype="input"/>
-    </net>
-    <net code="84" name="unconnected-(U4C-OUT_C-Pad8)" class="Default">
-      <node ref="U4" pin="8" pinfunction="OUT_C_8" pintype="output"/>
-    </net>
-    <net code="85" name="unconnected-(U4C-–IN_C-Pad9)" class="Default">
-      <node ref="U4" pin="9" pinfunction="–IN_C_9" pintype="input"/>
-    </net>
-    <net code="86" name="unconnected-(U4D-+IN_D-Pad12)" class="Default">
-      <node ref="U4" pin="12" pinfunction="+IN_D_12" pintype="input"/>
-    </net>
-    <net code="87" name="unconnected-(U4D-OUT_D-Pad14)" class="Default">
-      <node ref="U4" pin="14" pinfunction="OUT_D_14" pintype="output"/>
-    </net>
-    <net code="88" name="unconnected-(U4D-–IN_D-Pad13)" class="Default">
-      <node ref="U4" pin="13" pinfunction="–IN_D_13" pintype="input"/>
     </net>
   </nets>
 </export>
