@@ -108,13 +108,19 @@ class NativeExport(unittest.TestCase):
 
     def test_crossed_return_contacts_fail_even_with_clean_erc(self):
         text = self.sheet.read_text(encoding="utf-8")
-        text = text.replace('"FX_A_RETURN_N"', '"swap"').replace('"FX_A_RETURN_P"', '"FX_A_RETURN_N"')
-        self.sheet.write_text(text.replace('"swap"', '"FX_A_RETURN_P"'), encoding="utf-8")
+        # Exchange the two fixture contacts, keeping the capacitor nets intact.
+        for left, right in (("TP10", "TP11"), ("RETURN_A_N", "RETURN_A_P")):
+            text = text.replace(f'"{left}"', '"swap"').replace(f'"{right}"', f'"{left}"')
+            text = text.replace('"swap"', f'"{right}"')
+        self.sheet.write_text(text, encoding="utf-8")
         audit = self.run_check(1)
         self.assertEqual(audit["erc"]["total"], 0)
         failures = {f["check"]: f for f in audit["failures"]}
-        self.assertIn("TP10.1", failures["FX_A_RETURN_N"]["missing"])
-        self.assertIn("TP11.1", failures["FX_A_RETURN_N"]["unexpected"])
+        self.assertEqual(set(failures), {"FX_A_RETURN_N", "FX_A_RETURN_P"})
+        self.assertEqual(failures["FX_A_RETURN_N"]["missing"], ["TP10.1"])
+        self.assertEqual(failures["FX_A_RETURN_N"]["unexpected"], ["TP11.1"])
+        self.assertEqual(failures["FX_A_RETURN_P"]["missing"], ["TP11.1"])
+        self.assertEqual(failures["FX_A_RETURN_P"]["unexpected"], ["TP10.1"])
 
     def test_r44_bypass_breaks_the_reference_return(self):
         text = self.sheet.read_text(encoding="utf-8")

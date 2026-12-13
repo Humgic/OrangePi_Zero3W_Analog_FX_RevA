@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import itertools
 import json
+import math
 import os
 import re
 import shutil
@@ -21,7 +22,7 @@ BASELINE = ROOT / "output"
 PROTECTED = {
     SHEET.with_suffix(".kicad_pcb").name: "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4",
     SHEET.with_suffix(".kicad_pro").name: "8aed086327c0edf3c7a455603357d9a6b048822cae255d5ad4fdf7543696708e",
-    "CS4282P_IMPLEMENTATION_PLAN.md": "cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6",
+    "CS4282P_IMPLEMENTATION_PLAN.md": "e0134f8d5273d8cd1cff6a934763893ef013e8f0f1553c232ffa8f912d58104f",
 }
 
 # Order gives the connector and test point numbers. These are schematic
@@ -132,6 +133,38 @@ def bench_spec():
     return dict(nets=scoped, symbols=units, no_connect=original["no_connect"], dnp=original["dnp"])
 
 
+def feedback_poles(named, components, failures):
+    """Calculate only the ideal R || C feedback poles, not the complete DAC response."""
+    net_for = {pin: net for net, pins in named.items() for pin in pins}
+    values = {c.attrib["ref"]: c.findtext("value", "") for c in components}
+    poles = {}
+    for amp, inv, out, r, c in (
+        ("U3A", 2, 1, "R21", "C32"), ("U3B", 6, 7, "R23", "C33"),
+        ("U3C", 9, 8, "R25", "C36"), ("U3D", 13, 14, "R27", "C37"),
+    ):
+        pair = {net_for.get(f"U3.{i}") for i in (inv, out)}
+        if None in pair or len(pair) != 2 or any(
+            {net_for.get(ref + ".1"), net_for.get(ref + ".2")} != pair for ref in (r, c)
+        ):
+            failures.append({"check": "DAC feedback endpoints", "unit": amp})
+            continue
+        # The reviewed BOM uses bare ohms and the KiCad 'n' suffix for nF.
+        # Reject unrecognized units instead of silently scaling them.
+        ohms, capacitance = values.get(r, ""), values.get(c, "")
+        if not (re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", ohms)
+                and re.fullmatch(r"[0-9]+(?:\.[0-9]+)?n", capacitance)):
+            failures.append({"check": "DAC feedback values", "unit": amp})
+            continue
+        resistance, nf = float(ohms), float(capacitance[:-1])
+        tau = resistance * nf * 1e-9
+        if not math.isfinite(tau) or tau <= 0:
+            failures.append({"check": "DAC feedback values", "unit": amp})
+            continue
+        poles[amp] = {"resistor": r, "capacitor": c, "ohms": resistance, "nF": nf,
+                      "pole_hz": round(1 / (2 * math.pi * tau), 2)}
+    return poles
+
+
 def check_netlist(tree, spec, failures):
     expected = spec["nets"]
     named = {}
@@ -172,6 +205,7 @@ def check_netlist(tree, spec, failures):
         "named_nets": len(named),
         "connected_pins": sum(map(len, named.values())),
         "unused_pins": len(unused),
+        "dac_feedback": feedback_poles(named, components, failures),
     }
 
 
@@ -351,6 +385,8 @@ def verify(work, cli, export):
                        snapshot_sha256=before, schematic_unchanged_during_native_checks=unchanged)
         (work / (PREFIX + "ERC_SUMMARY.json")).write_text(json.dumps(summary, indent=2) + "\n",
                                                          encoding="utf-8")
+        # Keep the main audit as the index of the four matching exports.
+        result["export_sha256"] = {f.name: digest(f) for f in sorted(work.glob(PREFIX + "*"))}
         report = work / (PREFIX + "CONNECTIVITY_VERIFICATION.json")
         report.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
         export.mkdir(parents=True, exist_ok=True)

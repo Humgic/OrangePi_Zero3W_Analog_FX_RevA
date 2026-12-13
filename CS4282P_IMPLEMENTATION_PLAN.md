@@ -1,12 +1,12 @@
-**CS4282P block — schematic implementation plan**
+# CS4282P schematic implementation plan
 
-Review date: 2026-10-07, Asia/Shanghai. Scope: one codec block per mono PCB, including its references, local power connections, ADC drivers, DAC I/V filters, control and audio interfaces, and measurement provisions. This plan was later captured for the codec core; see CS4282P_CORE_CAPTURE_STATUS.md. This migration changes host naming only; the captured codec-local electrical content is preserved.
+The original plan dates to 2026-10-07. It covers the codec, external analog stages, control, clocking and test provisions on one mono board. Some provisions remain open. See the [current schematic review](CS4282P_CORE_CAPTURE_STATUS.md) for the implemented circuit and [open questions](OPEN_QUESTIONS.md) for dependencies.
 
-**1. Proposed implementation and boundaries**
+## 1. Proposed implementation and boundaries
 
 Use one CS4282P, with channel 1 assigned to insert A and channel 2 assigned to insert B. A and B remain independent mono paths. Provide two ADC driver networks and two matching DAC I/V networks. Connect DAC1's conditioned output toward insert A; expose DAC2's conditioned output as a reserved interface until the source feeding insert B is resolved. Do not silently equate the two codec channels with the system's L/R boards. These assignments follow [PROJECT_BRIEF.md][BRIEF], “System division”; reserving DAC2 is a project proposal.
 
-The proposed baseline is software control over I2C, ADC mid-impedance mode with an independently generated and buffered ADC bias, and the datasheet's approximately 2 Vrms differential DAC output circuit. The prior A7S-primary assumption does not transfer automatically. Codec ASP clock master/slave mode remains TBD until Orange Pi Zero 3W / Allwinner A733 clock availability and interface are verified; keep named host ports abstract and assign no header pins. Hardware resistor values below are **proposed starting populations adopted from the cited circuits**, not claims that the system signal levels, power source, or OPA1654 performance have already been validated.
+The proposed baseline is software control over I2C, ADC mid-impedance mode with an independently generated and buffered ADC bias, and the datasheet's approximately 2 Vrms differential DAC output circuit. Codec ASP clock master/slave mode remains TBD until Orange Pi Zero 3W / Allwinner A733 clock availability and interface are verified; keep named host ports abstract and assign no header pins. Hardware resistor values below are **proposed starting populations adopted from the cited circuits**, not claims that the system signal levels, power source, or OPA1654 performance have already been validated.
 
 | Boundary | Concrete provision | Decision still required |
 |---|---|---|
@@ -18,7 +18,7 @@ The proposed baseline is software control over I2C, ADC mid-impedance mode with 
 
 These unresolved system interfaces are already identified in [PROJECT_BRIEF.md][BRIEF] and [DESIGN_RULES.md][RULES]. They do not prevent specifying the codec-local connections below.
 
-**2. Sources and how to use the citations**
+## 2. Sources and how to use the citations
 
 Page numbers mean printed PDF pages; for the scanned C0 schematic and PCB PDFs, use the PDF page number. Source IDs S01–S04 and S10 retain the meanings in the project's source index. Additional IDs below are local to this plan.
 
@@ -39,9 +39,9 @@ Page numbers mean printed PDF pages; for the scanned C0 schematic and PCB PDFs, 
 | [P-BUL][PBUL] | CS4282P product bulletin, 2024, 2 pages | Background only; production datasheet governs electrical decisions |
 | [S10][S10] | TI OPA1652/OPA1654 datasheet, SBOS477B, December 2016 | Checks for the project's locked OPA1654 buffers |
 
-The English primary-source set was checked against the [Cirrus CS4282P technical-document index][INDEX]. Translated copies of DS1318F1 are duplicates of that document revision. No separate CS4282P errata document was listed there in this review; that is not a guarantee that no errata exist. The local PDFs are present despite the older “not downloaded” statements in SOURCES.md and the reference READMEs. Extracted archive documents and a [SHA-256 manifest][MANIFEST] are retained under `reference/`, which is ignored by this repository's existing `.gitignore`.
+The English primary-source set was checked against the [Cirrus CS4282P technical-document index][INDEX]. Translated copies of DS1318F1 are duplicates of that document revision. No separate CS4282P errata document was listed there in this review; that is not a guarantee that no errata exist. The [source review][MANIFEST] records the original 14-file checksum comparison. The local PDFs and manifest are outside version control. S03-G through S03-H refer to files in the same vendor ZIP archive. Their exact document names are given above.
 
-**3. Codec supply and decoupling connections**
+## 3. Codec supply and decoupling connections
 
 Use distinct net names for references and internal LDO outputs, even where their nominal voltages resemble another rail. Pin numbers in this and subsequent tables come from [S01, Table 1-1, pp.4–5][S01].
 
@@ -61,7 +61,7 @@ For ordinary VDD_IO-domain digital inputs, require a host high level of at least
 
 For the power budget, the cited 48 kHz, 3.3 V test case with two ADCs and two DACs enabled draws **55.7 mA typical from VDD_A and 1.0 mA typical from VDD_IO in mid-impedance mode**. High-impedance mode raises the VDD_A figure to 70.9 mA. These are typical codec-only values, not regulator sizing maxima; add buffers, tolerances, startup charging and other board loads before approving TPS7A2033 or LM27762 conditions. [S01, Table 3-10, p.13][S01]
 
-**4. References and bias generation**
+## 4. References and bias generation
 
 | Node / pins | Exact baseline connection | Effective-capacitance / loading requirement |
 |---|---|---|
@@ -84,7 +84,7 @@ If a later variant selects `IN12_HIZ = 1`, S01 permits using ADC_VMID_RAW as the
 
 Choose actual capacitor MPNs using DC-bias, tolerance, temperature and leakage data; nominal labels alone do not satisfy the effective minima. Check the pulse rating of the 1 Ω ADC reference feed against charging the reference bulk capacitor. These are implementation checks derived from the cited reference circuit and derating limits, not additional codec-specified component values.
 
-**5. ADC driver and anti-alias network — instantiate once for A and once for B**
+## 5. ADC driver and anti-alias network — instantiate once for A and once for B
 
 Use the complete topology in **S01 Fig.2-2**, including both differential capacitors and the final pin resistors. Define `SUM_P/N` as amplifier inverting nodes, `DRV_P/N` as amplifier outputs, and `FILT_P/N` as the nodes after the 10 Ω resistors. The pin assignments are A: IN1P = 44, IN1N = 43; B: IN2P = 46, IN2N = 45. [S01, Table 1-1, p.5; Fig.2-2, p.8][S01]
 
@@ -110,7 +110,7 @@ The 640 kHz response stated in S01 §5.1 describes the Fig.5-1 network with one 
 
 For a single-ended effect return, choose a documented conversion before finalizing gain. The preferred full-differential option is an upstream unity inverter followed by the two driver legs, as in **[A-IN, §2.4/Fig.10, p.13][AIN]**; its reference values accept 4 Vrms single-ended and require suitable inverter rail headroom. The two-amplifier parallel alternative accepts 1 Vrms and requires a buffered reference, **[A-IN, §2.3/Fig.9, p.12][AIN]**. Neither is silently assumed here because the effect return amplitude and load capability are unknown. Do not ground an active ADC's unused negative input: a single-ended ADC configuration requires a buffered VMID connection. Fully disabled input channels may float, subject to the paired-enable rule. [S01, §5.1.2, p.47; §4.5.1, p.26][S01]
 
-**6. DAC I/V and reconstruction network — instantiate once per DAC**
+## 6. DAC I/V and reconstruction network — instantiate once per DAC
 
 Use S01 Fig.5-2 / Fig.2-2, with the following explicit connectivity. A: OUT1P = 34, OUT1N = 33; B: OUT2P = 29, OUT2N = 28. [S01, Table 1-1, p.5; Figs.2-2/5-2, pp.8,47][S01]
 
@@ -130,7 +130,7 @@ The conditioned outputs retain their VMID common mode. If the effect input is gr
 
 If DAC2 is not used, disable OUT2_DAC_EN and leave its raw OUT2P/N pins floating in an unpopulated variant; do not leave a disabled channel's pins attached to an unpowered amplifier without evaluating that condition. If only one leg of an **active** DAC is used, the other leg requires a buffered DAC_VMID termination; this is different from disabling the entire channel. [S01, §4.6.1, p.32; §5.2.2, p.49][S01]
 
-**7. OPA1654 allocation, rails and performance check**
+## 7. OPA1654 allocation, rails and performance check
 
 The differential baseline uses four ADC amplifier sections, four DAC I/V sections and one external ADC-bias buffer: **nine OPA1654 sections, requiring three quad packages if dedicated to this block**. This is a topology count. A DAC reference buffer, two single-ended input inverters and two output difference amplifiers would raise it to fourteen sections. With no DAC reference buffer, fully adapting both sends and returns still requires thirteen. Share spare sections only after accounting for the rest of the board; the project's “about 2–3 OPA1654s per board” is an estimate, not a completed allocation. [BRIEF, “Locked devices”][BRIEF]; circuit counts from [S01, Figs.2-2/5-2][S01], [A-IN, Fig.10][AIN], [S04, Fig.10][S04]
 
@@ -140,7 +140,7 @@ Fit 100 nF from each OPA1654 supply pin to GND, locally. Reserve shared 10 µF b
 
 OPA1654's typical 4.5 nV/√Hz noise, 18 MHz GBW and 10 V/µs slew rate are compatible with the corresponding Cirrus guideline values, but its quoted −126 dB THD+N test result is not the −128 dB op-amp guideline and was measured under different conditions. Therefore do not promise the codec's headline dynamic range or THD+N for this implementation. Retain the locked OPA1654 and measure the combined chain, including stability and startup behavior. [S10, §6.6, p.7][S10]; [S01, Tables 5-1/5-4, pp.47–48 and measurement notes in Tables 3-4/3-5, p.10][S01]
 
-**8. Reset, configuration, control and unused pins**
+## 8. Reset, configuration, control and unused pins
 
 | Pin / function | Baseline schematic action | Citation |
 |---|---|---|
@@ -170,7 +170,7 @@ HGC is excluded from the baseline because the brief defines continuous effect-co
 
 Digital filter/HPF choices remain firmware parameters, not substitutes for the analog input and output networks. For delay-loop characterization, record the chosen ADC and DAC filters because their latency changes the loop behavior. [S01, Tables 3-6/3-8, pp.10–13; §4.7, pp.33–34][S01]
 
-**9. Clock and ASP placeholders**
+## 9. Clock and ASP placeholders
 
 | Codec pin | Proposed port and direction in secondary mode | Population / constraint |
 |---|---|---|
@@ -194,7 +194,7 @@ Do not connect the two boards' DOUT pins together in ordinary I2S mode. Use sepa
 
 No oscillator part is selected. If the Orange Pi Zero 3W interface cannot provide a supported synchronous clock set, revisit the complete clock-master arrangement. An unrelated local MCLK plus host-driven asynchronous BCLK/FSYNC would violate the common-source requirement. The EVB's 22.5792/24.576 MHz oscillator options are examples, not mandatory codec parts. [S01, §4.4.2, p.26][S01]; [S02, §1.5, p.8][S02]; [BRIEF, “Known design direction”][BRIEF]
 
-**10. Test points and characterization access**
+## 10. Test points and characterization access
 
 Test-point naming and access methods are project choices. Target readings come from the cited source; reference readings are nominal and depend on the block being enabled and settled. Keep probe pads on existing routes, with nearby GND contacts. Avoid large stub headers on clocks, VMID, current-output summing nodes and ADC pins.
 
@@ -214,7 +214,7 @@ Provide removable **downstream** effect-route links so the codec can be characte
 
 Initial measurements: supply/current and reset; bias settling; serial configuration readback; low-level DAC output; ADC gain/common-mode/clip warning; loopback frequency response, noise and distortion; startup/clock-loss/recovery; channel A-to-B crosstalk. Repeat with the real effect loads before enabling DSP feedback. Poll the ADC clip-warning status during overload tests; clipping thresholds and latching behavior are documented in [S01, §4.5.3, p.27][S01]. No board-level performance has yet been simulated or measured.
 
-**11. Layout-critical nets and capture annotations**
+## 11. Layout-critical nets and capture annotations
 
 | Nets / structures | Annotation to carry into later capture and layout | Basis |
 |---|---|---|
@@ -231,11 +231,11 @@ The layout guide §3.10 also illustrates a local ground cutout. For this project
 
 Use the production **48-pin, 6 × 6 mm QFN, 0.4 mm pitch, nominal 4.3 × 4.3 mm exposed pad** mechanical drawing when later checking land pattern, paste and via treatment. Package dimensions are not a finished PCB land pattern. Do not import the EVB's preproduction ordering suffix as the project MPN; the production choices are CS4282P-DN (tray) and CS4282P-DNR (tape/reel). [S01, Fig.10-1 and Table 12-1, pp.99–100][S01]; [S03-B, U6, p.2][S03B]
 
-**12. Source discrepancies and decisions to retain with the schematic**
+## 12. Source discrepancies and decisions to retain with the schematic
 
 | Observation | Resolution in this plan |
 |---|---|
-| DESIGN_RULES.md identifies ADC characteristics as Table 3-5 and ASP as §4.7 | Correct references are S01 Table 3-4, p.10, and §4.8, pp.34–40. The typical connection drawing is Fig.2-1/2-2, not Fig.1-1. |
+| The original design notes cited Table 3-5 for the ADC and §4.7 for the ASP | Correct references are S01 Table 3-4, p.10, and §4.8, pp.34–40. The typical connection drawing is Fig.2-1/2-2, not Fig.1-1. |
 | S01 p.48, S02 p.24 and S03-G p.7 say “220 Hz” next to DAC feedback examples | Their own component tables and 1/(2πRC) give approximately 221 **kHz** for 300 Ω/2.4 nF. Use the calculated/table frequency. |
 | S04 Fig.9, p.8 labels one feedback capacitor 270 nF while the other is 2.4 nF | Do not copy that asymmetric example. Use both 2.4 nF capacitors from CS4282P S01 Fig.5-2 and Table 5-3, pp.47–48. |
 | S03-G §3.6, p.11 mentions “2 × 470 µF,” while its placement table lists 220 µF and §1.9 describes 220 µF | Use S01 Fig.2-2 and C0 sheet p.9: one 220 µF fitted (C34); the second 220 µF C42 is unpopulated. No 470 µF value is adopted. |
@@ -246,7 +246,7 @@ Use the production **48-pin, 6 × 6 mm QFN, 0.4 mm pitch, nominal 4.3 × 4.3 mm 
 | Product bulletin/index include headline figures/features that differ from the production datasheet | Do not infer a DSD interface, current budget or performance guarantee from marketing copy. Use S01's supported ASP formats and characterized figures. |
 | CONFIG4's power-domain labels differ between S01's pin/strap information and its clip/GPO tables; A-HGC also says HGC SPI is 3.3 V only | Baseline CONFIG4 remains grounded and HGC/GPO disabled. If repurposed, resolve domain applicability before wiring it to host logic. [S01, Tables 1-1/3-11/4-10/4-16, pp.5,13,27,45][S01]; [A-HGC, §3.4, p.11][HGC] |
 
-**13. Work order for subsequent schematic capture**
+## 13. Original capture sequence
 
 1. Capture codec power/reference connections and all 48 pins plus the paddle; check every pin against S01 Tables 1-1/1-2.
 2. Capture the independently generated ADC bias and two complete differential input filters, with the feedback nodes named explicitly.
@@ -256,23 +256,23 @@ Use the production **48-pin, 6 × 6 mm QFN, 0.4 mm pitch, nominal 4.3 × 4.3 mm 
 6. Close the system-dependent items: buffer rails/power budget; actual return/send format and amplitude; OPA1654 section count and stability; Orange Pi Zero 3W clock/data/IO mapping; exact capacitor MPNs/effective values and production package mapping.
 7. Validate the complete analog network and tolerances, then perform ERC and a manual pin-to-source review after capture. At layout review, check every net class/placement note in §11 and explicitly resolve the continuous-plane versus EVB-cutout choice.
 
-**Ready to carry into capture:** codec pin map; 3.3 V supply topology; internal-LDO connection; all reference/decoupling networks and derating limits; ADC/DAC reference circuit populations; control/reset provisions; clock alternatives; test-point list and layout annotations. **Not released as final system values:** Orange Pi Zero 3W header mapping, buffer rails, effect level/format adaptation, final gain/loading, exact MPNs and measured performance. This is the intended distinction between a concrete block plan and a completed board design.
+The [core review](CS4282P_CORE_CAPTURE_STATUS.md) identifies which parts of this plan have reached the schematic. System-level integration and hardware measurements remain open.
 
-[BRIEF]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/PROJECT_BRIEF.md
-[RULES]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/DESIGN_RULES.md
-[MANIFEST]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/CS4282P_SOURCE_MANIFEST_2026-10-07.json
-[INDEX]: https://master-nq.webp2.cirrus.com/products/cs4282p
+[BRIEF]: PROJECT_BRIEF.md
+[RULES]: DESIGN_RULES.md
+[MANIFEST]: docs/history/2026-10-07/CS4282P_CAPTURE_BLOCKERS.md#source-checks
+[INDEX]: https://www.cirrus.com/products/cs4282p
 [S01]: https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf
 [S02]: https://statics.cirrus.com/pubs/manual/CDB-DC4282P-CODEC_User_Guide.pdf
 [S03]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
-[S03G]: </Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/CS4282P Schematic Layout Guidelines.pdf>
-[S03S]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-SCH-REV-C0.pdf
-[S03B]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-BOM-REV-C0.pdf
-[S03L]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC-PCB-REV-C0.pdf
-[S03H]: </Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/DC4282P-CODEC_C0_sources/DC4282P-CODEC Schematic & Layout Header File.pdf>
+[S03G]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
+[S03S]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
+[S03B]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
+[S03L]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
+[S03H]: https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip
 [S04]: https://statics.cirrus.com/pubs/appNote/CS430xx_Output_Buffer_Filter_Circuits.pdf
 [AIN]: https://statics.cirrus.com/pubs/appNote/CS530x_Input_Buffer_Filter_Circuits.pdf
 [HGC]: https://statics.cirrus.com/pubs/appNote/AN0596R2.pdf
-[EBASE]: /Users/humgic/Documents/OrangePi_Zero3W_Analog_FX_RevA/reference/eval_boards/CDB-PROAUDIO_User_Guide_DS1352R4.pdf
+[EBASE]: https://statics.cirrus.com/pubs/manual/CDB-PROAUDIO_User_Guide.pdf
 [PBUL]: https://statics.cirrus.com/pubs/proBulletin/CS4282P_Product_Bulletin.pdf
 [S10]: https://www.ti.com/lit/ds/symlink/opa1654.pdf

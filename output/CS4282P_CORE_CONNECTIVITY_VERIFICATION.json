@@ -4,6 +4,36 @@
   "named_nets": 74,
   "connected_pins": 290,
   "unused_pins": 9,
+  "dac_feedback": {
+    "U3A": {
+      "resistor": "R21",
+      "capacitor": "C32",
+      "ohms": 300.0,
+      "nF": 2.4,
+      "pole_hz": 221048.53
+    },
+    "U3B": {
+      "resistor": "R23",
+      "capacitor": "C33",
+      "ohms": 300.0,
+      "nF": 2.4,
+      "pole_hz": 221048.53
+    },
+    "U3C": {
+      "resistor": "R25",
+      "capacitor": "C36",
+      "ohms": 300.0,
+      "nF": 2.4,
+      "pole_hz": 221048.53
+    },
+    "U3D": {
+      "resistor": "R27",
+      "capacitor": "C37",
+      "ohms": 300.0,
+      "nF": 2.4,
+      "pole_hz": 221048.53
+    }
+  },
   "symbol_units": 142,
   "power_flags": 5,
   "custom_symbol_pins": 63,
@@ -39,8 +69,14 @@
   "protected_file_hashes": {
     "OrangePi_Zero3W_Analog_FX_RevA.kicad_pcb": "9732c37867cd081621490a6345db7caeb4599f087175afcdd57d0df064127de4",
     "OrangePi_Zero3W_Analog_FX_RevA.kicad_pro": "8aed086327c0edf3c7a455603357d9a6b048822cae255d5ad4fdf7543696708e",
-    "CS4282P_IMPLEMENTATION_PLAN.md": "cf5aaaf36ebdaed94e3a257e69ea2840f4e663c362129ddf98b8d1ac7ca219b6"
+    "CS4282P_IMPLEMENTATION_PLAN.md": "e0134f8d5273d8cd1cff6a934763893ef013e8f0f1553c232ffa8f912d58104f"
   },
   "status": "PASS",
-  "failures": []
+  "failures": [],
+  "export_sha256": {
+    "CS4282P_CORE_CAPTURE.net.xml": "7dae04035aac4a417fe2c92748d2fc5ed6c5845d69dc8bca67c17ff46fbb8cca",
+    "CS4282P_CORE_ERC.json": "1637d3f7b53a35b6f66c18cc0479e0dd967575d8e224d1c238e1e96bb2af9518",
+    "CS4282P_CORE_ERC_SUMMARY.json": "2131004f413786788bcd14e2f895019b9af68de260fcb060c85f22a37080eeaf",
+    "CS4282P_CORE_REVIEW.pdf": "d879e9d96288e48e43eeb0b22833cd86fdac4c9ba625a39abe6c142e92c5a7ef"
+  }
 }

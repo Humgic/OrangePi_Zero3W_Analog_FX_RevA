@@ -1,12 +1,29 @@
-# Orange Pi Zero 3W · Analog FX Rev A
+# Analog FX Rev A · CS4282P 音频接口
 
-为数字效果器设计的模拟插入板。Orange Pi 负责延迟、混合和反馈，外部模拟电路负责音色与共振。左右声道各用一块相同的单声道板，每块板有 A、B 两条独立路径。
+[中文项目页与原理图](docs/CS4282P_Review_ZH.pdf) · [English project brief](docs/CS4282P_Review_EN.pdf) · [Engineering review](CS4282P_CORE_CAPTURE_STATUS.md) · [KiCad 工程](OrangePi_Zero3W_Analog_FX_RevA.kicad_pro)
 
-[查看 A2 原理图 PDF](output/CS4282P_CORE_REVIEW.pdf) · [KiCad 工程](OrangePi_Zero3W_Analog_FX_RevA.kicad_pro) · [电路核对记录](CS4282P_CORE_CAPTURE_STATUS.md) · [待定接口](OPEN_QUESTIONS.md)
+这个项目为 Orange Pi Zero 3W 数字效果器设计模拟插入接口。每块单声道板有 A、B 两条独立路径，左右声道各用一块板。主机计划负责延迟、混合与反馈，模拟级负责音色和共振。
 
-![每块板的两条独立信号路径。实线为已绘制的电路，虚线为待接入的效果级。B 路 DAC 发送端独立预留。](docs/insert-paths.svg)
+**当前完成了编解码器核心原理图与自动核对。** CS4282P 的两路 DAC 经电流转电压电路送出信号，回送端通过差分驱动器接到两路 ADC。台架方案使用外部供电和同步时钟。效果级、板载电源、主机排针、封装与 PCB 布局待完成，尚无实板性能数据。
 
-**CS4282P 核心按外部供电的台架方案绘制，KiCad 10.0.8 复查结果为 [0 个错误、0 个警告、0 个排除项](output/CS4282P_CORE_ERC.json)。** 图中包括两组 ADC 差分驱动、DAC 电流转电压电路、偏置、去耦和控制配置。SSI2140 音色级、B 路耦合网络、稳压器和主机排针尚未接入。封装未分配，PCB 仍为空板，当前版本不能投板。
+![每块板的两条独立信号路径。实线表示已绘制的电路，虚线表示待接入的效果级。B 路 DAC 发送端独立预留。](docs/insert-paths.svg)
+
+## 两个可以复核的设计问题
+
+**如果回送正负端接反，ERC 能发现吗？** 在[测试副本](tests/test_core.py)里对调 TP10 和 TP11，两个端子仍然有电气连接，KiCad 报告零违规。脚本对照设计规格逐个检查网表引脚，准确报出两处差异。原图中 TP10 对应 `FX_A_RETURN_N`，TP11 对应 `FX_A_RETURN_P`。
+
+**DAC 反馈极点是 220 Hz 还是 221 kHz？** [CS4282P 手册第 48 页](https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf#page=48)的正文和表 5-3 相差三个数量级。[核对脚本](tools/verify_core.py)读取 U3A–D 四组反馈网络，确认电阻和电容跨接相同节点。以 R21 和 C32 为例，`1 / (2π × 300 Ω × 2.4 nF) ≈ 221.05 kHz`，与表格吻合。这个数值只描述理想并联阻容的极点，完整通道带宽仍需测量。
+
+## 核对结果
+
+KiCad 10.0.8 与 Python 复核通过。[完整 ERC](output/CS4282P_CORE_ERC.json) · [逐项核对结果](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json) · [A2 原理图](output/CS4282P_CORE_REVIEW.pdf)
+
+| 项目 | 本次结果 |
+| --- | --- |
+| 电气规则 | 0 错误，0 警告，0 排除项。沿用工程原有的 [4 项忽略规则](CS4282P_CORE_CAPTURE_STATUS.md#resolution-of-the-30-earlier-findings) |
+| 连线与符号 | 74 个命名网络，290 个已连接引脚。对照引脚表检查两种自建符号及图内缓存，共 63 个引脚 |
+| 图面 | 581 个文字框、423 段横竖导线，未检出文字框相交或导线穿字 |
+| 回归测试 | 18 项通过，包括接点错位、闲置运放反馈短接、参考接地跳线旁路和过期导出文件检查 |
 
 ## 读图
 
@@ -50,23 +67,16 @@ python3 tools/verify_core.py --export-dir build
 python3 -m unittest discover -s tests -v
 ```
 
-第一条命令从已保存的原理图临时导出 XML、ERC 和 SVG。第二条额外将 PDF、网表、ERC 和核对报告写入 `build/`。第三条运行回归测试。如果 macOS 终端找不到 KiCad，可以先运行 `export KICAD_CLI="/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"`，安装在其他位置时按实际路径调整。
+第一条命令从当前原理图临时导出 XML 网表、ERC 和 SVG。第二条还会将 PDF、网表、ERC、摘要和核对报告写入 `build/`。第三条在临时副本中测试错误接线，并检查仓库内的报告与原图是否对应。仅有 Python 时可用 `python3 -m unittest discover -s tests -p test_review.py -v` 做离线检查，实时 ERC 仍需 KiCad。
 
-验证脚本要求 KiCad 的错误、警告和排除项全部为零，并核对项目原有的四项忽略设置。新增忽略规则、降低检查范围或改动工程配置都会导致核对失败。详见[修复对照与限制](CS4282P_CORE_CAPTURE_STATUS.md)。
+macOS 如未设置命令行路径，可以先运行 `export KICAD_CLI="/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"`，安装在其他位置时按实际路径调整。
 
-| 核对项目 | 当前结果 |
-| --- | --- |
-| 位号 | 121 个板上位号，含 21 个不进 BOM 的测试点。142 个图内单元含 5 个供电标记。C6、R35、R36 为 DNP |
-| 网络 | 74 个命名网络，290 个已连接引脚，9 个明确不连接引脚，均在 U1 |
-| 项目符号 | CS4282P 与 OPA1654 共 63 个引脚，逐一核对库文件和图内缓存 |
-| 图面 | 131 个网络标签，581 个文字框，423 段横竖导线。未检出文字框相交或导线穿字 |
-
-[原始电气规格](output/CS4282P_CORE_CAPTURE_SPEC.json)保留首次绘图记录。[核对脚本](tools/verify_core.py)中的 `bench_spec()` 逐项列出本次允许的接线和器件变化。每次都重新导出网表和 ERC，归档报告仅供查阅。退出码 0 表示核对通过，1 表示有差异，2 表示检查未能完成。
+[原始电气规格](output/CS4282P_CORE_CAPTURE_SPEC.json)保留首次绘图记录。核对脚本中的 `bench_spec()` 逐项列出台架方案增加的接线和器件。实时核对独立读取当前原理图。退出码 0 表示通过，1 表示发现差异，2 表示检查未能完成。
 
 ## 设计依据
 
-- [系统分工与锁定器件](PROJECT_BRIEF.md) · [选型和装配状态](PARTS_STATUS.md)
+- [系统分工与指定器件](PROJECT_BRIEF.md) · [选型和装配状态](PARTS_STATUS.md)
 - [CS4282P 实施计划](CS4282P_IMPLEMENTATION_PLAN.md) · [设计约束](DESIGN_RULES.md) · [厂商资料索引](SOURCES.md)
 - [最近一次核对结果](output/CS4282P_CORE_CONNECTIVITY_VERIFICATION.json) · [KiCad XML 网表](output/CS4282P_CORE_CAPTURE.net.xml)
 
-实施计划保留原始文件与校验值，其中指向本地资料目录的路径仅供追溯。跨设备查阅请用上面的仓库链接和厂商资料索引。
+[10 月的历史记录](docs/history/2026-10-07/README.md)保留了首次绘图的检查结果。当前版本以 [12 月的核心图复核](CS4282P_CORE_CAPTURE_STATUS.md)和 [output 文件说明](output/README.md)为准。

@@ -1,14 +1,14 @@
 # 来源索引与获取状态
 
-本表记录 2026-10-07 首轮检索时的资料状态。后续编解码器核对使用的原件及 SHA-256 清单见[历史核对记录](CS4282P_CAPTURE_BLOCKERS.md)和[核心图说明](CS4282P_CORE_CAPTURE_STATUS.md)。本地 `reference/` 目录未纳入版本控制。跨设备查阅时可按来源编号打开下表中的厂商链接。
+本表记录 2026-10-07 首轮检索时的资料状态。后续[复核记录](docs/history/2026-10-07/CS4282P_CAPTURE_BLOCKERS.md#source-checks)记载了 14 份源文件的校验结果。原件与校验清单保存在首轮评审环境中，未随仓库分发。下方链接指向厂商资料，引用的版次以表内记录为准。
 
 ## 芯片数据手册及官方资料
 
-| ID | 来源 / 版本 | 官方链接 | 计划本地文件 | 状态 |
+| ID | 来源 / 版本 | 官方链接 | 本地文件名 | 首轮记录 |
 |---|---|---|---|---|
-| S01 | Cirrus Logic CS4282P Datasheet DS1318F1, 2025-08-01 | [PDF](https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf) · [产品/技术资料页](https://master-nq.webp2.cirrus.com/products/cs4282p) | `reference/datasheets/CS4282P_DS1318F1.pdf` | 版本、关键规格已在线核对；PDF 未保存 |
+| S01 | Cirrus Logic CS4282P Datasheet DS1318F1, 2025-08-01 | [PDF](https://statics.cirrus.com/pubs/proDatasheet/CS4282P_DS1318F1.pdf) · [产品/技术资料页](https://www.cirrus.com/products/cs4282p) | `reference/datasheets/CS4282P_DS1318F1.pdf` | 版本、关键规格已在线核对；PDF 未保存 |
 | S02 | Cirrus Logic DC4282P-CODEC User Guide DS1395DB1, 2025-07 | [PDF](https://statics.cirrus.com/pubs/manual/CDB-DC4282P-CODEC_User_Guide.pdf) | `reference/eval_boards/DC4282P-CODEC_User_Guide_DS1395DB1.pdf` | 找到并核对索引；PDF 未保存 |
-| S03 | Cirrus Logic DC4282P-CODEC schematic/layout archive, 2025-08 | [ZIP](https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip) | `reference/eval_boards/DC4282P-CODEC_Schematic_Layout.zip` | 官方索引可见；网页工具不支持 ZIP；未保存或检查原理图 |
+| S03 | Cirrus Logic DC4282P-CODEC schematic/layout archive, 2025-08 | [ZIP](https://statics.cirrus.com/pubs/software/DC4282P-CODEC_Schematic_Layout.zip) | `reference/eval_boards/DC4282P-CODEC_Schematic_Layout.zip` | 首轮只确认索引，后续复核见历史记录 |
 | S04 | Cirrus Logic CS430xx Output Buffer/Filter Circuits AN0679R1, 2025-08 | [PDF](https://statics.cirrus.com/pubs/appNote/CS430xx_Output_Buffer_Filter_Circuits.pdf) | `reference/app_notes/AN0679R1_CS430xx_Output_Buffer_Filter_Circuits.pdf` | 已定位；PDF 未保存 |
 | S05 | Sound Semiconductor SSI2140 Datasheet Rev 3.1.1, 2023-03 | [PDF](https://www.soundsemiconductor.com/downloads/ssi2140datasheet.pdf) | `reference/datasheets/SSI2140_Rev3.1.1.pdf` | 版本、关键规格已在线核对；PDF 未保存 |
 | S06 | Sound Semiconductor EVB2140LP User Guide Rev 1.1, 2022-07 | [PDF](https://www.soundsemiconductor.com/downloads/evb2140lpOLD.pdf) | `reference/eval_boards/EVB2140LP_User_Guide_Rev1.1.pdf` | 官方资料已定位；PDF 未保存 |
@@ -24,7 +24,7 @@
 
 S14–S17 记录的是前一候选 Radxa Cubie A7S，仅保留作历史来源，不适用于当前 Orange Pi Zero 3W 的板级接口或针脚映射。S18–S19 的 A733 内容仍可作为 SoC 级参考，但不代替 Orange Pi Zero 3W 板级证据；当前主机 header 映射未分配。
 
-| ID | 来源 | 官方链接 | 计划本地文件 | 状态 |
+| ID | 来源 | 官方链接 | 本地文件名 | 首轮记录 |
 |---|---|---|---|---|
 | S14 | Radxa Cubie A7S 官方文档入口及产品介绍 | [文档入口](https://docs.radxa.com/en/cubie/a7s) | `reference/platform/` | 页面称平台支持 I2S；产品介绍可确认 A733、E902 和板载接口概况 |
 | S15 | Radxa Cubie A7S Hardware Interfaces | [逐针接口表](https://docs.radxa.com/en/cubie/a7s/hardware-interfaces) | `reference/platform/` | 逐针表已查阅；表中未列 I2S 引脚，与概述不一致 |
